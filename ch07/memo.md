@@ -871,3 +871,88 @@ changed only where the settlement's COMPLETION is meant; instances inside
 footer Revisions entries are left, being records of what changed. The
 change in this chapter is recorded in the report
 research/phase6-renovation-report-2026-09-29.md under "Part D".
+
+---
+
+### (2026-12-30 — Stasavage (paginated), Henneman vol. i, Mueller, Muir, Chastellain t4. Read; intake. PENDING HUMAN REVIEW.)
+
+Assessments in research/assessments-2026-12-30/; pins in sources.md under "Intake
+of 30 December 2026". Nothing in draft.md is touched. **This chapter is not in the
+integration order the 30 December instruction sets out; it is added because four
+arrivals bear on it and one answers a request the draft itself makes.**
+
+**(a) CONFIRMS — and the §V note's request is answered.**
+- **Every element of §V's Cologne material is verified at the printed page.**
+  Stasavage p. 116: "Political revolts occurred in Cologne in 1371 and 1396, and
+  again in 1481 and 1513. In each of the four instances dissatisfaction with
+  decisions regarding debt and taxation was a prominent factor fueling unrest…
+  **In 1481 a proposed increase in excise taxation triggered a revolt in which its
+  more radical leaders called for a suspension of payments on annuities.**" And
+  p. 115: "The principle of free election of Gaffel representatives was briefly
+  established during a popular uprising in 1481, but **it was abolished in 1482**
+  following the overthrow of the rebellion" — the draft's "abolished the following
+  year" being exactly right.
+- **The draft's own disclaimer is confirmed: "He carries no revolt for 1512."** His
+  four dates are 1371, 1396, 1481 and 1513, and 1512 appears nowhere among them.
+- **§V's cleavage sentence** — bondholders against taxpayers — is confirmed at the
+  level the draft states it, and gains a documentary instance: see (c).
+
+**(b) CORRECTS.** Nothing in this chapter. **Nil finding.** One pin elsewhere is
+corrected pre-emptively and recorded here because it concerns the same literature:
+**Luzzatto's War of Chioggia figure is wrong — 41 per cent of assessed patrimony,
+"not 107 percent, as Luzzatto put it" (Mueller p. 461).** Nothing in the drafts
+carries it.
+
+**(c) ADDS — proposals only, no draft text.**
+- **§V: the debt/tax cleavage as a finding of law rather than an abstraction.**
+  Stasavage printed p. 120 — "When a popular revolt brought Guglielmo Boccanegra to
+  power in 1259, one of the motivations was popular dissatisfaction with public
+  finances. **In the law that Boccanegra passed to consolidate Genoa's existing debt,
+  he made explicit reference to the fact that Genoa's debt was held by the wealthy
+  while the bulk of the tax burden**" fell elsewhere. **The chapter states the
+  cleavage; here is a legislator stating it in his own statute. With Epstein's count
+  on the same page: "no fewer than 54 major revolts" in Genoa between 1259 and 1528,
+  "the majority of which were successful in creating a change in control of
+  government."**
+- **§V: Cologne's constitutional defect, which is the chapter's own subject.**
+  Stasavage p. 115 — the Gaffel elected thirty-six of forty-nine councillors, but
+  "the heads of each Gaffel were not themselves chosen in an open election by all
+  members — they were instead selected by a special committee of more prominent
+  members", so that, in Scribner's words, "In theory this structure seemed to provide
+  a government with broad participation of the commune organized in the Gaffel. **In
+  practice it provided the basis for a system of tight political control by a merchant
+  oligarchy.**" **A representative form retained without its function, in a fifteenth-
+  century commune — which is ch12's ornamental argument arriving three centuries
+  early, and worth a cross-reference in both directions.**
+- **§§II–III: the taxpayers' own tests of what justified a tax.** Henneman printed
+  pp. 321–23 — Paris demanding that "the king or his heir lead the army personally";
+  Cordes in 1325 paying "as long as the king maintained in the field an army of
+  specified size"; Narbonne arguing that the end of a truce was not *ipso facto* an
+  occasion for a subsidy; the southern towns in 1338 denying "the existence of a war
+  because no invasion had occurred", with "the king himself acquiesc[ing] in this
+  principle"; and Montpellier in 1354 agreeing to a second tax "only if Edward III
+  personally led the English army in Gascony". **With the formula coined after Crécy,
+  "*arrière-ban après bataille*", whose "modifying words… left no doubt as to the
+  magnitude of the crisis which would justify a second tax" (p. 323). These are the
+  fourteenth-century ancestors of the consent politics ch10 §III describes being
+  dispensed with, and they are the taxpayer's voice this chapter is about.**
+- **§V: the office that enforced the default.** Mueller printed p. 461 — after
+  Chioggia "many forced lenders defaulted and saw their real estate sold at public
+  auction by the *Cazudi*, the office with jurisdiction over tax delinquents". **A
+  fiscal grievance with its bailiff named.**
+- **§§II–III: a fiscal grievance under a carnival form.** Muir printed p. 114 —
+  "castellan hostility to agrarian fiscal reform" feeding a crowd that "assimilated
+  popular images of the two factions to carnival archetypes", the Fat and the Lean.
+- **§II: the cost of a territorial transaction to those who would pay for it.**
+  Chastellain t4 ~printed p. 395 — the Burgundian lords wishing the Somme redemption
+  deferred "cent ans encore plus avant", feeling in it nothing but "**gast du povre
+  peuple et servitude de leurs personnes**" [TRANS. CLAUDE: "the wasting of the poor
+  people and the servitude of their own persons"].
+
+**(d) CONTRADICTS.** Nothing in the chapter and nothing in the spine. **Nil
+finding.**
+
+---
+
+STATUS: PENDING HUMAN REVIEW (December intake, 2026-12-30); earlier entries as
+recorded above.

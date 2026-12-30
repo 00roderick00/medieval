@@ -434,3 +434,99 @@ chapter whose block will hold the master entry.*
   Roderick, not as an entry; McNeill; Goldsmith & Wu; Krasner;
   Farrell & Newman (both); Glete; Commynes tome III; Schmitt; Wu;
   Cheung; Suleyman; Ruggie; Bagehot; Crouch; Ertman.
+
+---
+
+## Intake of 30 December 2026 — new entries (see research/assessments-2026-12-30/)
+
+*This chapter is not in the integration order the instruction of 30 December sets
+out (ch10, ch04, ch08, ch12, ch03, ch11, ch01, ch06, coda, appendix-a,
+appendix-c), but four of the arrivals bear on it and one of them answers a request
+the draft itself makes. Added as an additional unit and reported as such.*
+
+- **Stasavage 2011 — *States of Credit* (Princeton, 2011), THE PAGINATED COPY.**
+  **Printed = PDF − 15.** **T2. The copy of record from this date.** USED FOR the
+  §V bracketed note on the urban theatres, **which asks for exactly this**: "Nothing
+  is quoted from him here: the corpus copy is an EPUB without printed pagination,
+  and the pins are to be re-set to the printed page before press."
+  - **The Cologne series, printed p. 116** — "**Political revolts occurred in
+    Cologne in 1371 and 1396, and again in 1481 and 1513. In each of the four
+    instances dissatisfaction with decisions regarding debt and taxation was a
+    prominent factor fueling unrest.** This was particularly clear for the latter two
+    revolts, which occurred during a period of rising debt and rising taxation. **In
+    1481 a proposed increase in excise taxation triggered a revolt in which its more
+    radical leaders called for a suspension of payments on annuities.** The revolt in
+    1513 resulted in an actual reduction in payments on annuities as well as new
+    provisions requiring the c[ouncil]…"
+  - **The Gaffel election, printed p. 115** — "**The principle of free election of
+    Gaffel representatives was briefly established during a popular uprising in 1481,
+    but it was abolished in 1482 following the overthrow of the rebellion.**" With the
+    1396 constitution's own defect: the Gaffel elected thirty-six of the forty-nine
+    council members, but "the heads of each Gaffel were not themselves chosen in an
+    open election by all members — they were instead selected by a special committee
+    of more prominent members"; and Scribner quoted at p. 115, "In theory this
+    structure seemed to provide a government with broad participation of the commune
+    organized in the Gaffel. In practice it provided the basis for a system of tight
+    political control by a merchant oligarchy."
+  - **The debt/tax cleavage as a finding of law, printed p. 120** — "When a popular
+    revolt brought Guglielmo Boccanegra to power in 1259, one of the motivations was
+    popular dissatisfaction with public finances. **In the law that Boccanegra passed
+    to consolidate Genoa's existing debt, he made explicit reference to the fact that
+    Genoa's debt was held by the wealthy while the bulk of the tax burden**" fell
+    elsewhere. With Epstein's count, same page: "no fewer than 54 major revolts"
+    between 1259 and 1528, "the majority of which were successful in creating a change
+    in control of government".
+  - **CONFIRMS the draft's own disclaimer: "He carries no revolt for 1512."** His
+    four dates are 1371, 1396, 1481 and 1513.
+
+- **Henneman 1971 — *Royal Taxation in Fourteenth-Century France*, vol. i**
+  (Princeton, 1971); **printed = PDF − 19**. **T2.** USED FOR §§II–III, the
+  taxpayers' own tests of what justified a tax — **printed pp. 321–23**: Paris
+  "regularly demanded that the king or his heir lead the army personally if it
+  contributed a subsidy in men-at-arms"; Cordes in 1325 "agreed to pay as long as the
+  king maintained in the field an army of specified size"; Narbonne in 1325 argued
+  "that the end of a truce was not *ipso facto* the occasion for a war subsidy"; the
+  southern towns in 1338 "denied the existence of a war because no invasion had
+  occurred", and "the king himself acquiesced in this principle"; and Montpellier in
+  1354 "would pay a second tax only if Edward III personally led the English army in
+  Gascony". **With the 1347 formula after Crécy, printed p. 323 — "*arrière-ban
+  après bataille*" — where "the modifying words *après bataille* left no doubt as to
+  the magnitude of the crisis which would justify a second tax."**
+
+- **Mueller 1997 — *The Venetian Money Market*** (Johns Hopkins, 1997). **T2.**
+  **PAGINATION: no single offset; the printed number is read off each page block's
+  last line.** USED FOR §V, one footnote: **printed p. 461** — after the War of
+  Chioggia, in which Venetians were forced to lend "41 percent (**not 107 percent, as
+  Luzzatto put it**) of their assessed patrimony, equal perhaps to one-fourth or more
+  of their real patrimony… **many forced lenders defaulted and saw their real estate
+  sold at public auction by the *Cazudi*, the office with jurisdiction over tax
+  delinquents.**" **A fiscal cause of urban grievance with the enforcing office
+  named.**
+
+- **Muir 1993 — *Mad Blood Stirring*** (Johns Hopkins, 1993); printed = PDF − 28.
+  **T2.** USED FOR §§II–III, one footnote: **printed p. 114** — given "the peasants
+  and artisans on the one hand and **castellan hostility to agrarian fiscal reform**
+  on the other, it is not far-fetched to imagine that in the minds of the poor, the
+  Zambarlani took on the role of the Fat and the Strumieri the Lean. Giovedì Grasso,
+  or Fat Thursday, became the natural, almost inevitable, extension of the local
+  factional struggle when the crowd assimilated popular images of the two factions to
+  carnival archetypes." **A fiscal grievance under a carnival form.**
+
+- **Chastellain t4 — *Œuvres*, ed. Kervyn de Lettenhove, tome 4 (Chronique
+  1461–64).** OCR'd 2026-12-30 `-l fra`; **printed = PDF − 8, with the caution that
+  the running heads misread "1" as "4" and every pin must be confirmed against its
+  neighbours.** **T1.** USED FOR §II, one footnote: **~printed p. 395** — of Louis
+  XI's redemption of the Somme towns, the Burgundian lords "eussent bien voulu que le
+  rachat fust demouré à faire cent ans encore plus avant, car n'y sentoient riens que
+  dommage, traveil de leurs subjects, **gast du povre peuple et servitude de leurs
+  personnes**" [TRANS. CLAUDE: "would well have wished that the redemption had been
+  left undone a hundred years longer, for they felt in it nothing but harm, the toil
+  of their subjects, **the wasting of the poor people and the servitude of their own
+  persons**"].
+
+### Flags this intake touches (marked here; NOT edited in draft.md)
+
+- **§V's bracketed note — "Nothing is quoted from him here: the corpus copy is an
+  EPUB without printed pagination, and the pins are to be re-set to the printed page
+  before press" — IS DISCHARGED.** Every element of the Cologne series is verified at
+  printed pp. 115–116, and the draft's own disclaimer about 1512 is confirmed.
