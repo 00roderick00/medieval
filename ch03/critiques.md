@@ -269,3 +269,66 @@ date). Numbering continues the five objections above.*
    contractors whom a consolidating state must absorb rather than
    re-tender, which is ch11's prediction and the reason the chapter
    ends on the labs. No spine ruling reached.
+
+## Objection 9 — Hicks's objection: the armed intermediaries were not subordinated in England; they captured the militia (**intake B, 30 December 2026**)
+
+- **Steelman (at the assessment's strength).** The standard synthesis of bastard
+  feudalism holds that "There was no significant decline in the military manpower of
+  the nobility before 1607, when official muster returns revealed that lay peers and
+  bishops alone could raise 20,000 armed men and 4,000 horses. There were only 7,513
+  horsemen from all sources… 'over half the most expensive part of the available forces
+  were reckoned to come from the personal followings of the magnates'" (Hicks 1995:
+  212). The magnates kept their capacity and changed its form: as Lords Lieutenants and
+  militia officers "they had made the militia into a further instrument and reflection
+  of their private influence that obviated much of the need for their own private
+  armies. Why incur military expenditure yourself when it could be financed from the
+  rates?" (p. 212). And the Tudor testimony the book might reach for — Raleigh's earls
+  who once brought "a thousand barbed horses" — is "almost wholly anecdotal, nostalgic
+  and ill-founded. The comparisons are with an idealised and probably imaginary past"
+  (p. 211). **So: a century and a half after the book's window and seventy years after
+  Decision 8's Tudor turn, the English intermediaries' armed manpower was undiminished,
+  and the reason they stopped keeping private armies was not deprivation of means but
+  discovery of a cheaper one. That is not subordination; it is the intermediary
+  absorbing the state's instrument — spine §8(g)(3)'s "absorption by alliance" running
+  the other way, in the first run, in the Tudor settlement's home polity.**
+- **The chapter's answer (my grade: ADEQUATE on two limbs, UNANSWERED on the third;
+  marked (c) throughout).** (i) *Hicks measures manpower; the book's claim is about
+  decisive force.* Twenty thousand men with bows and bills in 1607 could not take a
+  bastioned town or resist a royal train; the threshold is the siege establishment
+  (spine §8(h)(aa)), not the muster roll, and Hicks's own p. 212 records the militia
+  "upgraded at public expense" with handguns replacing bows — the upgrade being the
+  state's. (ii) *Officering the militia is dependence, not independence.* The Lord
+  Lieutenant's commission is the crown's and the rates are raised under statute; what
+  Hicks describes is private influence exercised through public instruments — **which is
+  the modern contractor's position, not the medieval magnate's, and so strengthens §IV's
+  disanalogy even as it troubles the spine.** (iii) *The honest residue.* The book has
+  no account of the English intermediaries between 1540 and 1640, and Hicks's chapter 8
+  argues there was no terminal decline in that period at all. The chapter cannot answer
+  that from its own materials.
+- **Reach.** **CLAUDE.md §2 and its 29 September gloss (the subordination of the
+  ARMED intermediaries; "subordination, not suppression"); spine §8(i) Decision 8
+  (England's two-stage shape); spine §8(g)(3) (absorption by alliance). Stopped here;
+  Roderick's.** Cross-referenced to ch11 §II, where the same page is entered as a
+  RIVAL at T2.
+
+## Revisions (2026-12-30 — intake B, PENDING HUMAN REVIEW)
+
+10. **Objection 3 ("the famous numbers are rotten") — the medieval side now has a
+    number.** Hicks p. 148: Humphrey Stafford of Grafton, 18 per cent of income (£57 of
+    £331) from seven stewardships and annuities, 1449–50. Against 98 per cent from one
+    customer: kind as well as degree. The concession Hicks insists on — an office was
+    worth more than its fee (p. 148) — is conceded here first. **The 28 December
+    review's "sharper than the record" is answered: the record is sharper than the
+    draft.**
+11. **Objection 4 (the AI-lab anomaly) — the historical control arrives.** Stern 2011:
+    the East India Company, "a form of government, a corporation, a jurisdiction"
+    (p. viii), was conquered by the British state over a century, by tribute, statute
+    and charter renewal (pp. 209, 213), and only after it had done the conquering. The
+    anomaly's two possible endings are now both on the record — Sforza (the contractor
+    who became the sovereign) and the Company (the sovereign the state took over) —
+    and the chapter watches to see which the labs resemble. **The tempo is the
+    caution: a century.**
+12. **Objection 2 (unsourced synthesis) — two of the composite's named owners are now
+    pinned at first hand.** Hicks for the affinity (pp. 20, 147–48, 206); Zmora for the
+    feud (pp. 6–8, 23, 142) — **with Zmora's qualification of Brunner's legality claim
+    (p. 8), which the composite's German limb must carry.** McFarlane 1945 still wanted.

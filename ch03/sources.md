@@ -638,3 +638,165 @@ at the foot of memo.md Revisions 13.*
   court and for the fief-rente material that p. 231 shows is absent under Charles.**
 - **§II, the Golden Fleece clause — CORRECTION PROPOSED, not a gap.** See memo
   Revisions.
+
+## Intake B of 30 December 2026 — new entries (see research/assessments-2026-12-30-b/)
+
+- **Hicks 1995 — Michael Hicks, *Bastard Feudalism* (Longman, 1995; Routledge
+  printing 2013).** `corpus/retrieved/Hicks - Bastard Feudalism (1995).pdf`;
+  **printed = PDF − 13**, verified at printed 1, 100, 200. **T2 — the standard
+  synthesis, RETRIEVAL LIST row 2 CLOSED.** Read in full.
+  - **THE DISANALOGY'S NUMBER, printed p. 148**: "Humphrey Stafford of Grafton in
+    1449–50 received **18 per cent of his total income — £57 from £331 — from seven
+    stewardships and annuities**." Against the 10-K's 98 per cent from one customer:
+    a difference of kind (seven payers, one) as well as degree. **With the qualification
+    Hicks insists on, same page**: offices "could be turned into pure profit… They were
+    sources of patronage… They were also sources of authority" — the fee understates
+    the dependence. **And the "fraction of income" sentence at p. 147 is his PREMISE,
+    reported in order to be answered ("The actual value to the recipient is not to be
+    measured in such stark terms"); it must not be quoted as his conclusion.**
+  - **The fee range, printed p. 147**: "sometimes as little as 6s. 8d. (33p.),
+    occasionally £100, far more often 2d. a day (£6.66), 10 marks (£6.66), £10 or
+    £20… the great Earl of Shrewsbury received £200 from Richard Duke of York."
+  - **The antiquity of the substitution, printed p. 20**: *fief-rentes* "commonplace
+    in the Low Countries from 1107"; contractual retaining "well-established by the
+    mid-thirteenth century"; "By the early fourteenth century even relatively small
+    estates had been burdened with annuities and pensions." **§I's McFarlane
+    paragraph can carry the pre-1300 origin from Hicks (who credits Crouch for
+    c. 1140) — [GAP: McFarlane's 1945 article and Hicks await retrieval] is
+    HALF-CLOSED: Hicks in, the 1945 BIHR text still wanted for McFarlane's exact
+    formulations.**
+  - **CLAUDE.md §2's last link in his words, printed p. 206**: "In future aristocrats
+    were to be free to use their manpower not as they wished but only as the monarch
+    or the state permitted." With the licensing sequence: royal judges retained only
+    by the king from 1346 (p. 136); the royal household early in the sixteenth century;
+    justices of the peace by 1595, who "could not be appointed if they were retained"
+    (p. 206).
+  - **The statutes' real target, printed p. 120**: "Legislation in this area need not
+    mean that the problem of maintenance was increasing… but that it was coming to be
+    seen as a prob[lem]" — **§III's statutory series is evidence of changing standards,
+    not of worsening conduct.**
+  - **THE OBJECTION, printed p. 212** (entered at critiques.md Objection 9 and at ch11):
+    "There was no significant decline in the military manpower of the nobility before
+    1607… 'over half the most expensive part of the available forces were reckoned to
+    come from the personal followings of the magnates'… they had made the militia into
+    a further instrument and reflection of their private influence that obviated much
+    of the need for their own private armies. **Why incur military expenditure yourself
+    when it could be financed from the rates?**" And printed p. 211 on Raleigh's
+    "thousand barbed horses": "Such testimony is almost wholly anecdotal, nostalgic and
+    ill-founded. The comparisons are with an idealised and probably imaginary past." **No
+    Tudor testimony may be used in this book for the decline of magnate military
+    power.** REACHES CLAUDE.md §2, spine §8(i) Decision 8, §8(g)(3) — Roderick's.
+
+- **McKelvie 2020 — Gordon McKelvie, *Bastard Feudalism, English Society and the
+  Law: The Statutes of Livery, 1390–1520* (Boydell, 2020).** `corpus/retrieved/
+  McKelvie - Bastard Feudalism, English Society and the Law (2020).pdf`; **printed =
+  PDF − 13**, verified at printed 1, 100, 200. **T2 — RETRIEVAL LIST row 3 CLOSED.**
+  Read in full.
+  - **§III's [GAP: enforcement record awaits McKelvie] — CLOSABLE AT RENOVATION, in
+    the chapter's favour.** The 1504 act confirmed from the Timeline, printed **p. x**:
+    "Act passed at Henry VII's final parliament, only to last for the life of the king.
+    Stricter penalties and more efficient methods for enforcement. Those in receipt of a
+    royal licence permitted to retain beyond the restricted categories of servant." The
+    record: the 1390s legislation "did not produce an immediate wave of prosecutions"
+    (p. 39); under Henry IV "there are no known prosecutions brought by the crown at
+    this time… In 1403 Henry IV ordered John, Lord Welles to stop granting liveries"
+    (p. 46); after 1429 "one indictment of a fowler in Sussex in 1429, which was
+    followed by a three-year gap" (p. 51); 1491–1504 "lower than ten [cases per annum]
+    with the exception of 1499" (p. 74); **printed p. 77: "ninety-eight known cases
+    between 1488 and 1503, giving an average of 6.13 cases per annum… fifty-two known
+    cases between 1504 and 1509, which gives an average of 8.7 cases per annum. These
+    figures, however, remain low."** "The monopoly asserted at the level of paperwork"
+    is vindicated verbatim.
+  - **Licensing survived the statute's lapse (1509) by oath, printed p. 23**: members
+    of the king's spears swore "that they would not retain anyone without the king's
+    'especialle licence'".
+  - **The Bulmer scene, printed pp. 26–27**: Sir William Bulmer "wore Stafford livery
+    while serving as a member of the royal household. Henry VIII is reported to have
+    said, angrily: that he would [have it that] none of his seruauntes should hang on
+    another mannes sleue, and that he was aswel able to maintain him as the duke of
+    Buckingham"; "This was a publicly staged event." **For §III's close and ch11 §II.**
+  - **The *qui tam* provision of 1429, printed p. 48**: half the fine "for his labour";
+    penalties "not to 'in any way be pardoned'" — the statute anticipating Payling's
+    pardon defect (ch08).
+  - **Private prosecution as a factional weapon, printed p. 9**: Nottinghamshire,
+    1451, "Sir John Talbot (later earl of Shrewsbury) brought a suit against Sir John
+    Stanhope in connection to an election dispute". (ch08.)
+  - **Use-note**: the architecture was regulatory and the enforcement personal — royal
+    letters (p. 46), oaths (p. 23), staged confrontations (pp. 26–27), penal-statute
+    profits (p. 77). **§III should say so; it is the more interesting claim.**
+
+- **Zmora 1997 — Hillay Zmora, *State and nobility in early modern Germany: The
+  knightly feud in Franconia, 1440–1567* (Cambridge, 1997).** `corpus/retrieved/
+  Zmora - State and Nobility in Early Modern Germany (1997).pdf`; **printed = PDF −
+  14, the number in the page FOOT.** **T2 — RETRIEVAL LIST row 5 CLOSED; the German
+  pillar's promissory note DISCHARGED.** Read in full.
+  - **Brunner pinned at first hand, printed pp. 6–7**: "the feud was not… a criminal
+    use of naked power which the deplorably weak state was unable to quell. It was a
+    lawful practice, provided the feuders carried it out in accordance with the accepted
+    rules of conduct."
+  - **AND QUALIFIED, printed p. 8 — §II's legal-institution sentence (via Kaminsky)
+    should be hedged to match**: "in 1495 the Imperial Diet of Worms outlawed the feud
+    unconditionally and indefinitely… **Brunner's view that the feud was legal was not
+    uniformly shared by contemporaries. Precisely this, however, is what Brunner's
+    indiscriminate definition of the feud serves to insinuate.**" A claimed right,
+    contested by the Empire from 1495 and in Westphalia earlier — not an agreed legal
+    institution.
+  - **§II's [GAP: Zmora for the post-1495 statistics] — CLOSABLE AT RENOVATION as a
+    narrative, not a table.** Preface, printed p. ix: "Feuds continued unabated until
+    the second half of the sixteenth century. The book closes with the execution of
+    Wilhelm von Grumbach in 1567, which brought an end to the last feud on Franconian
+    soil." **The draft's Grumbach sentence is right; Zmora gives no count and the GAP's
+    word "statistics" should become "persistence".**
+  - **The mechanism, printed p. 142**: the territorial state "endowed with a central
+    administration and the power of taxation. This transformation finally removed the
+    deep causes of feuds." (Used at length in ch10.)
+  - **The feud's object from the feuders, printed p. 23**: "What the feud was all
+    about was made clear by the antagonists themselves: property rights."
+  - **Maximilian on the knights' assemblies, printed p. 30**: "an 'alliance against
+    us', that is a '*crimen conspiracionis und rebellionis*'" — and the knights' reply in
+    the language of loyalty.
+  - **"Private war" dated as a coinage, printed p. 122**: Schwendi, 1570s, "probably
+    for the first time the feud is branded (and de-legitimised) as 'private war'".
+    **For the coinage ledger: §II's "private war as a procedure" uses a sixteenth-century
+    term for a fifteenth-century practice, and should say so in a note.**
+  - **Caution**: Franconia, to 1567; not the Empire as a whole.
+
+- **Stern 2011 — Philip J. Stern, *The Company-State: Corporate Sovereignty and the
+  Early Modern Foundations of the British Empire in India* (OUP, 2011).**
+  `corpus/retrieved/Stern - The Company-State (2011).pdf`; **printed = PDF − 15.**
+  **T2.** Read in full. **USED FOR §IV, one paragraph: the disanalogy's historical
+  control — an armed intermediary with its own revenue, subordinated by statute over a
+  century.** "The British state also had to conquer the East India Company; the
+  'conquests' in India became British only when Parliament asserted its rights to them"
+  (p. 213); the sequence — sovereignty in Bengal "in exchange for an annual tribute of
+  £400,000" after 1757, the Regulating Act 1773, Pitt's India Act 1784 and the Board of
+  Control, "Charter renewals in 1794, 1813, and 1833 progressively dismembered the
+  Company's independence, ultimately eliminating the Company itself in the wake of the
+  Indian Rebellion of 1857–58" (p. 209); the charter forfeit for taxes paid a day late,
+  1693 (p. 151). **Register: Stern's Company was "a body politic on its own terms",
+  not "an imitation, extension, or reflection of the national state" (p. 6) — describe
+  it as a sovereign corporation the state took over, not as a licensee reclaimed.**
+  **CORRECTION to the Sharman entry above: "a state within a state" is Wilson's
+  (Sharman n. 13; Boxer's for the VOC, n. 14), not Stern's; Stern's formula, which
+  Sharman took (n. 12 = Stern 2011: viii), is "a form of government, a corporation, a
+  jurisdiction".** With Aksan 2007 (intake B, ch11) p. 239 for the EIC army "from
+  roughly 90,000 in 1793 to about 230,000 in 1820" — the company-state at its most
+  armed while Parliament dismembered it.
+
+### Flags this intake touches (marked here; NOT edited in draft.md)
+
+- **§I, [GAP: McFarlane's 1945 article and Hicks await retrieval] — HALF-CLOSED.**
+  Hicks in (pp. 20, 147–48, 206); the 1945 BIHR text still wanted. The row stays OPEN
+  for McFarlane only.
+- **§II, [GAP: McFarlane's exact formulations await the BIHR article and Hicks] —
+  the same; HALF-CLOSED.**
+- **§III, [GAP: enforcement record awaits McKelvie] — CLOSABLE AT RENOVATION**, with
+  the figures at McKelvie pp. 39, 46, 51, 74, 77 and the oath at p. 23.
+- **§II, [GAP: Zmora for the post-1495 statistics] — CLOSABLE AT RENOVATION as a
+  narrative** (Zmora p. ix, p. 8); no statistics exist to supply.
+- **§II, the Kaminsky legal-institution sentence — CORRECTION PROPOSED**: hedge per
+  Zmora p. 8. See memo Revisions.
+- **§IV, the disanalogy — STRENGTHENED, not flagged**: Hicks p. 148 supplies the
+  medieval number; Stern pp. 209, 213 the historical control. See memo Revisions.
+- **RETRIEVAL LIST rows 2 (Hicks), 3 (McKelvie), 5 (Zmora) CLOSED; row 1 (McFarlane)
+  and row 4 (Vaughan, *Philip the Good*) stay OPEN.**

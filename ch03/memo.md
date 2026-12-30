@@ -777,3 +777,117 @@ itself.**
 
 STATUS: PENDING HUMAN REVIEW (December intake, 2026-12-30); earlier entries as
 recorded above.
+
+---
+
+### (2026-12-30 — Hicks, *Bastard Feudalism*; McKelvie, *The Statutes of Livery*; Zmora, *State and nobility*; Stern, *The Company-State*; all read in full; intake B. PENDING HUMAN REVIEW.)
+
+Assessments in research/assessments-2026-12-30-b/; pins and editions in sources.md
+under "Intake B of 30 December 2026". Nothing in draft.md is touched. **Three of the
+chapter's four gated pillars (Hicks, McKelvie, Zmora) arrived this afternoon; the 28
+December review found the chapter gated at three of four, and this entry records what
+each pillar bears.**
+
+**(a) CONFIRMS.**
+- **§III's statutory series and the 1504 act, in every particular** — McKelvie's
+  Timeline (p. x) and pp. 39–77. **§III's own phrase, "the monopoly asserted at the
+  level of paperwork", is vindicated by the enforcement record it was written
+  without**: no known crown prosecutions under Henry IV (p. 46), one indictment and a
+  three-year silence after 1429 (p. 51), 6.13 cases a year 1488–1503 rising to 8.7 in
+  1504–09, "these figures, however, remain low" (p. 77). **And the licensing principle
+  outlived the statute**, members of the king's spears swearing early in Henry VIII's
+  reign "that they would not retain anyone without the king's 'especialle licence'"
+  (p. 23).
+- **§I's substitution thesis and its antiquity** — Hicks p. 20 (*fief-rentes* from 1107;
+  contractual retaining by the mid-thirteenth century).
+- **CLAUDE.md §2's last link, stated by the standard synthesis** — Hicks p. 206, "In
+  future aristocrats were to be free to use their manpower not as they wished but only
+  as the monarch or the state permitted", with the licensing sequence 1346 → early
+  sixteenth century → 1595.
+- **§II's German sentence on tempo** — Zmora p. ix, "Feuds continued unabated until
+  the second half of the sixteenth century… the execution of Wilhelm von Grumbach in
+  1567", and p. 8, the 1495 outlawry "unconditionally and indefinitely". **The draft's
+  Grumbach sentence stands as written.**
+- **§IV's disanalogy, now with its medieval number** — see (c).
+
+**(b) CORRECTS.**
+- **§II's "the noble feud… was not lawlessness but a *legal institution*" (via
+  Kaminsky) is stronger than the specialist monograph allows.** Zmora p. 8: "Brunner's
+  view that the feud was legal was not uniformly shared by contemporaries. Precisely
+  this, however, is what Brunner's indiscriminate definition of the feud serves to
+  insinuate." **Proposed: a claimed right — "grounded", in the feuders' own doctrine,
+  in the noble's right to use force — contested by the Empire from 1495 and in
+  Westphalia earlier; Kaminsky kept as the open anchor, Zmora cited for the hedge. A
+  chapter-level register change; no spine ruling reached.**
+- **§II's [GAP: Zmora for the post-1495 statistics] asks for what does not exist.**
+  Zmora gives a narrative terminus (1567), not a count. The GAP closes as a narrative
+  and its word "statistics" should go.
+- **§I and §II's two McFarlane GAPs close by half.** Hicks is in; McFarlane's 1945 BIHR
+  text is not, and his "exact formulations" still want it. **The inadequate-kingship
+  thesis the GAP names can be carried from Hicks meanwhile, with the caution at (d).**
+- **"Private war" is a sixteenth-century coinage** (Zmora p. 122, Schwendi, 1570s) used
+  by §II for a fifteenth-century practice. A note, not a rewrite; and the voice ledger
+  should record that the term is not the period's.
+
+**(c) ADDS — proposals only, no draft text.**
+- **THE DISANALOGY, RESTATED WITH ITS NUMBER AND ITS CONCESSION (§IV).** Hicks p. 148:
+  Humphrey Stafford of Grafton drew 18 per cent of his income in 1449–50 — £57 of £331 —
+  from seven stewardships and annuities. **Proposed form: "eighteen per cent of one
+  gentleman's income in 1449–50, drawn from seven payers, against ninety-eight per cent
+  from one; and the medieval figure understates dependence, because an office was worth
+  more than its fee."** Kind as well as degree; and the concession stated before a
+  reviewer makes it. The 28 December review called the disanalogy "sharper than the
+  record"; **it is now exactly as sharp as the record, which is sharper than the draft.**
+- **THE DISANALOGY'S HISTORICAL CONTROL (§IV, one paragraph at T2) — Stern.** The
+  chapter has one case of a contractor converting finance into sovereignty (Sforza,
+  §V). **Stern supplies the case of an armed intermediary with its own revenue that the
+  state subordinated by statute rather than by force, over a century, and only after the
+  intermediary had done the conquering**: "not only did the East India Company have to
+  conquer India but the British state also had to conquer the East India Company"
+  (p. 213); tribute of £400,000 (1757), Regulating Act (1773), Board of Control (1784),
+  charters of 1794, 1813, 1833, extinction 1858 (p. 209). **The sequence is this book's
+  — autonomous fiscal-military capacity ended, the intermediary not (CLAUDE.md §2 gloss,
+  "subordination, not suppression") — and its tempo is the caution ch12 must carry.**
+  Register per Stern p. 6: a sovereign corporation the state took over, not a licensee
+  reclaimed.
+- **Hicks's own observation on the militia (p. 212) is useful to the disanalogy
+  before it is dangerous to the spine**: the Stuart magnates who officered the county
+  levies exercised private influence through a public instrument financed from the
+  rates — which is nearer the modern contractor than the medieval magnate. **One
+  sentence in §IV, marked (c).**
+- **The Bulmer scene (McKelvie pp. 26–27)** — Henry VIII staging a quarrel over a badge
+  to assert that a servant may have one master: §III's argument performed, and the
+  bridge to ch11 §II.
+- **The fee range (Hicks p. 147)** — a price list for a retinue, from 6s. 8d. to
+  Shrewsbury's £200.
+- **Maximilian's "*crimen conspiracionis und rebellionis*" (Zmora p. 30)** — an emperor
+  calling an assembly of armed intermediaries a conspiracy, and the knights answering in
+  the language of loyalty: §II's arrangement in its German dress.
+- **The statutes as evidence of changing standards, not worsening conduct** (Hicks
+  p. 120) — one clause for §III.
+
+**(d) CONTRADICTS — one item, and it reaches rulings; recorded and stopped.**
+**Hicks p. 212: "There was no significant decline in the military manpower of the
+nobility before 1607… they had made the militia into a further instrument and
+reflection of their private influence that obviated much of the need for their own
+private armies. Why incur military expenditure yourself when it could be financed from
+the rates?"** With p. 211 dismissing Raleigh's testimony as "almost wholly anecdotal,
+nostalgic and ill-founded". **At full strength: on the standard authority's evidence
+the English armed intermediaries were undiminished in manpower seventy years after the
+Tudor turn, and stopped keeping private armies because they had captured the state's
+instrument, not because they had been deprived of the means.** The chapter's best
+answer is sketched at critiques.md Objection 9 (decisive force, not manpower; the
+militia as dependence; the honest residue that the book has no account of the English
+intermediaries 1540–1640). **THIS REACHES CLAUDE.md §2 and its 29 September gloss,
+spine §8(i) Decision 8, and spine §8(g)(3). Roderick's. Not resolved here.** One
+further consequence for every chapter: **no Tudor testimony to the collapse of magnate
+power may be used in this book as evidence of it.**
+
+**(e) Procedural.** RETRIEVAL rows 2, 3, 5 CLOSED; row 1 (McFarlane 1945) and row 4
+(Vaughan, *Philip the Good*) OPEN. Five flags marked in sources.md: two HALF-CLOSED,
+two CLOSABLE AT RENOVATION, one CORRECTION PROPOSED.
+
+---
+
+STATUS: PENDING HUMAN REVIEW (intake B, 2026-12-30); earlier entries as recorded
+above.
