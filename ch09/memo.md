@@ -1661,3 +1661,37 @@ STATUS: Revisions 12 PENDING HUMAN REVIEW (intake, 2026-09-16); Revisions
 
 STATUS (Revisions 14): PENDING HUMAN REVIEW. Draft changed this run —
 see ch09/draft.md Revisions 3.
+
+## Revisions (2026-12-30 — Watts (excerpt, verification only); Ross, *Edward IV*; Tierney; Aksan — footnote uses; intake B. PENDING HUMAN REVIEW.)
+
+Assessments in research/assessments-2026-12-30-b/; pins in sources.md under "Intake B of
+30 December 2026". Nothing in draft.md is touched.
+
+**(a) CONFIRMS.** The method §II adopts without saying so — the manufactured royal will
+treated as a constitutional fact performing "a recognised public function" — is Watts's
+own, stated in his Introduction (pp. 7, 9).
+
+**(b) CORRECTS.** Nothing in the draft. **A nil verification, stated plainly**: §II's
+"artificial king" / "artificial royal will" (Watts, ch. 5, p. 127) and the footer's
+coinage-ledger credit are not verifiable from the excerpt, which is chapter 1 only.
+**Addition to the ledger**: Watts himself credits McFarlane's Wars of the Roses essay with
+anticipating "in sketch form many of the conclusions offered in this book" (p. 10 n. 39);
+when the ledger credits the phrases to Watts it should record the lineage.
+
+**(c) ADDS — proposals only.** (i) **Ross pp. 421, 423 as the Yorkist pole**: a king present
+enough to need no fiction, whose reign's constitutional quiet came from "the separation of
+the king's interests from those of the realm" — the inverse of §II's problem; one
+sentence, if §VI wants the comparison inside England before it crosses the Channel.
+(ii) **Tierney p. 11 and p. 5 n. 1 as footnotes**: the assembly summoned to strengthen the
+ruler that learns to constrain him, inside the Church; and Zabarella's inalienable
+*congregatio* as the medieval ancestor of the artificial-will argument. (iii) **Aksan
+p. 180 for the §8(g) wager**: the creation of modern armies in the West "a constitutional
+rather than a cultural issue".
+
+**(d) CONTRADICTS.** Nothing. **Nil finding on rulings.**
+
+**(e) Procedural.** Watts whole stays the critical-path want for §II; Ross, Tierney 1955,
+Aksan 2007a CLOSED.
+
+STATUS (this entry): PENDING HUMAN REVIEW (intake B, 2026-12-30); Revisions 14 and
+earlier as recorded above.

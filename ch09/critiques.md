@@ -506,3 +506,21 @@ splitting old §V; recorded at memo Revisions 14(D).
   office, and never used of any living person?
 - Does §IX rest on no instrument whose constitutional character was
   announced and not built?
+
+## Revisions (2026-12-30 — intake B, PENDING HUMAN REVIEW)
+
+1. **Objection 7 (the Bagehot bridge is anachronistic) — a medieval ancestor for the
+   argument, not the vocabulary.** Tierney 1955: 5 n. 1 (Zabarella: the *congregatio
+   fidelium* "could not irrevocably alienate its own inherent authority") and p. 11 (the
+   assembly summoned to strengthen the ruler that learns to constrain him) show the
+   artificial-will reasoning at work inside the Church a generation before 1454. The
+   bridge's caveat stands; the anachronism charge against the *reasoning* is weaker than
+   against the *names*. No spine ruling reached.
+2. **Objection 10 (Crouch and Stasavage: the improvised substitutes are the ornaments) —
+   a comparative footnote.** Aksan 2007: 180 locates the Western difference in the
+   creation of modern armies as "a constitutional rather than a cultural issue" — the
+   constitutional form was the variable in the West, which is what §8(g)'s second wager
+   assumes. Neutral between the objection and the answer; recorded for the register.
+3. **A verification note.** The Watts excerpt (ch. 1) verifies none of §II's Watts pins;
+   the chapter's load-bearing quotations remain unchecked against the page and the whole
+   book stays the want.

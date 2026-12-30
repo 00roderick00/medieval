@@ -860,3 +860,50 @@ unchanged. Citation forms as prescribed there.*
   (Charles VII's court — Decision 23 leaves it to ch05 and ch11);
   Chastellain t. VII (memo Revisions 12, unruled); Stasavage's Cortes;
   Suleyman; Ertman p. 93; Glete pp. 195, 212.
+
+## Intake B of 30 December 2026 — new entries (see research/assessments-2026-12-30-b/)
+
+- **Watts 1996 — PARTIAL excerpt (ch. 1, pp. 1–12 only)** (entry at ch05/sources.md,
+  intake B; **T2, PARTIAL**). **§II's "Watts, ch. 5, p. 127" — the "artificial king" and
+  the "artificial royal will" — is NOT IN THE EXCERPT; neither phrase occurs in chapter 1.
+  The footer's coinage-ledger claim that the phrases are Watts's remains unverified from
+  the repo's holdings.** What the excerpt gives: the method §II adopts (Skinner, p. 7;
+  the king–nobility relationship as "a recognised public function", p. 9); "inanity" as
+  his word (p. 9); and **p. 10 n. 39 — McFarlane's Wars of the Roses essay "anticipates
+  in sketch form many of the conclusions offered in this book". FOR THE COINAGE LEDGER:
+  the artificial-will reading has a McFarlane ancestor by Watts's own admission; the
+  ledger should record the lineage when it records the credit.**
+
+- **Ross 1974 — *Edward IV*** (master entry at ch05/sources.md, intake B; **T2**). USED
+  FOR **the Yorkist pole against the artificial king**: printed **p. 421**, "government by
+  the king in the interests of the king. Edward never escaped from the rather
+  old-fashioned proprietary notion of kingship implied in his own claim to the throne";
+  **p. 423**, "The very absence of constitutional conflict during the reign is largely due
+  to the separation of the king's interests from those of the realm." **A king present
+  enough to need no fiction, and the constitutional quiet that followed from his
+  separating his interests from the realm's — the inverse of §II's problem, and of
+  Bagehot's division, in one sentence.**
+
+- **Tierney 1955 — *Foundations of the Conciliar Theory*** (master entry at
+  ch02/sources.md, intake B; printed = PDF − 12; **T2**). USED FOR **two footnotes**:
+  **p. 11**, the pattern inside the first universalism — "Representative assemblies, at
+  first summoned to enhance the authority of the ruler, could learn to give a corporate
+  expression to such protests and might eventually take advantage of a disputed
+  succession" — the Church-side analogue of the manufactured assembly; **p. 5 n. 1**,
+  Zabarella's Roman-law argument that the *congregatio fidelium* "could not irrevocably
+  alienate its own inherent authority", against the jurists' view that the Roman people
+  had irrevocably alienated theirs to the Emperor — **where the artificial-will argument
+  has a medieval ancestor.**
+
+- **Aksan 2007 — *Ottoman Wars 1700–1870*** (master entry at ch11/sources.md, intake B;
+  **T2**). USED FOR **one footnote on the §8(g) wager**: printed **p. 180**, the Russian
+  and Ottoman military revolutions differ from western Europe's, "where the question of the
+  creation of modern armies was a constitutional rather than a cultural issue". **The
+  Western peculiarity located exactly where the book's second wager puts it.**
+
+### Flags this intake touches (marked here; NOT edited in draft.md)
+
+- **§II, "Watts, ch. 5, p. 127" and the footer's coinage credit — UNCHANGED, UNVERIFIED
+  from the excerpt**; lineage note (p. 10 n. 39) for the ledger PROPOSED.
+- **RETRIEVAL**: Watts whole OPEN (Cambridge Core); Ross, Tierney 1955, Aksan 2007a
+  CLOSED.
