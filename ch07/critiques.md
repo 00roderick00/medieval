@@ -400,3 +400,21 @@ Pins verified in the sidecars (sources.md block of this date).*
    file (RE-SOURCE OR CUT; Najemy's figures at p. 165). Re-attribute and re-figure; the
    objection's force against the Italian case diminishes once the absorption is documented
    rather than inferred.
+
+## Revisions (2026-12-30 — intake D, PENDING HUMAN REVIEW)
+
+8. **Objection 6 (Blickle) — a second specialist on the absorption, at T2 synthesis.**
+   Robisheaux (Handbook vol. 1, pp. 99–102) states Blickle's communalism and assesses it: the
+   commune "the primary unit of political organization" in 1525, its autonomy "increasingly"
+   curtailed by the territorial state by 1600. This is the chapter's "shaped, not prevented" with
+   the shaping documented over three generations; it does not dissolve Blickle's disagreement
+   (the rows (iiiiii) stand) but it shows the absorption as the specialists' consensus outcome.
+   No ruling reached.
+9. **Objection 5 (the German limb) — the Empire's 1495 in two authors.** Press (Handbook p.
+   447) and Isenmann (Bonney 1999: 266): the Landfriede and the Common Penny, the latter failing
+   against "the Empire's territorial structure" — justice asserted, fisc refused. The German
+   limb's Empire sentence in §V is no longer thin; the Swabian League's hire stays on its own
+   carriers.
+10. **A housekeeping item.** RETRIEVAL item 9 (the Handbook) is CLOSED for vol. 1; the volume
+    contains no Blickle chapter, and the outline's "comparative frame" is carried by
+    Robisheaux and Press. Vol. 2 (1995) is OPEN and not critical-path.

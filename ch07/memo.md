@@ -1077,6 +1077,37 @@ RENOVATION; one STANDS with a replace available.
 
 ---
 
-STATUS: PENDING HUMAN REVIEW (intake C, 2026-12-30); PENDING HUMAN REVIEW (intake B,
-2026-12-30); PENDING HUMAN REVIEW (December intake, 2026-12-30); earlier entries as recorded
+### (2026-12-30 — Brady, Oberman & Tracy (eds), *Handbook of European History 1400–1600*, vol. 1 (1994), read at Robisheaux, Chevalier, Loades, Press, Mallett and Tracy; with Isenmann (Bonney 1999) and Ágoston 2005 at their ch07 pins; intake D. PENDING HUMAN REVIEW.)
+
+Assessment in research/assessments-2026-12-30-d/Brady-Oberman.md (Bonney.md, Agoston.md for the
+pins); pins in sources.md under "Intake D of 30 December 2026". Nothing in draft.md is touched.
+
+**(a) CONFIRMS.** §VI's "shaped, not prevented" in the Handbook's own frame: Robisheaux has the
+village commune rising to "new prominence" in the fifteenth and early sixteenth centuries,
+carrying 1525 as "the primary unit of political organization", and curtailed by the territorial
+state by 1600 (pp. 99–102) — Objection 6's absorption from a second specialist. §VI's Praguerie
+clause (Chevalier p. 374). §V's Empire — the monopoly of justice asserted in 1495 and the fisc
+that failed to follow (Press pp. 446–447; Isenmann pp. 265–266: the Common Penny "too antithetical
+to the Empire's territorial structure").
+
+**(b) CORRECTS.** Nothing. **RETRIEVAL item 9 is CLOSED for vol. 1 with the note that the Handbook
+has no Blickle chapter** — the outline's "comparative frame" is Robisheaux's and Press's, and
+Blickle is in repo on his own monograph (intake C).
+
+**(c) ADDS — proposals only.** (i) Robisheaux pp. 99–102 as the T2-synthesis carrier for §VI's
+absorption, beside Blickle. (ii) Press p. 447 and Isenmann p. 266 for §V's Empire — two authors,
+one failure. (iii) Chevalier pp. 382–383 — the taille's moral limit, "evidence of tyranny" if
+spent on anything but the army — for §VI's legitimacy clause and for the Coda's §8(g) question.
+(iv) Loades p. 410's parliaments/Estates-General pairing for the English/French contrast. (v)
+Ágoston 2005: 23 on the Habsburgs' standing army "only under Leopold I" for §V's lateness.
+
+**(d) CONTRADICTS.** Nothing. **Nil finding on rulings.** Blickle's objection (critiques Objection
+6) and its rows (iiiiii) are unchanged.
+
+**(e) Procedural.** Item 9 CLOSED (vol. 1), vol. 2 OPEN. Flags: two CORROBORATED/CONFIRMED; one
+STRENGTHENED (§V Empire); the intake C RE-SOURCE OR CUT on the two 1525 sentences UNCHANGED.
+
+STATUS: PENDING HUMAN REVIEW (intake D, 2026-12-30); PENDING HUMAN REVIEW (intake C,
+2026-12-30); PENDING HUMAN REVIEW (intake B, 2026-12-30); PENDING HUMAN REVIEW (December intake,
+2026-12-30); earlier entries as recorded
 above.

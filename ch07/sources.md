@@ -719,3 +719,58 @@ the draft itself makes. Added as an additional unit and reported as such.*
   stated disanalogy for 1525** (pp. 187–188).
 - **RETRIEVAL**: items 6 and 7 (Blickle limb) CLOSED; Scott & Scribner already in; Najemy ch. 10
   (1434) not read — the signorial outcome stays on other authority.
+
+## Intake D of 30 December 2026 — new entries (see research/assessments-2026-12-30-d/)
+
+- **Brady, Oberman & Tracy 1994 — Thomas A. Brady, Jr., Heiko A. Oberman and James D. Tracy
+  (eds), *Handbook of European History 1400–1600: Late Middle Ages, Renaissance and Reformation*,
+  vol. 1, *Structures and Assertions* (Brill, 1994).** `corpus/retrieved/` (sidecar
+  `text-2026-12-30-d/brady-oberman-handbook-vol1.txt`); **printed = PDF − 26.** **T2 synthesis.**
+  **RETRIEVAL LIST item 9 CLOSED for vol. 1 (the comparative frame); vol. 2 (*Visions, Programs
+  and Outcomes*, 1995) OPEN, not critical-path. There is no Blickle chapter — Blickle is assessed
+  in Robisheaux's (pp. 99–100) and cited by Press (p. 460 n. 53).** Full entry at ch10/sources.md
+  intake D. USED FOR **§§V–VI**:
+  - **Robisheaux, "The Peasantries of Western Germany, 1300–1750", pp. 99–102 — Blickle's
+    communalism assessed by a second specialist**: the village commune "rose to new prominence
+    in the fifteenth and early sixteenth centuries"; "seigneurial authority and even state
+    authority rested to a large degree" on it (pp. 99–100); the commune "the primary unit of
+    political organization, in the German Peasants' War of 1525" (p. 102); and by 1600 its
+    autonomy "increasingly" curtailed by the territorial state (p. 102) — **§VI's "shaped, not
+    prevented" and Objection 6's absorption in the Handbook's frame: the commune carried the
+    rising and was then built into the state's administration.**
+  - **Press, "The Habsburg Lands: the Holy Roman Empire, 1400–1555", pp. 446–447 — the imperial
+    reform package for §V's Empire and the Coda's**: the Landfriede of 1495 and the
+    Kammergericht (p. 446); the Common Penny "the Empire's first direct imposition on the
+    subjects of the territorial princes, soon proved too antithetical to the Empire's
+    territorial structure" and gave way to the Matrikularsteuer in 1521 (p. 447) — **the
+    Empire's monopoly of justice without the fiscal substrate, from the Reich historian.**
+  - **Chevalier p. 374** (the Praguerie of 1440 and the princes' 1442 programme: "control of the
+    royal council, and consultation with the Estates General") — §VI's "the Praguerie's pensions
+    rearranged the French court" at T2 synthesis; **Chevalier pp. 382–383 — the moral limit of
+    the taille** ("explicitly tied to the maintenance of a highly disciplined professional army
+    … All other uses … were considered evidence of tyranny") for §VI's legitimacy clause.
+  - **Loades p. 410**: Henry VII's six parliaments to 1497 and one in 1504; Francis I's
+    thirty-three years without an Estates-General — §VI's English/French contrast in two
+    figures.
+- **Bonney 1999 — Isenmann, "The Holy Roman Empire in the Middle Ages", pp. 265–268.** Full
+  entry at ch10/sources.md intake D. For §V: the Hussite contribution of 1422, "the first
+  extraordinary repartition tax … assessed not in money but in small military units of lances"
+  (p. 265); the Common Penny of 1495 "principally linked to war … to support the military forces
+  used against those who broke the public peace" (p. 266) — the Empire's two attempts at a
+  campaign-tempo fisc, both failed.
+- **Ágoston 2005, p. 23**: the Habsburgs "possessed the first permanent troops of any importance
+  during the Thirty Years War" and a standing army "only under Leopold I" — the Empire's
+  lateness from the Ottomanist. Full entry at ch11/sources.md intake D.
+
+### Flags this intake touches (marked here; NOT edited in draft.md)
+
+- **§VI, "the fright of 1525 became the princes' mutual-aid compact at Speyer" and "Shaped, not
+  prevented" — CORROBORATED at T2 synthesis** (Robisheaux pp. 99–102: the commune's rise, its
+  carrying of 1525, its curtailment by 1600). Objection 6's absorption limb gains a second
+  specialist; the two 1525 sentences flagged RE-SOURCE OR CUT at intake C are UNCHANGED by this.
+- **§V, the Empire (the Swabian League's hire; justice without a fisc) — STRENGTHENED**: Press
+  pp. 446–447 and Isenmann pp. 265–266 on 1495 (Landfriede; Common Penny's failure against "the
+  Empire's territorial structure").
+- **§VI, "the Praguerie's pensions rearranged the French court" — CONFIRMED** (Chevalier p. 374).
+- **RETRIEVAL**: item 9 CLOSED (vol. 1); vol. 2 OPEN; the Blickle limb (item 7) was CLOSED at
+  intake C and is unaffected.
