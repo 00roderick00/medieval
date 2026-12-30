@@ -2291,3 +2291,13 @@ Findings that STEP 2 must carry:
 - **Guéhenno** — not engaged; one Appendix A sentence; French title *La fin de la démocratie* bears on §8(g) — noted, not proposed. T3. Row 193 closes.
 
 Session 3 next: Oman II, la Marche t. IV.
+
+### Intake D — STEP 1, session 3 complete; STEP 1 COMPLETE (30 December 2026)
+
+Two further assessments committed: **LaMarche-t4.md** and **Oman-II.md**. Twelve of twelve written.
+- **La Marche t. IV (T1)** — the *Estat de la maison*'s artillery passage read at iv. 90 (printed = PDF − 172 confirmed): **DeVries 1998: 138 misreads it** — la Marche gives "plus de deux mille chariotz" for the artillery alone and "trois cens bouches d'artillerie … sans les hacquebuttes et couleuvrines dont il a sans nombre"; the ch10 §V "300 carts of guns" is to be **RE-SOURCED at renovation, not cut** (P43-h watchlist item resolved; Neuss "thicker than rain" stays on the watchlist). Artillery >60,000 livres a year (pp. 89–90); >20,000 combatants (p. 88); a gentleman per bombard, winter war (pp. 90–91). **Row: t. IV CLOSED; tomes I–III OPEN** (Montlhéry, Conflans, Neuss, Nancy are there).
+- **Oman II (T3/T2 baseline)** — **STEP 0's offset (−26) was wrong**; anchors: p. 226 = PDF 268, p. 265 = PDF 309, p. 384 = PDF 432, p. 400 = PDF 448, p. 432 = PDF 482. Bean's "sixty successful siege-operations in a year and four days" VERIFIED at p. 226; the *compagnies* page VERIFIED at p. 432 (no payroll sum there); Howard's ii. 384 is Agincourt. Formigny and Castillon MATCH ch06; Talbot "cannon-ball" (p. 404) is the older tradition against the Introduction's documented axe. **The ch06/ch10 §VII RE-SOURCE OR CUT on "a sentence and a figure from Oman" is CLOSABLE AT RENOVATION. Row: Oman CLOSED (both volumes in repo).**
+
+Items reaching a ruling or CLAUDE.md §1–2 in this run, all stopped: Henneman 1999 p. 118 (1440 collection) v. **Decision 12**; Ágoston p. 59 (walls as the scope condition) v. **CLAUDE.md §2**; Rollo-Koster pp. 154–159 (Avignon's fisc) v. **CLAUDE.md §2** third term and the Introduction's "no fisc". Bonney's periodisation reaches **§1 claim 2** as Parker's did (consecutive windows). None DEFEND-tier.
+
+STEP 2 next, in the instruction's order: ch10, ch11, ch06, ch02, ch04, ch01, ch07, intro, coda, appendix-a.
