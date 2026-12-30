@@ -327,3 +327,12 @@ Pins verified in the sidecars (sources.md block of this date).*
    resistance to fiscal reach, and a reviewer who found the keys and the
    black clothing in this chapter would be right to ask what they were
    proving. The pins stay in sources.md unspent.
+
+## Revisions (2026-12-30 — intake B, PENDING HUMAN REVIEW)
+
+5. **Objection 5 (partisan sources, English weighting) — the Yorkist risings' evidence
+   graded by their historian.** Ross 1974, Appendix IV (pp. 439–40): Vergil "the most
+   obviously contrived", the Redesdale evidence "very doubtful"; Appendix V (pp. 441–42):
+   the official account of Lincolnshire 1470 "possessing a substantial accuracy". Where
+   §§V–VI classify the 1469–71 risings, they should carry Ross's grading of the evidence
+   with the classification. No spine ruling reached.

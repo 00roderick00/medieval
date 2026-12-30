@@ -956,3 +956,40 @@ finding.**
 
 STATUS: PENDING HUMAN REVIEW (December intake, 2026-12-30); earlier entries as
 recorded above.
+
+---
+
+### (2026-12-30 — Ross, *Edward IV*; Allmand, *The Hundred Years War* (2001 revised edn); Watts (excerpt, verification only). Read; intake B. PENDING HUMAN REVIEW.)
+
+Assessments in research/assessments-2026-12-30-b/; pins in sources.md under "Intake B
+of 30 December 2026". Nothing in draft.md is touched. **This chapter is not in intake
+B's main line; three works touch it at the edges.**
+
+**(a) CONFIRMS.** §I's premise — the French reconquest as the erosion of the English
+*administrative* position in Normandy before its wreckage reached Kent — in the standard
+textbook's words: "English military power, together with its dependent legal and
+administrative authority, was eroded away" (Allmand 2001: 58). The Formigny date stands
+(Allmand's "April", p. 40; Vale's table, 15 April).
+
+**(b) CORRECTS.** Nothing in the draft. **A nil verification stated plainly**: §I's
+"(Watts, ch. 6)" characterisation of the 1445–50 court regime is not in the Watts
+excerpt (chapter 1 only); the mapping ch. 6 = 1445–50 is confirmed (Watts p. 12), the
+sentence is not. It stays as it is until the whole book arrives.
+
+**(c) ADDS — proposals only.** (i) **A use-rule for §§V–VI** on the 1469–71 risings
+(Ross 1974: 377, 439–42): the risings were magnate-managed in form; the one documentary
+grievance Ross finds is a tax (the 1464 clerical "gratuitous subsidy"); and the sources
+for the first rising of Redesdale are, in his words, "very doubtful". **The chapter's
+taxonomy fits both facts, and should state neither more firmly than Ross states the
+evidence.** (ii) **Allmand's legitimacy pairing (p. 58)** — firepower with "legitimate
+and effective rule" — for the §I sentence on why the Norman towns opened their gates,
+if the chapter wants the French side in one clause.
+
+**(d) CONTRADICTS.** Nothing. **Nil finding on rulings.**
+
+**(e) Procedural.** Ross, Allmand CLOSED; Watts whole OPEN.
+
+---
+
+STATUS: PENDING HUMAN REVIEW (intake B, 2026-12-30); PENDING HUMAN REVIEW (December
+intake, 2026-12-30); earlier entries as recorded above.

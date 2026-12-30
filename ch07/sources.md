@@ -530,3 +530,49 @@ the draft itself makes. Added as an additional unit and reported as such.*
   EPUB without printed pagination, and the pins are to be re-set to the printed page
   before press" — IS DISCHARGED.** Every element of the Cologne series is verified at
   printed pp. 115–116, and the draft's own disclaimer about 1512 is confirmed.
+
+## Intake B of 30 December 2026 — new entries (see research/assessments-2026-12-30-b/)
+
+- **Ross 1974 — *Edward IV*** (master entry at ch05/sources.md, intake B; segment
+  offsets at the sidecar head; **T2**). USED FOR **§V–VI's taxonomy — the 1469–71 risings
+  against the form of the propertied revolt**:
+  - **The one documentary grievance is a tax, printed p. 377**: Edward's "gratuitous
+    subsidy" of 6d in the pound taken from the clergy in 1464 under cover of a crusade
+    appeal, "clearly made under compulsion from the Crown… There was at least sufficient
+    suspicion of this for the rebels in 1469 to include it amongst their charges of royal
+    mismanagement."
+  - **The evidential severity, Appendix IV, pp. 439–40**: Polydore Vergil's account "is
+    also the most obviously contrived, and of very late date to be reliable"; Scofield's
+    three-rising reconstruction "has been followed above, but it must be emphasized how
+    very doubtful is the evidence, especially for the first rising of Redesdale." **Appendix
+    V, pp. 441–42**: Warwick and Clarence implicated in Lincolnshire 1470 — "the official
+    versions of the rebellion must be regarded as possessing a substantial accuracy"; the
+    only evidence it was Lancastrian is Warkworth's, "which he then proceeds to reject".
+  - **Use-rule**: the risings were magnate-managed rather than propertied-communal in
+    form, and the one grievance Ross finds is fiscal. Both fit the chapter's taxonomy;
+    **neither may be stated more firmly than Ross states the evidence.**
+
+- **Allmand 2001 — *The Hundred Years War*, revised edn** (master entry at
+  ch06/sources.md, intake B; printed = PDF − 16; **T2/T3 boundary, textbook**). USED FOR
+  **§I's premise — what arrived in Kent**: printed **p. 58**, "Over a decade… English
+  military power, together with its dependent legal and administrative authority, was
+  eroded away"; the places opened their gates "to the side which not only controlled more
+  firepower but claimed with greater vigour to represent legitimate and effective rule".
+  **The French reconquest as the erosion of the English administrative position in
+  Normandy — the structural background the chapter states before the bill for Normandy
+  reaches Kent.** And **p. 40**, "the defeat of the English at Formigny in April 1450"
+  (month only; 15 April is Vale's table and the drafts' date).
+
+- **Watts 1996 — PARTIAL excerpt (ch. 1 only)** (entry at ch05/sources.md, intake B).
+  **§I's pin "(Watts, ch. 6)" — the court regime of 1445–50 as a household government
+  concentrating access and patronage in a narrow circle — is NOT IN THE EXCERPT.** What the
+  excerpt confirms is the mapping: Watts's ch. 6 covers "1445 to 1450" (p. 12), so §I's
+  pin is to the right chapter. **The characterisation remains unverified from the repo's
+  holdings; the whole book stays the want.**
+
+### Flags this intake touches (marked here; NOT edited in draft.md)
+
+- **§I, "(Watts, ch. 6)" — UNCHANGED, mapping confirmed, text unverified.**
+- **§§V–VI, the 1469–71 risings — a T2 use-rule entered** (Ross pp. 377, 439–42): the
+  evidence is weaker than the standard narrative suggests.
+- **RETRIEVAL**: Ross CLOSED; Allmand CLOSED; Watts whole OPEN (Cambridge Core).
