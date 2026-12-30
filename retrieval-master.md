@@ -1836,3 +1836,92 @@ McKelvie, Ross: none. Watts: nil.
 
 **STEP 2 follows in the instructed order:** ch03, ch06, ch10, ch05, ch08, ch11, ch12,
 ch02, ch07, ch09, ch00-intro, appendix-a.
+
+### Intake B — STEPS 2 and 3 complete (2026-12-30); rows flipped, rows still open
+
+**STEP 2 (integration) complete**, in the instructed order — ch03, ch06, ch10, ch05,
+ch08, ch11, ch12, ch02, ch07, ch09, ch00-intro, appendix-a — **plus appendix-b and
+appendix-c memo notes in the appendix unit** (Zmora's Empire row pins; Aksan's Ottoman
+ending; Hicks's caution for England; Dalrymple 1761 as the timetable caveat's epigraph).
+Twelve commits, one per unit. Every entry is a `sources.md` entry at tier with printed
+pins, a memo Revisions entry in (a)–(e) form marked PENDING HUMAN REVIEW, a
+`critiques.md` objection or Revisions item, or a flag marked in place. No `draft.md`
+was touched.
+
+**STEP 3: assembly confirmed unchanged — 123,801 words, 295 endnotes, 156 flags (TRANS.
+CLAUDE 72, BRIDGE 21, GAP 48, RE-CHECK AT PRESS 15), exactly as the instruction
+specifies. No draft.md, spine.md, CLAUDE.md, brief.md or outline.md was touched, and
+nothing under research/review-2026-12-28/ was read into the provenance chain. Fourteen
+register rows appended to the rulings sheet, (mmmmm) to (zzzzz). Report at
+research/intake-report-2026-12-30-b.md.**
+
+### Rows CLOSED by intake B (the STEP 0 flips confirmed after reading)
+
+**Parker** (row 46; **edition recorded: 2nd edn 1996 with the Afterword** — the filename's
+1988 is the first edition's); **Hicks/McKelvie** (row 67, both limbs; the Hicks limb of
+row 92); **Zmora 1997** (row 68 — the Brunner limb stays OPEN; row 89, Zmora 2011 and
+Algazi, UNCHANGED and now wanted for one ch08 quotation); **Ross** (California 1974);
+**Vale** (row 41, Georgia 1981); **Allmand** (row 43, **the 2001 revised edition**);
+**Stern** (row 981); **Bratton 2015** (row 638 — the print-paginated copy supersedes the
+September partial scan for citation; the scan is kept); **Tierney** (row 53 — **CLOSED
+for the 1955 text only**; see below); **Aksan** (row 984 — **wrong in title and purpose;
+flipped as Aksan 2007a, *Ottoman Wars 1700–1870*, IN REPO**).
+
+### Rows marked PARTIAL, SUPERSEDED, or re-targeted
+
+- **Watts** (row 32) — **PARTIAL**: the arrival is Cambridge Books Online chapter 1
+  (pp. 1–12) and verifies none of the six draft pins (ch05 p. 123, p. 127 ×2; ch07
+  ch. 6; ch09 p. 127; the ch09 coinage credit). The row's "Chs. 5 and 6 IN REPO" refers
+  to earlier partial material and is not confirmed by this file. **Whole book wanted;
+  the route is the one the row states (Cambridge Core alumni) — NOW — DO NOT BUY.**
+- **Tierney** (row 53) — the file is the **1955 text (1968 reprint)**, not the 1998
+  enlarged edition the filename and the row's route name. **Row re-split: 1955 CLOSED;
+  Tierney 1998 (foreword) OPEN at LOW.** **NEW ROW: a Constance narrative study (Stump,
+  or Oakley, or the 1998 foreword) for the events of 1415–17 — the half of ch02 §II's
+  GAP Tierney does not close.** LOW.
+- **Bratton 2015 partial scan** (`corpus/retrieved/the stack .pdf`) — superseded for
+  citation by the print-paginated copy. Kept. **ch12 memo Rev. 12's "nothing in the repo
+  shows true printed page images" is superseded.**
+- **Bratton 2026** (row 798) — **OPEN, unchanged**: "Hemispherical Stacks" is cited from
+  the 2026 text; the 2015 pins no longer need it.
+- **Aksan 2002** — **NEW ROW**: Virginia Aksan, "Ottoman Military Recruitment Strategies
+  in the Late Eighteenth Century" (or the article Sharman n. 70 cites at p. 256) — **one
+  figure only**, the EIC-outspent-the-sultan comparison 1768–70 that ch11's apparatus
+  cites to "p. 112" (Sharman's page). LOW; the apparatus is corrected to say "via
+  Sharman; article OPEN" (rulings row (ppppp)).
+- **Lynn, "The *trace italienne* and the Growth of Armies: The French Case", in Rogers
+  (ed.), *The Military Revolution Debate* (1995), pp. 169–99** — IN REPO (the Rogers
+  volume); **recorded here because ch06/critiques.md Revisions 8 attributed its Vauban
+  figure (p. 185) to Parker "p. 353"** — rulings row (mmmmm).
+
+### Still OPEN on the critical path after both runs of 30 December
+
+*Run A's list re-stated with intake B's consequences; nothing in intake B touched items
+1–5 or 8–10 of run A's list.*
+
+1. **Henneman, vol. ii** — OPEN, PROMOTED (run A); unchanged.
+2. **Oman, vol. II** — OPEN, PROMOTED (run A); unchanged. Parker p. 158's endorsement of
+   Rogers does not substitute for Oman II p. 226 on Bean's figure.
+3. **Davis, *Paston Letters and Papers*, Parts I–II** — OPEN, sharpened (run A);
+   unchanged; the two RE-SOURCE OR CUT Paston pins still wait on it.
+4. **Vaughan, *Philip the Good*; la Marche, *L'estat de la maison*** — OPEN; unchanged.
+5. **Chastellain, tome III** — OPEN for the unread pages only; unchanged.
+6. **Watts, *Henry VI*, WHOLE** — **OPEN and PROMOTED by intake B**: three chapters'
+   load-bearing pins (ch05 §II, ch07 §I, ch09 §II) and the ch09 coinage credit are
+   unverified at the page; the excerpt proved the mapping and nothing else.
+7. **Griffiths, *The Reign of King Henry VI*; Wolffe, *Henry VI*** — OPEN; unchanged;
+   Griffiths is what ch05 §II's GAP still names.
+8. **Hoyle; Grummitt 1999 at the page** — OPEN; ch11 §II's dispute sentence is to be
+   re-worded (row (ooooo)) and the Grummitt side wants its own pins.
+9. **Zmora 2011, *The Feud in Early Modern Germany*; Brunner; Algazi** — OPEN; **Zmora
+   2011 PROMOTED to MED** for the one ch08 §III quotation not in the 1997 monograph (row
+   (qqqqq)).
+10. **Tierney 1998 (foreword); a Constance narrative study** — OPEN, LOW (new).
+11. **Aksan 2002** — OPEN, LOW, one figure (new).
+12. **Bratton 2026** — OPEN; unchanged.
+13. **McFarlane 1945 (BIHR, the "under-mighty" dictum)** — OPEN; McKelvie p. 3 is a T2
+    carrier for the proposition meanwhile.
+14. **Samaran II; Blockmans 1998; the English Eisenstein; Harvey 1991; Chambers &
+    Pullan; Wolfe; Kantorowicz; Mallett & Hale; Strayer & Munro p. 115; the 1439
+    ordonnance text; the Public Weal witness; the Veritas 2020 Scott repagination** —
+    ALL OPEN AND UNCHANGED by intake B.
