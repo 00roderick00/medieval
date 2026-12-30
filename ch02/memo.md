@@ -964,5 +964,47 @@ Routledge 2010). Flags marked in sources.md: one CLOSABLE AT RENOVATION (re-word
 one CONFIRMED with a carrier offered; one (b) contested recorded; Objection 5's [UNVERIFIED —
 RETRIEVAL] markers adjudicable.
 
-STATUS: PENDING HUMAN REVIEW (this entry — intake C, 2026-12-30); PENDING HUMAN REVIEW
-(intake B, 2026-12-30); earlier entries PENDING as before; the memo body REVIEWED as before.
+### (2026-12-30 — Rollo-Koster, *Avignon and Its Papacy, 1309–1417* (2015), read at the Introduction, ch. 1, ch. 3 and ch. 5; with Partner (Bonney 1999) and Tracy (Handbook) at their ch02 pins; intake D. PENDING HUMAN REVIEW.)
+
+Assessment in research/assessments-2026-12-30-d/Rollo-Koster.md (Bonney.md, Brady-Oberman.md for
+the pins); pins in sources.md under "Intake D of 30 December 2026". Nothing in draft.md is touched.
+
+**(a) CONFIRMS.** §II's Avignon template exactly as drafted: the "capture" was contemporary
+perception and Petrarchan polemic — "acid-tongued propaganda" (p. 2), the "so-called Babylonian
+Captivity" (p. 23), Clement V "stigmatized as a puppet" against the modern reading (pp. 23, 44).
+**RETRIEVAL item 3's question is answered in the memo's favour: polemic, not fact; the [CONTESTED]
+and [UNVERIFIED — RETRIEVAL] markers above are adjudicable.** The structural point — that
+perception was "constitutionally sufficient" to cost the universal authority its impartiality —
+is the book's and is untouched.
+
+**(b) CORRECTS — one register item, and it reaches doctrine.** §III's disanalogy rests on Morris's
+twelfth-century figures (the 1192 census; "no one can make war without pay") and the draft's
+phrasing is that the universalism "could not pay for force". Rollo-Koster ch. 5 shows the Avignon
+papacy with a centralised fisc "to the highest degree" (Partner p. 361), revenues of 228,000 to
+481,000 fl. a year with "a surplus that freed the pontiffs from borrowing" (p. 155), and a
+collectorate in every diocese (p. 159) — and p. 88 shows it breaking on a single Italian war
+(1,549,000 fl. against a reign's 1,811,622). **"Could not pay for force" stands; any formulation
+that says or implies "no fisc" does not.** The disanalogy should be re-stated as *a fisc without a
+sword*: reach and revenue, but no armed force the revenue could pay at campaign tempo. That is
+CLAUDE.md §2's gloss on "administrative capacity" — "assess, collect and pay at campaign tempo" —
+made load-bearing by a case; **it reaches §2's third term and the Introduction's statement of the
+universalisms (critiques.md Objection 7). Stopped; Roderick's.**
+
+**(c) ADDS — proposals only.** (i) Partner's fifteenth-century series (1426: 170,000 fl.; 1462:
+471,694; 1480: 315,979; 1525: 475,989 — Bonney 1999: 364 n. 4) for §III's comparison with France
+and Venice. (ii) Tracy p. 566: the Papacy's funded debt from 1526 — the universalism borrowed only
+once it was a territorial state — for §III's annexation paragraph. (iii) Rollo-Koster p. 150 ("the
+Church's independence rested on its financial autonomy") as the one-sentence statement of what
+the three churches of §V have and the Avignon papacy had. (iv) Guéhenno p. 47 ("a new empire …
+not governed by an emperor") at T3 for §V, if the Appendix A entry is accepted.
+
+**(d) CONTRADICTS.** The fisc, as above — stated at full strength at critiques.md Objection 7 and
+answered GOOD (collection at the tempo of vacancies and jubilees, not of sieges; p. 88 the proof).
+Nothing else. **One item reaches CLAUDE.md §2; stopped.**
+
+**(e) Procedural.** RETRIEVAL item 3 CLOSED (row 204). Flags marked in sources.md: one CONFIRMED
+(the polemic reading, with a name to enter); one REGISTER CORRECTION PROPOSED ("a fisc without a
+sword"), reaching §2 and stopped; one ADD (Partner's series); the Haec Sancta [GAP] UNCHANGED.
+
+STATUS: PENDING HUMAN REVIEW (this entry — intake D, 2026-12-30); PENDING HUMAN REVIEW (intake
+C, 2026-12-30); PENDING HUMAN REVIEW (intake B, 2026-12-30); earlier entries PENDING as before; the memo body REVIEWED as before.

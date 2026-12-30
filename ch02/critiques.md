@@ -411,3 +411,60 @@ kept at that level. No spine ruling reached.
    universalisms" describes the degenerate phase Wight names; Schmitt's objection describes
    the constitutional theory both parties professed. The chapter already holds both; it can
    now cite the sentence that does.
+
+## Objection 7 — The universalism had a fisc: Avignon's collectorate was "administrative capacity" a century before the artillery state, and without the weapon (**intake D, 30 December 2026**)
+
+**Steelman, at full strength, in the historian's words.** The book's disanalogy for its three
+churches is that the medieval universalism "could not pay for force", and it rests on
+twelfth-century figures (Morris 1989: 214–15). But the Avignon papacy of 1309–1377 built
+exactly the thing CLAUDE.md §2 names as the chain's third term. "The Church's independence
+rested on its financial autonomy" (Rollo-Koster 2015: 150); John XXII was "the architect of
+the centralization" (p. 154); the revenue series runs from 228,000 florins a year under John
+XXII to 481,000 under Gregory XI, "a surplus that freed the pontiffs from borrowing" (p. 155),
+collected by a collectorate that reached every diocese in Latin Christendom (p. 159). The
+fiscal historians agree: the Avignon system was developed "to the highest degree" (Partner, in
+Bonney 1999: 361–362). **If a universal authority could assess and collect across a continent
+in 1350 with no cannon and no standing army, then "administrative capacity" does not require
+the weapon, and the chain's third term floats free of its first.** Worse for the book's
+Introduction: wherever it says or implies that universalisms have reach but no fisc, Avignon
+is the counter-example from the book's own template.
+
+**The chapter's answer (my grade: GOOD — and the refinement it forces is one the book should
+want).** *(i) The gloss is already the answer.* CLAUDE.md §2 defines administrative capacity as
+"the capacity to assess, collect and pay *at campaign tempo*". The collectorate collected
+annates, tenths and vacancies at the tempo of benefices and jubilees. Asked to pay for force at
+the tempo of a war, it broke at once: Innocent VI's Italian campaigns cost 1,549,000 florins
+against a whole reign's income of 1,811,622 (Rollo-Koster p. 88), and the surplus became debt.
+Avignon is the proof that collecting capacity without a sword to pay is not the chain's third
+term; it is a tribute system of great reach. *(ii) The fisc paid a court, not a train.* Nothing
+in the Avignon budget is a permanent armed establishment of the papacy's own; its wars were
+condottieri hired on the surplus and lost when the surplus ran out (ch04 §I). *(iii) The
+universalism borrowed only as a state.* The Papacy's first funded debt is the Monte della
+Fede of 1526 (Tracy, Handbook p. 566), after the Papal State had become a territorial polity
+with a fisc of middling rank (Partner's series, 1426–1525). *(iv) The disanalogy survives, and
+sharper.* The three churches of §V have reach and revenue; so had Avignon. What Avignon lacked
+and what they lack is the same thing, and the book should name it as such: **a fisc without a
+sword.**
+
+**What remains, honestly.** The Introduction's and §III's phrasing. "Could not pay for force" is
+exact; "no fisc", wherever it appears or is implied, is false of the fourteenth century and must
+go. And "at campaign tempo", which carries the whole answer, lives in a CLAUDE.md gloss and in
+chapter prose, not in the Introduction's statement of the mechanism.
+
+**Reach.** **CLAUDE.md §2** — the third term's definition, now load-bearing — and the
+Introduction's statement of the universalisms. Not DEFEND-tier. The fourth item across the
+December runs to touch §2 (Hicks, Berman, Ágoston, now Rollo-Koster), and the only one from
+the universalism side. **Stopped here; Roderick's.** Cross-references: ch04 §I (the condottieri
+on papal pay); ch10/critiques.md Objection 15 (the fiscal historians' periodisation).
+
+## Revisions (2026-12-30 — intake D, PENDING HUMAN REVIEW)
+
+1. **The Avignon template (§II) — RETRIEVAL item 3 answered in the memo's favour.** Rollo-Koster
+   pp. 2, 23, 44: polemic, "so-called", the puppet reading rejected by modern scholarship. The
+   sentence stands and may take one name. No objection reached.
+2. **Objection 7 entered (above): the universalism had a fisc.** Answered with the chapter's own
+   gloss — campaign tempo — and Innocent VI's figures (p. 88); reaches CLAUDE.md §2 and is
+   stopped. The register correction to §III ("a fisc without a sword") is marked in sources.md
+   and not edited in the draft.
+3. **Objection 5 (Ullmann) and Objection 6 — unaffected.** Rollo-Koster ch. 7 (the Schism) was
+   not read this intake; the Haec Sancta [GAP] stays on Tierney.

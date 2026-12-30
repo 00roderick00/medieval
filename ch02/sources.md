@@ -718,3 +718,62 @@ draft text changed.*
   p. 446's "Little new ideological substance was added afterwards"). Wight pp. 131–133 is a
   T2 cross-reference for Constance.
 - **RETRIEVAL**: item 1 CLOSED (edition recorded: 3rd edn text, 1970).
+
+## Intake D of 30 December 2026 — new entries (see research/assessments-2026-12-30-d/)
+
+- **Rollo-Koster 2015 — Joëlle Rollo-Koster, *Avignon and Its Papacy, 1309–1417: Popes,
+  Institutions, and Society* (Rowman & Littlefield, 2015).** `corpus/retrieved/` (sidecar
+  `text-2026-12-30-d/rollo-koster-avignon.txt`); **printed = PDF − 16**, verified at the running
+  heads. **T2 — the current standard synthesis of the Avignon papacy.** **RETRIEVAL LIST item 3
+  CLOSED; retrieval-master row 204 CLOSED.** Read: Introduction; ch. 1 (pp. 15–50); ch. 3 (pp.
+  85–90); ch. 5 (pp. 143–165). USED FOR **§§II–III**:
+  - **ITEM 3's QUESTION ANSWERED — the capture was polemic, and the memo's [CONTESTED] was
+    right**: Petrarch's "acid-tongued propaganda" (p. 2); the "so-called Babylonian Captivity"
+    (p. 23); Clement V "stigmatized as a puppet of the French king" and the modern view against
+    it (p. 23); Menache's rehabilitation (p. 44). **§II's "Petrarch's 'Babylonian Captivity' was
+    polemic, and modern scholarship complicates the puppet reading considerably" is CONFIRMED
+    as the scholarly position, not merely a hedge; the [UNVERIFIED — RETRIEVAL] in the memo's
+    Avignon entry is adjudicable.**
+  - **THE FISC — the refinement §III's disanalogy now owes**: "the Church's independence rested
+    on its financial autonomy" (p. 150); John XXII "the architect of the centralization" (p.
+    154); **the revenue series, p. 155** — John XXII 228,000 fl. a year; Benedict XII 166,000;
+    Clement VI 188,500; Innocent VI 253,600; Urban V 260,000; Gregory XI 481,000 — "a surplus
+    that freed the pontiffs from borrowing" (p. 155); the collectorate reaching every diocese (p.
+    159). **Against which, p. 88: Innocent VI's Italian wars cost 1,549,000 fl. against a reign's
+    total income of 1,811,622 — the fisc broke the moment it was asked to pay for force at
+    campaign tempo.** §III's Morris figures (the 1192 census, pp. 214–15) describe the twelfth-
+    century curia; by 1350 the universalism had a fisc of a kingdom's size and still no sword it
+    could pay — **the disanalogy must be re-stated as "a fisc without a sword", not "no fisc"**
+    (flag below; critiques Objection 7).
+- **Bonney 1999 — Partner, "The Papacy and the Papal States", pp. 359–380**, for the same
+  point at T2 from the fiscal historians: Avignon's fiscal system developed "to the highest
+  degree" (pp. 361–362); **papal income 1426: c. 170,000 fl.; 1462: 471,694; 1480: 315,979; 1525:
+  475,989 (p. 364 n. 4)** — the fifteenth-century Papacy a tax-and-domain state of middling
+  rank, beside France's 1.8m lt (Henneman p. 118) and Venice's 1m+ ducats (Hocquet p. 386).
+  Full entry at ch10/sources.md intake D.
+- **Brady, Oberman & Tracy 1994, Tracy p. 566**: the Papacy's funded debt from 1526 (the Monte
+  della Fede) — the universalism borrowed only after it had become a territorial state. Full
+  entry at ch10/sources.md intake D.
+- **Guéhenno 1995, p. 47**: "a new empire … not governed by an emperor" — for §V's three
+  churches as structure without a head; T3, Appendix A entry only (see appendix-a/memo.md).
+
+### Flags this intake touches (marked here; NOT edited in draft.md)
+
+- **§II, "Petrarch's 'Babylonian Captivity' was polemic, and modern scholarship complicates the
+  puppet reading considerably; this book presents the capture as contemporary perception, not
+  established fact" — CONFIRMED at T2 (Rollo-Koster pp. 2, 23, 44)**; the memo's [UNVERIFIED —
+  RETRIEVAL] marker on the Avignon entry is adjudicable; one name may enter the sentence at
+  renovation.
+- **§III, "The medieval universalism whose structural position the three churches now occupy
+  could not pay for force" with Morris's 1192 census — REGISTER CORRECTION PROPOSED**: true of
+  1192 and of the Papal State's origin; by 1350 the Avignon fisc took 228,000–481,000 fl. a year
+  with a surplus (Rollo-Koster p. 155) and broke on one Italian war (p. 88). "Could not pay for
+  force" stands; "no fisc" does not. The disanalogy becomes **"a fisc without a sword"** — reach
+  and revenue, but no armed force the revenue could pay at campaign tempo. **Reaches CLAUDE.md
+  §2's third term ("at campaign tempo") — critiques Objection 7; STOPPED.**
+- **§III, the fifteenth-century comparison — ADD at renovation**: Partner's series (1426–1525)
+  beside France and Venice; the Monte della Fede (1526) as the universalism's first funded
+  debt, after it had become a state.
+- **§II, [GAP: Haec Sancta and conciliar theory await Tierney or Ullmann] — UNCHANGED**
+  (Rollo-Koster ch. 7 on the Schism not read this intake; Tierney in repo since run B).
+- **RETRIEVAL**: item 3 CLOSED.
