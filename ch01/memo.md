@@ -1121,3 +1121,77 @@ Liège's or Castile's and appendix-b should say so.**
 
 STATUS: PENDING HUMAN REVIEW (December intake, 2026-12-30); earlier entries as
 recorded above.
+
+### (2026-12-30 — Wight, *Systems of States*, read in full at the first essay and the dating essay; Berman cross-referenced at one page; intake C. PENDING HUMAN REVIEW.)
+
+Assessment in research/assessments-2026-12-30-c/Wight.md; pins in sources.md under "Intake
+C of 30 December 2026". Nothing in draft.md is touched.
+
+**(a) CONFIRMS (T2).** (i) **§VI's "settlement, not a default" at the level of the
+states-system.** "The modern secular sovereign states-system arose from the ruins of the
+medieval international papal monarchy. The dividing line between the two is clearly marked by
+the Council of Constance" (Wight 1977: 130–131); "The real break, prepared through the
+fourteenth century, becomes manifest in the fifteenth" (p. 151); "At Westphalia the
+states-system does not come into existence: it comes of age" (p. 152); and the *civitates et
+regna* as a few units that "slowly grew" out of the parcelled multitude and "gave birth to the
+conceptions of 'sovereignty' and 'the state'" (p. 27). The chapter's two moderns (Osiander,
+Teschke) have a 1971 predecessor who states the Westphalian reading fairly (p. 113) and
+rejects it as a dating of origins (pp. 150–152), dating the break where Part II does. (ii)
+**§VI's "hierarchical plurality"** — Wight p. 27: restraints "followed, so to speak, pyramidal
+not horizontal lines". (iii) **The chapter's first diagnostic claim stated before the book made
+it.** Bull's ch. 10 "overlapping authority and multiple loyalty" is, in his teacher's account,
+a RANKED order: "unity rather than separateness… hierarchy rather than equality" (p. 26); a
+papal bureaucracy that was "the chief limitation on the rudimentary sovereignty" of the
+emergent states (p. 28); two universal heads contending for "the 'third world' of the
+civitates et regna" (p. 28); "a uniquely complicated dualistic or double-headed suzerain
+state-system" (p. 29). The universalisms the neomedieval literature mis-read as mere
+overlap are Wight's "two officers of the same undivided society" (p. 28). This applies
+Decision 14's row (b) to the medieval case without touching it.
+
+**(b) CORRECTS.** **"The state is not the default of European politics; it is an episode." —
+Wight never says this of the state.** The word occurs twice in the book and in neither
+place of the state (pp. 164, 187). What he says is that the **states-system** is a bounded
+phase — "the centuries of international anarchy which we call a states-system" (p. 27),
+standing between a papal "world government" (p. 149) and the universal empire in which "Most
+states-systems have ended" (p. 43). The individual sovereign state is for him the system's
+constituent, its reciprocity "inherent in the Western conception of sovereignty" (p. 135).
+**So: a thesis he would recognise in the form "the states-system is an episode", dated as the
+book dates it; the sentence about *the state* is the book's own extension and must not be
+hung on him.** One sentence, CLOSABLE AT RENOVATION with the distinction made; wording
+Roderick's.
+
+**(c) ADDS — proposals only.** (i) **A category for the book's end-state, as the book's
+inference.** The **secondary states-system** — "one whose members are themselves not unitary
+sovereign states but complex empires or suzerain state-systems" (p. 25), his example the
+twelfth- and thirteenth-century triangle of Eastern Christendom, Western Christendom and
+Islam, "inter-cultural" (p. 34) — is the category Part III's "three or four blocs" will be seen
+to be using, and the Introduction may say so provided the application is flagged as the
+book's. Wight's own instance ended badly for the system (Ottoman absorption of two of its
+three parts, p. 43), which is a caution Appendix C should carry, not a prediction the book
+makes. (ii) **The "two most important questions" (pp. 43–44)** — whether any states-system has
+failed to end in empire, and whether a states-system is "per se a more desirable way of
+arranging the affairs of a great number of men" — as the comparative frame in which the
+book's wager sits; Orwell's three blocs "too… a picture of a states-system" (p. 44). (iii)
+**Bull's register caution, p. 17**: Wight against those who treat states-systems "as
+determined purely by mechanical factors such as… the state of military technology". The
+book argues the mechanical factor and should know the founder's editor named the
+objection. (iv) **International legitimacy defined, p. 153** — for ch11/ch12's "ornamental
+democracy" limb as a definition only. (v) **Berman p. 42 at low weight**: the national-state
+period as a historiographical construction with a beginning. (vi) **For Appendix A §I**: the
+lineage entry drafted in the assessment (§3).
+
+**(d) CONTRADICTS.** Nothing in the chapter. **Wight's terminus differs from the book's**:
+"Most states-systems have ended in a universal empire" (p. 43) against consolidation inside
+blocs with interstitial disorder (CLAUDE.md §1, claim 3). Recorded at critiques.md Objection
+11 as a rival end-state and a caution on the stability of a secondary system; **it does not
+contradict claim 3, which stops at the bloc settlements, and reaches no ruling.** Nil finding
+on rulings.
+
+**(e) Procedural.** RETRIEVAL item 4 CLOSED. Flags marked in sources.md: one CLOSABLE AT
+RENOVATION (the "episode" sentence); one CONFIRMED (settlement); one category recorded as
+the book's inference.
+
+---
+
+STATUS: PENDING HUMAN REVIEW (intake C, 2026-12-30); PENDING HUMAN REVIEW (December intake,
+2026-12-30); earlier entries as recorded above.

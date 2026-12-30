@@ -469,3 +469,49 @@ tense stated in §V? Is Ruggie's form objection conceded under his name?*
    an empirical question with a documented answer for 1440–1500 and a
    scoreable one for the present. Status: ANSWERED IN OUTLINE, and
    Appendix C is where it is scored.
+
+## Objection 11 — Wight's terminus: states-systems end in universal empire, not in blocs (**intake C, 30 December 2026**)
+
+**Steelman.** The founder of the comparative study of states-systems, surveying every case
+he can find, concludes: "Most states-systems have ended in a universal empire, which has
+swallowed all the states of the system… The Chinese was unified by the Ts'in Empire, the
+Hellenistic by the Roman, the Indian by the Moghul… the medieval Mediterranean states-system
+(if such existed) ended with the Ottoman Empire" (Wight 1977: 43); "Is there any states-system
+which has not led fairly directly to the establishment of a world empire?… every
+states-system can only maintain its existence on the principle of the balance of power… the
+balance of power is inherently unstable, and… sooner or later its tensions and conflicts will
+be resolved into a monopoly" (p. 44). A book that reads the present as the mid-point of a
+repeatable arc and predicts consolidation inside three or four blocs has chosen the one
+end-state the comparative record does not show as stable: Wight's own example of a
+secondary states-system of blocs — Eastern Christendom, Western Christendom, Islam — lost two
+of its three members to the third (p. 43).
+
+**The chapter's answer (my grade: ANSWERED AS TO SCOPE, OPEN AS TO WHAT FOLLOWS; marked
+(c)).** The book's prediction stops at the bloc settlements — the mechanism subordinates the
+independent technological powers to states inside blocs, and that is the claim Appendix C
+scores (CLAUDE.md §1, claim 3). What happens to a secondary states-system of three or four
+such blocs afterwards is a further question on which Wight's comparative record is the best
+evidence there is, and it points to instability. The chapter should say so: the end-state it
+predicts is Wight's secondary states-system (p. 25), the application is the book's, and
+Wight's own finding about such systems is the caution that travels with it. Bull's register
+note (p. 17) — Wight against explanation by "mechanical factors such as… the state of
+military technology" — is the same objection at the level of method, and the book's answer is
+the one Part II supplies: the mechanical factor is argued, with a documented price series,
+not assumed.
+
+**Reach.** None. Offers a rival end-state beyond the book's horizon and a caution on the
+stability of the predicted settlement; does not contradict CLAUDE.md §1 claim 3 and reaches
+no ruling. Cross-referenced to the Introduction's failure conditions and Appendix C.
+
+## Revisions (2026-12-30 — intake C, PENDING HUMAN REVIEW)
+
+1. **Objection 10 (Schmitt: the two universalisms were orders of one *respublica*, not
+   competitors) — both halves in one T2 sentence.** Wight 1977: 28: the Empire–papacy conflict
+   "was always essentially a conflict between two officers of the same undivided society, but
+   degenerated into a struggle between two great powers". Schmitt describes the theory both
+   parties professed; the book's "competing universalisms" describes the degenerate phase
+   Wight names. The chapter's answer already holds both; it can now cite the sentence that
+   does. No spine ruling reached.
+2. **§VI's "episode" sentence — a register correction, not a substantive one.** Wight's bounded
+   phase is the states-system, not the state (pp. 27, 43–44); the chapter's claim about the
+   territorial state is its own extension and should be stated as such. CLOSABLE AT RENOVATION.

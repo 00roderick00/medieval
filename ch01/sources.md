@@ -987,3 +987,109 @@ ch02/sources.md this date; the full annotated entry is in appendix-a/memo.md's
   RENOVATION as a note**, on Dollinger pp. xvii, 6, 38, 40, 46, 63, 92.
 - **NIL FINDING recorded: §I has no use of "legibility" (confirmed at Phase 6) and
   nothing in this intake changes it.**
+
+## Intake C of 30 December 2026 — new entries (see research/assessments-2026-12-30-c/)
+
+- **Wight 1977 — Martin Wight, *Systems of States*, edited with an introduction by Hedley Bull
+  (Leicester University Press / LSE, 1977).** `corpus/retrieved/Wight-Systems-of-States.pdf`;
+  Internet Archive scan, **printed = PDF − 10**, verified at two points. **T2 — the
+  foundational English School text on the comparative study of states-systems, posthumous
+  and unrevised (Bull, p. 20: quotations without references "have been left as they stand");
+  RETRIEVAL LIST item 4 / retrieval-master row 48 CLOSED.** Read in full at "De systematibus
+  civitatum" (pp. 21–45) and "The origins of our states-system: chronological limits" (pp.
+  129–152); at Bull's Introduction (pp. 16–20); at pp. 112–113, 153, 164, 187. USED FOR **§VI**
+  (and Appendix A §I):
+  - **The definition and its origin, pp. 21–23**: Pufendorf's 1675 tract, "several states that
+    are so connected as to seem to constitute one body but whose members retain
+    sovereignty" (p. 21); members must "recognize the validity of the same claim by all the
+    others" (p. 23); three clear examples — "the Western, the Hellenic-Hellenistic or
+    Graeco-Roman, and the Chinese" of the Warring States (p. 22).
+  - **The two other forms, pp. 23–25**: the **suzerain state-system** — "one among them asserts
+    unique claims which the others formally or tacitly accept… the sole source of legitimate
+    authority" (China, Byzantium, the Caliphate, the Raj), whose principle is "divide et impera"
+    not the balance (pp. 23–24); the **secondary states-system** — "one whose members are
+    themselves not unitary sovereign states but complex empires or suzerain state-systems"
+    (p. 25), the Amarna age and the medieval Mediterranean triangle of "Eastern Christendom,
+    Western Christendom and Islam", in which "none of them was a single power-bloc" (p. 25);
+    "inter-cultural" (p. 34).
+  - **THE MEDIEVAL ORDER, pp. 26–29**: "in the Middle Ages there was not a states-system of the
+    kind we are concerned with" (p. 26); six characteristics — "a single undivided societas
+    Christiana… a persistent theoretical emphasis on unity rather than separateness, and on
+    hierarchy rather than equality", so that "'international'… [is] serious anachronism" (p.
+    26); power "parcelled among an innumerable multitude of governmental units" whose
+    restraints "followed, so to speak, pyramidal not horizontal lines", a few growing into
+    the *civitates et regna* that "gave birth to the conceptions of 'sovereignty' and 'the
+    state'" (p. 27); the Empire's claim *in temporalibus*, "never effective in fact" (p. 27); the
+    papacy's *in spiritualibus*, "made effective, through a massive international bureaucracy,
+    which was the chief limitation on the rudimentary sovereignty of the civitates et regna"
+    (p. 28); the Empire–papacy conflict, "two officers of the same undivided society… degenerated
+    into a struggle between two great powers" (p. 28); the heads' claim to be "lords of all
+    mankind" (p. 29). **Verdict, p. 29**: "If medieval society provides an example of a
+    states-system at all, which I am inclined to deny, it is a uniquely complicated dualistic
+    or double-headed suzerain state-system."
+  - **THE DATING, pp. 129–135, 149–152**: six internal marks (p. 129); "The international
+    framework of the system that preceded the states-system was provided, not by the
+    fictitious Empire, but by the Church… The modern secular sovereign states-system arose
+    from the ruins of the medieval international papal monarchy. The dividing line between the
+    two is clearly marked by the Council of Constance, which is as far back as one need go" (pp.
+    130–131); the concordats "forwarded the transformation of the international papal monarchy
+    into a system of secular states" (p. 132); Aeneas Sylvius 1454, "Christendom has no head,
+    whom everybody is willing to obey… Each state has its own king" (p. 134); against Hinsley's
+    eighteenth century and the Westphalian reading (pp. 113, 150–151): "The real break,
+    prepared through the fourteenth century, becomes manifest in the fifteenth. In the
+    fifteenth century the old constitution of the Respublica Christiana finally breaks down…
+    The papacy is transformed from an ecumenical theocracy into an Italian great power. The
+    assertion of sovereignty by the secular powers… becomes normal" (p. 151); "At Westphalia
+    the states-system does not come into existence: it comes of age" (p. 152).
+  - **"EPISODE" — NOT HIS WORD FOR THE STATE.** The two occurrences (p. 164, "an episode in a
+    vendetta"; p. 187, the Peloponnesian War as "central episode") are unrelated. His bounded
+    phase is the **states-system**: "the centuries of international anarchy which we call a
+    states-system" (p. 27); "Most states-systems have ended in a universal empire, which has
+    swallowed all the states of the system" (p. 43); "Is there any states-system which has not
+    led fairly directly to the establishment of a world empire?" (p. 44). The individual state's
+    reciprocity he treats as "inherent in the Western conception of sovereignty… confirmed by
+    the legalism of feudal society" (p. 135).
+  - **The long view, pp. 43–44, 149**: the balance "inherently unstable", its tensions "resolved
+    into a monopoly"; Western civilisation "began with an impressive system of 'world
+    government' within the limits of Western Christendom, in the shape of the papal monarchy;
+    it moved to collective security; at last it came to rest in the balance of power" (p. 149);
+    Orwell's three blocs "too… a picture of a states-system" (p. 44); the second question —
+    whether a states-system is "per se a more desirable way of arranging the affairs of a great
+    number of men" (p. 44).
+  - **International legitimacy, p. 153**: "the collective judgment of international society
+    about rightful membership of the family of nations; how sovereignty may be transferred" —
+    dynastic until 1789, popular since. A definition for ch11/ch12, not support.
+  - **Bull on Wight, pp. 16–19**: the states-system "arose in Europe in the fifteenth century"
+    (p. 16); Wight "places emphasis on the norms and values that animate the system" against
+    those who view states-systems "as determined purely by mechanical factors such as… the
+    state of military technology" (p. 17) — **a register caution for this book, which argues the
+    mechanical factor**; "Whether or not the structure of the states system is in decline in
+    world politics at the present time" (p. 19) — the editor's 1977 hedge, the year of *The
+    Anarchical Society*.
+- **Berman 1983 — *Law and Revolution*** (master entry at ch08/sources.md, intake C; **T2**).
+  Cross-reference for **§VI, at low weight**: **p. 42** — "all the ideologies of the nineteenth
+  century, including Marxism, conspired to… conceal the break in Western history that took
+  place in the late eleventh and twelfth centuries": the national-state period as a
+  historiographical construction with a beginning.
+
+### Flags this intake touches (marked here; NOT edited in draft.md)
+
+- **§VI, "The state is not the default of European politics; it is an episode." — CLOSABLE AT
+  RENOVATION, WITH THE DISTINCTION MADE.** Wight does not say this of the state; he says it of
+  the states-system (pp. 27, 43–44). If he is the carrier the sentence wants "the
+  states-system" or a clause separating his claim from the book's extension; wording
+  Roderick's.
+- **§VI, "the sovereign territorial state… is itself the anomaly. It is a settlement, not a
+  default" — CONFIRMED at the system level** (pp. 27, 130–131, 151–152); the item 4 need is
+  discharged.
+- **§VI, the Osiander–Teschke line against the Westphalian dating — a 1971 predecessor
+  recorded** (pp. 113, 150–152), who dates the break where Part II does.
+- **The bloc end-state (Introduction; Part III) — a category recorded, as THE BOOK'S
+  INFERENCE**: the secondary states-system (p. 25), "whose members are themselves not unitary
+  sovereign states but complex empires or suzerain state-systems". Flag as the book's
+  application wherever used; Wight's own terminus (universal empire, pp. 43–44) differs and is
+  a rival, not support — see critiques.md Objection 11.
+- **§I/§II, Bull ch. 10's "overlapping authority" — its history is Wight's six RANKED
+  characteristics** (pp. 26–29); the book's first diagnostic claim (platforms as institutional
+  universalisms, not market actors) before the book made it. For the memo and Appendix A §I.
+- **RETRIEVAL**: item 4 CLOSED.
