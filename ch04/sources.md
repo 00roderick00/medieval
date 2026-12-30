@@ -572,3 +572,213 @@ leone (all sidecars searched).
   - Nothing else in Livres I–VI bears on this chapter; the condottieri,
     the Italian fiscal systems and Fornovo remain tome III's and the
     existing entry's.
+
+---
+
+## Intake of 30 December 2026 — new entries (see research/assessments-2026-12-30/)
+
+- **Mallett 2009 — Michael Mallett, *Mercenaries and Their Masters: Warfare in
+  Renaissance Italy*, foreword by William Caferro (Barnsley: Pen & Sword
+  Military, 2009; first published London, 1974).** File: `corpus/retrieved/Mallett
+  - Mercenaries and Their Masters (1974).epub`; sidecar
+  `…/text-2026-12-30/Mallett-Mercenaries-1974-EPUB.txt`. **T2, and for this
+  chapter the canonical work.** **EDITION NOTE, load-bearing: the corpus filename
+  and the ledger row both say 1974; the file is the 2009 reissue** (copyright page,
+  printed p. iv: "First published in the Great Britain in 1974 / Republished in
+  this format in 2009 by Pen & Sword Military… foreword William Caferro 2009 /
+  ISBN 978 184884 031 7"). **All pins below are the 2009 reissue's printed
+  pagination**, which the EPUB carries as `id="page_N"` anchors — **verified twice
+  against the book's own apparatus** (the index entry for Carmagnola, and his
+  bibliographical note's "The Alessandro Sforza letter from which I quote on
+  p. 101", which sits under the p. 101 anchor). **The intake instruction's
+  "EPUB — no printed page" precaution is therefore not applied.**
+  USED FOR §§II–III and §VI:
+  - **The condotta's anatomy, pp. 82–86** — the *ferma* ("the set contracted
+    period of service"), the *ad beneplacitum* or, in Italian contracts, *di
+    rispetto* ("a further period for which the employer could retain the services
+    of the condottiere if he wished and if he gave proper notice"), the *prestanza*
+    (an advance of "a quarter or a third of the total pay due", half the first
+    year's pay on longer contracts), and the **separate instrument** *condotta in
+    aspetto* ("to be on call to come into service when needed", at "reduced pay of
+    perhaps one third or one half of normal rates"). **TERMINOLOGICAL CAUTION: the
+    option period is NOT called "aspetto"; pairing "ferma, aspetto" would be
+    visibly wrong to a specialist. The draft's own "the firm-service and retainer
+    structures" is already correct.**
+  - **The permanence series**, pp. 82–83: fourteenth-century contracts of two or
+    three months; "rarely… less than six months" by the early fifteenth; six plus
+    six, then one plus one; "By the 1440's many Venetian contracts were for two
+    years plus one year"; and "It was accepted that condottieri were in permanent
+    service, unless they seriously offended in some way or unless they made a
+    positive request to leave" (p. 83). **With the single best item, pp. 84–85: the
+    condotta "which stipulated different company strengths and remuneration for
+    wartime and peacetime service", common in the Venetian army "in the early
+    1440's" — a standing army in all but name, dated to the decade of the
+    compagnies.**
+  - **Hawkwood**, pp. 54–56: "largely committed to Florence after 1380";
+    Castagnaro 1387 with the 600 English archers; Florence going "to unheard of —
+    and never to be repeated — lengths to retain his services"; three castles, a
+    house in Florence, **"a life pension of 2,000 florins"**, dowries for three
+    daughters, and a promised pension for Donnina Visconti. **And the fresco
+    corrected: the contemporaneous memorial was Agnolo Gaddi's and Giuliano
+    d'Arrigo's of 1394; Uccello's equestrian fresco "replaced [it] in 1436" and was
+    "a piece of Medici inspired propaganda to stimulate Florentine interest in
+    military affairs" (p. 55).**
+  - **Carmagnola and the employment relation**: the palace of the Broletto and
+    then one on the Grand Canal near San Stae after Maclodio (p. 93); the released
+    prisoners and "a storm of abuse from the Venetian government" (p. 100);
+    **"Carmagnola was the only leading condottiere executed by the Venetians in the
+    fifteenth century"** (p. 96); and **"Carmagnola was the last Venetian captain
+    general to quarrel continuously with his government; after him relations
+    steadily improved as the system became more organised" (p. 102).**
+  - **The *lanze spezzate*, p. 112** — "individual cavalrymen who for various
+    reasons had become detached from condottiere companies… and had taken service
+    directly with a state… the principle of direct dependence on the state was
+    maintained", but **composed "on the whole… of deserters from other armies, and
+    particularly of groups of soldiers whose condottiere had been killed"**, the
+    state's move being to enrol such a company, "appoint a new commander of its
+    choice, and thus build up a nucleus of permanent cavalry".
+  - **The pay administration, p. 135** — the *paga morta*; payment "based on the
+    actual strength of his company verified in the *collaterale*'s inspection, and
+    not on the contract strength"; and "*modo francese*" as the later Italian name
+    for the lump-sum method.
+  - **Florence forced into permanence by debt, pp. 100–01** — in 1454 "so heavily
+    in debt to her condottieri that she was forced to offer long term peacetime
+    contracts… It was this factor which seems to have been more important than any
+    inherent realisation of the need for a permanent army"; 63,000 florins still
+    owed to three senior condottieri in 1457; and Alessandro Sforza's letter,
+    "They have decided to rob me of 20,000 florins and I don't even know if I shall
+    be able to pay my bills here. I doubt if the barbarians would have treated me
+    like this."
+  - **The diagnosis, p. 101** — "the Italian states of the fifteenth century lacked
+    at first both the administrative machinery and the fiscal resources to pay
+    properly the large armies they felt bound to employ".
+  - **For §6 of the memo Revisions and for critiques: pp. 102, 136, 257** — the
+    domestication explained by permanence, not competition. **STANDING CAUTION on
+    how to use him: Caferro's foreword records that Mallett "consciously eschewed
+    the earlier scholarly tradition of Charles Oman" and "departed also from
+    prevailing trends that sought to understand medieval and Renaissance warfare in
+    terms of modernity… and 'military revolutions' (Michael Roberts and later
+    Geoffrey Parker)" (p. xi), and that on 1494 he "departs from previous views
+    that stressed the technical inferiority of Italians, particularly with regard
+    to artillery" (p. xii). He is a considered opponent of this book's frame, which
+    makes what he confirms worth more and what he contradicts worth reading
+    carefully.**
+
+- **Mueller 1997 — Reinhold C. Mueller, *The Venetian Money Market: Banks,
+  Panics, and the Public Debt, 1200–1500* (Johns Hopkins, 1997)** = *Money and
+  Banking in Medieval and Renaissance Venice*, vol. II. **T2.** **PAGINATION RULE:
+  NO single offset — it drifts from PDF − 23 to PDF − 13 across the volume in at
+  least nine steps. The printed page number is the LAST LINE of each page block in
+  the sidecar and is read there, never computed.** USED FOR §VI:
+  - **The origins and the estimo, printed p. 459** — the first documented loan
+    1164; "By 1207, however, the loans had already become forced, and they were
+    levied on the basis of ability to pay; in other words, **by that date an
+    'estimo' already existed** which listed the assessed patrimony of citizens
+    according to their residence, by sestiere and parish"; the Loan Office
+    (*Camera Imprestitorum*) "instituted sometime between 1224 and 1252"; and only
+    then, "At the latest by 1262 the 'monte' of debt earned 5 percent interest per
+    year". **With the status of 1262 stated exactly: "Technically, the system was
+    not a perpetual debt from the outset… In practice, however, the public debt can
+    be considered perpetual as early as 1262."**
+  - **Lane's surviving superlative independently carried, printed p. 461** —
+    "Venice paid interest regularly, twice per year, from 1262 to 1380, even during
+    the severe financial crises caused by the War of Ferrara (1310–13) and the
+    third naval war with Genoa (1350–54), as is clearly reflected in the accounts
+    maintained by the Procurators of San Marco."
+  - **The market-price series, printed p. 461** — credits selling "between about
+    75 and par, with exceptional drops to 60–65 in years of war", and a peak of
+    102 in 1344. **Mueller's tables 11.2 (p. 471) and 11.3 (p. 474) are columnar
+    and the OCR scrambles them: NO FIGURE from them is to be cited without the page
+    image.**
+  - **The arrears record, printed pp. 468–69** — interest suspended after the
+    September 1379 claim, resumed February 1383 at 4 per cent, reduced to 3 per
+    cent in February 1386; from 1432 the state falling behind; "in arrears by seven
+    years in 1450, when the average annual rate paid on pious endowments was only
+    slightly over 1 percent"; nothing paid in 1454; "twenty years behind" by 1479
+    and none in 1480; "almost thirty years behind" by 1500; fifty years in 1531,
+    sixty in 1550; the series finally liquidated "at the price of 2½".
+  - **The tax turn and its reversal, printed p. 466** — the last levy February
+    1454; the *decima* of 1463, "based on a new and more precise assessment of
+    patrimonies in the form of real estate"; and in 1482 "a partial return to the
+    old system… the old expedient, tantamount to promising to pay interest on
+    taxes, was considered by the affluent preferable to paying direct taxes".
+  - **The 1446 estimo revision, printed p. 68** — bankers required to tell the
+    *savi* the truth about any citizen declaring himself their debtor, on pain of a
+    heavy fine for concealment.
+  - **The state's role, printed p. 568** — "A prime customer for credit was the
+    state, which did not trade but which produced protection for those who did."
+  - **CORRECTS Luzzatto pre-emptively, printed p. 461:** the War of Chioggia levy
+    was "41 percent (**not 107 percent, as Luzzatto put it** — on which see below,
+    App. D, sec. i) of their assessed patrimony". **Luzzatto, *I prestiti*, is
+    marked SUPERSEDED on that figure and is no longer needed for an
+    English-language account of the Monte Vecchio.**
+
+- **Stasavage 2011 (paginated copy) — printed = PDF − 15.** **T2.** **The copy of
+  record from this date; the EPUB is superseded for citation.** USED FOR §VI, and
+  every chapter-level pin the draft carried from the EPUB is confirmed correct:
+  **Arras 1241 at Table 2.1, printed p. 31**, with p. 30's "ranging from Arras in
+  1241 to Denmark in 1725"; **Genoa 1259 at printed p. 118** — "In 1259 a reform
+  was implemented to consolidate Genoa's existing debt. Existing holders of debt
+  were given shares in a new *compera* that paid a nominal rate of 8%. In
+  addition, they also had the right to sell these shares, which created a secondary
+  market" (**caution: Table 2.1 lists Genoa as 1340–1785, that being its first
+  observable rate; the table must not be cited for 1259**); **the supervision
+  argument at printed pp. 1–2 and 8**, with p. 52 on distance; **the municipal
+  route at pp. 23 and 30**; **Venice's cheap eighteenth-century borrowing now
+  quotable at printed p. 44** — "Venice continued to borrow at very low interest
+  rates into the eighteenth century, long after its period as an innovator in
+  industrial production, or as a principal hub of commerce, had ended"; and **the
+  rentier decay at printed pp. 5 and 163–64**, with Postan's "process of financial
+  degeneration" quoted at p. 164. **The [NOTE] in §VI that nothing is quoted from
+  him and the pins await the printed page is DISCHARGED.**
+
+- **Dollinger 1970 — *The German Hansa*** (Macmillan, 1970); OCR'd 2026-12-30;
+  **printed = PDF − 20**; **ü reads as "ii" in the sidecar and no German proper
+  name is quotable from it uncorrected.** **T2.** USED FOR §VI: **p. 92** — the
+  Hansetag "was the controlling organ of the Hansa… since the Hansa had no
+  administrative apparatus of its own"; **p. 71** — "It was not a sovereign power,
+  since the towns which composed it remained legally subject to many different
+  territorial rulers. Its only basis lay in the will to defend its commercial
+  interests, if need be by force of arms"; and **pp. 70–71** for force assembled by
+  subscription (the diet fixing "the number of ships and soldiers to be provided by
+  each member", Bremen and Hamburg offering "financial aid only", the Westphalian
+  towns not even a subsidy) against the Stralsund terms of 24 May 1370 (four Sound
+  fortresses for fifteen years "as well as two-thirds of the revenues derived from
+  them").
+
+- **Anderson 1974 — *Lineages of the Absolutist State*** (NLB, 1974); **printed =
+  PDF, offset zero.** **T2.** USED FOR §VI, one footnote, and recorded **against**
+  Stasavage per CLAUDE.md §5: **printed p. 159** — "scale and intensity of war with
+  the advent of field artillery and professional pike infantry rendered the modest
+  defense capabilities of small city-states increasingly outmoded. The Italian
+  republics became ever more militarily vulnerable as the size and fire-power of
+  European armies in the early modern epoch developed." **Stasavage p. 158 holds
+  the opposite — that credit was "one of the keys to their survival". The
+  disagreement is recorded, not resolved.**
+
+### Flags this intake touches (marked here; NOT edited in draft.md)
+
+- **§II, [GAP: Mallett; Mallett & Hale] — the Mallett half is CLOSABLE AT
+  RENOVATION**; the anatomy is at pp. 82–86. **Mallett & Hale, *The Military
+  Organization of a Renaissance State* (1984), stays OPEN**, and Caferro names it
+  (p. xii) as this book's amplification for Venice.
+- **§II, [GAP: the 1380 lifetime condotta is Caferro's reconstruction, gated] —
+  REWORD, do not close.** Mallett carries no lifetime condotta of 1380; he carries
+  a **life pension of 2,000 florins** plus castles, house and dowries in
+  Hawkwood's last years (pp. 55–56), and dates the commitment as "largely
+  committed to Florence after 1380" (p. 54). The chapter's sentence rests better on
+  the pension than it would on a contract.
+- **§VI, [GAP: the yield series and the estimo await Mueller vol. II and
+  Luzzatto; the in-repo Pezzolo chapter proved adjacent, not on point] — CLOSABLE
+  AT RENOVATION.** Mueller is the carrier; the Pezzolo pointer can be dropped; and
+  Luzzatto is superseded on the Chioggia figure and not required for the English
+  account.
+- **§VI, the Stasavage [NOTE] — DISCHARGED** (pins at pp. 31, 44, 118).
+- **NEW FLAG — §VI, the Stasavage/Mueller collision. RESOLVE AT RENOVATION.** The
+  section cites Stasavage for Venice borrowing "at very low rates into the
+  eighteenth century" a few lines from Lane's superlative, while Mueller's record
+  of the same fund over the same centuries is three hundred years of arrears. Both
+  are true of different instruments — Stasavage's nominal rates on successive
+  funds, Mueller's net receipts on the original one. **The section must read
+  "cheaply, on each successive fund" or leave the reader with a Venice that
+  borrowed cheaply for ever.**

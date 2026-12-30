@@ -1024,6 +1024,203 @@ recommended; lettering continues the sheet's):**
       no bullets in the draft. Word count of the draft body 3,968 →
       4,775.
 
-STATUS: Revisions 17 PENDING HUMAN REVIEW (Phase 6 renovation, 2026-09-29);
+18. **(2026-12-30 — Mallett, *Mercenaries and Their Masters*; Mueller, *The
+    Venetian Money Market*; Stasavage, *States of Credit* (paginated);
+    Dollinger, *The German Hansa*; Anderson, *Lineages*. All read; intake.
+    PENDING HUMAN REVIEW.)** Assessments in research/assessments-2026-12-30/;
+    pins, editions and pagination rules in sources.md under "Intake of 30
+    December 2026". Nothing in draft.md is touched. **This is the entry that
+    answers the 28 December review's charge that the chapter was "asserted on
+    Lane's Venice and a fresco": the condotta's anatomy, the Venetian yield
+    series and the estimo are now all at the page, and the fresco turns out to
+    be evidence about the state.**
+
+    **(a) CONFIRMS.**
+    - **§II's outline of the condotta**, in every particular, at Mallett
+      pp. 82–86. The chapter said the anatomy "is Mallett's territory and awaits
+      retrieval"; it has arrived and the outline was right.
+    - **§VI's legibility sequence, and it is no longer an inference.** The chapter
+      argues "To do any of this the state had first to *see*". Mueller p. 459
+      establishes the order: the estimo existed by 1207, the Loan Office was built
+      between 1224 and 1252, and the interest-bearing monte came last, "at the
+      latest by 1262". **The state saw fifty-five years before it borrowed.**
+    - **§VI's surviving Lane superlative**, now carried independently from the
+      Procurators' accounts: "Venice paid interest regularly, twice per year, from
+      1262 to 1380, even during the severe financial crises caused by the War of
+      Ferrara (1310–13) and the third naval war with Genoa (1350–54)" (Mueller
+      p. 461).
+    - **§VI's Arras and Genoa sentence**, Stasavage pp. 31 and 118, verbatim where
+      the draft paraphrases.
+    - **§VI's "a scale small enough to be governed by its creditors"**, which
+      Mueller's p. 466 makes literal rather than figurative — see (c).
+    - **§II's Carmagnola bracket.** Mallett p. 96: "Carmagnola was the only leading
+      condottiere executed by the Venetians in the fifteenth century." The fact
+      holds and was singular, which is a stronger reading of the system than a
+      typical one.
+
+    **(b) CORRECTS.**
+    - **§II, "the 1380 lifetime condotta".** Memo and draft flag it as Caferro's
+      gated reconstruction. **Mallett carries no such contract**; he carries a
+      **life pension of 2,000 florins**, three castles, a house in Florence and
+      dowries for three daughters (pp. 55–56), and dates the attachment as "largely
+      committed to Florence after 1380" (p. 54). The flag is reworded, not closed.
+    - **§II, the fresco.** Draft: "the terminus not a usurpation but a pension, a
+      funeral, and a fresco". **The fresco the reader pictures is Uccello's of
+      1436, which Mallett calls "a piece of Medici inspired propaganda to stimulate
+      Florentine interest in military affairs"; the contemporaneous memorial was
+      Agnolo Gaddi's and Giuliano d'Arrigo's of 1394 (p. 55).** The correction is a
+      gain: the fresco becomes evidence of state propaganda about soldiering
+      rather than of a system's gratitude.
+    - **§II, the *lanze spezzate*.** Draft: "the states began hiring men-at-arms as
+      individuals". Mallett p. 112: they were "on the whole… made up of deserters
+      from other armies, and particularly of groups of soldiers whose condottiere
+      had been killed", the state's act being to enrol such a company and "appoint
+      a new commander of its choice". **The agency was partly accidental; the
+      draft's "a quiet step" is vindicated and was quieter than it implies.**
+    - **§VI, the Stasavage clause and Mueller's arrears cannot both stand
+      unqualified.** See the NEW FLAG in sources.md. Proposed wording: "cheaply, on
+      each successive fund".
+    - **TERMINOLOGY, for the chapter and for the project's working notes:** the
+      condotta's option period is the ***ad beneplacitum*** or, in Italian, ***di
+      rispetto***; the ***condotta in aspetto*** is a different instrument — a
+      standby retainer at a third to a half pay (Mallett pp. 82, 84). **Pairing
+      "ferma" with "aspetto" would be visibly wrong to a specialist. The draft's
+      own phrasing, "the firm-service and retainer structures", is already right.**
+    - **EDITION: the corpus Mallett is the Pen & Sword 2009 reissue, not the 1974
+      Bodley Head original**, and every pin is the reissue's pagination.
+    - **Luzzatto is superseded on the Chioggia figure**: 41 per cent of assessed
+      patrimony, "not 107 percent, as Luzzatto put it" (Mueller p. 461). Nothing in
+      the drafts carries it; the correction is pre-emptive.
+
+    **(c) ADDS — proposals only, no draft text.**
+    - **§II: the peace/war establishment clause, and it is the best single item in
+      Mallett for this chapter.** Pp. 84–85: "the appearance of the condotta which
+      stipulated different company strengths and remuneration for wartime and
+      peacetime service. Such contracts became common in the Venetian army in the
+      early 1440's." **A contract specifying a peacetime establishment is a
+      standing army in all but name, and it is dated to the same decade as the
+      compagnies d'ordonnance.**
+    - **§II or §III: permanence arrived by insolvency, not by doctrine.** Mallett
+      pp. 100–01 — Florence in 1454 "so heavily in debt to her condottieri that she
+      was forced to offer long term peacetime contracts to some of them because
+      there was no hope of paying them off. **It was this factor which seems to have
+      been more important than any inherent realisation of the need for a permanent
+      army**, in making Florence fall into line"; 63,000 florins still owed to three
+      captains in 1457; and Alessandro Sforza's letter of October 1454 — "They have
+      decided to rob me of 20,000 florins… I doubt if the barbarians would have
+      treated me like this" — after which he seized a Florentine caravan at Parma
+      "and recoup[ed] himself in this way". **This is the chapter's best evidence
+      and it is a finding, not colour.**
+    - **§II: the inspection regime**, Mallett p. 135 — the *paga morta*, and
+      payment "based on the actual strength of his company verified in the
+      *collaterale*'s inspection, and not on the contract strength". **The Italian
+      answer to the muster fraud ch06 and ch10 track in France; cross-reference
+      owed in both directions.**
+    - **§II: the pension as a bond rather than a thank-you.** Mallett pp. 90–91 —
+      "The pension given as a specific reward again had the effect of physically
+      tying the soldier to the state as he would have little hope of continuing to
+      receive the pension if he deserted." **This is the chapter's "integrated by
+      marriage, land and honours" clause with a mechanism attached.**
+    - **§VI: Venice made the tax turn and its creditors reversed it.** Mueller
+      p. 466 — the last Monte Vecchio levy February 1454, the *decima* of 1463 "based
+      on a new and more precise assessment of patrimonies in the form of real
+      estate", and in 1482 "a partial return to the old system… considered by the
+      affluent preferable to paying direct taxes". **This is better than the present
+      "ran the mechanism two steps in and stopped": Venice completed the tax turn
+      and had it partly undone by the class that held the debt, which is a
+      documented reversal and therefore the sharpest contrast with Chapter 10's
+      France. Proposed for §VI, with the forward pointer to ch10 §VI already in
+      place.**
+    - **§VI: the rentier explanation for why it stopped.** Stasavage pp. 163–64 —
+      oligarchic control that "increased chances of survival" having "ambiguous,
+      and perhaps negative, consequences for economic growth", by dynastic decline
+      and by diversification out of risk, with Postan's merchants who "completely
+      divested themselves from trading activities and became rentiers, leading to…
+      a 'process of financial degeneration'"; and p. 5, these cities "continued to
+      have access to credit at excellent rates, but they were no longer engines of
+      economic innovation". **One clause; it converts the control case from an
+      observation into an explained outcome.**
+    - **§VI: the fisc conscripting private records.** Mueller p. 68 — the 1446
+      estimo revision requiring bankers to tell the *savi* the truth about any
+      citizen declaring himself their debtor, on pain of a heavy fine. **The Scott
+      paragraph can have a fifteenth-century instance of the legibility stack
+      drawing on private ledgers.**
+    - **§VI: the Hansa as the contrast case.** Dollinger p. 92 ("the Hansa had no
+      administrative apparatus of its own") and p. 71 ("It was not a sovereign
+      power, since the towns which composed it remained legally subject to many
+      different territorial rulers"), with pp. 70–71 on force assembled by
+      subscription and the members who declined to subscribe. **Reach without
+      apparatus, which is the condition the chapter is anatomising.**
+
+    **(d) CONTRADICTS — one, and it is the chapter's own stated analytical point.**
+    - **§II says: "Italy domesticated its mercenaries not by royal monopoly, as
+      France would (Chapter 10's story), but by *market competition among solvent
+      buyers*." Mallett says the opposite, three times, in his own voice, with the
+      pay series behind it.** Printed p. 136: "That **the bargaining power of
+      mercenaries was reduced by the growing permanence of armies** is true… In the
+      fourteenth century rates of pay of up to 20 florins a month for a three-man
+      lance were not uncommon; **in the fifteenth century the average was about ten
+      florins with relatively little variation between states**… It is clear that
+      **intense competition for the very temporary service of highly prized
+      non-Italian troops created very different bargaining conditions to the more
+      static and permanent situation of the fifteenth century.**" Printed p. 102:
+      "The two were **mutually incompatible as long as employment was short and
+      temporary; they became less so as contracts became longer and employment more
+      permanent.**" Printed p. 257: "His relationships with his employers evolved in
+      an atmosphere of **growing permanence and tightening control**."
+      - **Stated at full strength: on Mallett's evidence the condottieri were
+        domesticated by the collapse of the competitive market, not by its
+        operation. The fourteenth century — real competition, scarce foreign
+        companies, three-month engagements — is the era of marauding bands, Cesena,
+        and captains who could not be controlled, and it paid double. Pay halved
+        and converged across states, which is the price signature of a standardised
+        regime and not of a competitive one. "Market competition among solvent
+        buyers" names the condition that made the problem and the chapter offers it
+        as the solution.**
+      - **The chapter's answer, marked as the book's argument.** The contrast with
+        France survives intact and is the part the book's architecture needs — Italy
+        did not domesticate by royal monopoly, and that is true. What is wrong is
+        only the positive account of what Italy did instead, and the accurate
+        replacement is in the chapter's own materials and fits the mechanism
+        better: **Italy domesticated its mercenaries by contractual permanence,
+        plurally — several solvent buyers each separately making service continuous
+        — where France did it by a single crown's monopoly. The variable is
+        permanence in both cases; what differs is the number of centres that
+        achieved it.** Mallett pp. 83, 102, 136 and 257 stand behind every clause,
+        and it explains the chapter's own best anecdote, Florence's capitulation of
+        1454. **Recommendation: the market-competition reading is RETIRED rather
+        than defended. It was the book's own and it is wrong.**
+      - **Does this reach a spine ruling? No** — it is a chapter-level analytical
+        correction. **It does touch CLAUDE.md §6's standing disanalogy** ("PMSC
+        state-dependence vs. condottieri fiscal independence"), because Mallett's
+        companies lived on contracted pay and not on plunder — "there was very
+        rarely any suggestion that mercenary troops made their living out of booty
+        and ransoms; these were the profits of war over and above the carefully
+        regulated rates of pay which were fundamental to all military contracts"
+        (p. 86) — and were tied by forfeitable pensions (p. 90). **They were less
+        fiscally independent than the concession assumes. FLAGGED for Roderick as a
+        possible narrowing of that disanalogy; NOT RESOLVED HERE.**
+    - **A second item, recorded as a disagreement between authorities per
+      CLAUDE.md §5 rather than as an objection.** On whether the small sovereign
+      survived the rise in military costs: **Stasavage p. 158** — city-states "also
+      had an advantage to the extent that they could support the political
+      institutions necessary to raise abundant credit at low cost. It was arguably
+      this access to credit that was one of the keys to their survival" — against
+      **Anderson p. 159** — field artillery and pike rendered "the modest defense
+      capabilities of small city-states increasingly outmoded". Two T2 authorities,
+      the same city-states, opposite verdicts. **The debate is the material.**
+    - **Mallett's own position on the frame, recorded so he is not mis-enlisted.**
+      Caferro's foreword (pp. xi–xii) records that he eschewed Oman's tradition and
+      "departed also from prevailing trends that sought to understand medieval and
+      Renaissance warfare in terms of modernity… and 'military revolutions'", and
+      that on 1494 he stresses "political and strategic factors" against "the
+      technical inferiority of Italians, particularly with regard to artillery".
+      **The chapter may name him as an ally on p. 101's fiscal-administrative
+      diagnosis while conceding he would reject the frame. This does not reach a
+      spine ruling: 1494 is not a case the book rests on, and the book's claim is
+      fiscal-administrative rather than technical.**
+
+
+STATUS: Revisions 18 PENDING HUMAN REVIEW (December intake, 2026-12-30); Revisions 17 PENDING HUMAN REVIEW (Phase 6 renovation, 2026-09-29);
 earlier Revisions entries PENDING as before; the memo body REVIEWED
 (Roderick, 2026-07-22).
