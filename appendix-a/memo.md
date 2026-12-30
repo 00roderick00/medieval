@@ -235,3 +235,44 @@ Davis and Chastellain: none is lineage and none is proposed here.**
 
 STATUS: PENDING HUMAN REVIEW (December intake, 2026-12-30); earlier entries as
 recorded above.
+
+### (2026-12-30 — lineage entries from intake B. PENDING HUMAN REVIEW.)
+
+Assessments in research/assessments-2026-12-30-b/. One entry upgraded, one proposed, one
+refusal, one nil.
+
+**(a) Bratton, *The Stack* (MIT Press, 2015) — the entry can now carry printed pins.**
+The print-paginated copy is in repo (offsets at ch12/sources.md, intake B: three
+segments, not one). The annotation should carry: the six layers (p. 66); the refusal to
+choose between Cloud feudalism and the state absorbing the platforms (pp. 121, 143, 316,
+327), with p. 143's "the state pushback… should not be seen as extrinsic" as the sentence
+that brings him nearest the book; the Cloud polis and the Sino-Google case (pp. 109,
+115) as the platform-as-universalism diagnosis in his vocabulary; and the 2015 bloc
+scenario, "antagonistic fiefdoms and empires" (p. 316). **The annotation should say
+plainly that the council and the secondary literature misdescribe him as predicting
+sovereignty's migration to the platforms; the text denies it four times (pp. 11, 114,
+143, 316). The 2026 edition ("Hemispherical Stacks") remains wanted and is cited from
+the 2026 text only.**
+
+**(b) Stern, *The Company-State* (Oxford, 2011) — a short entry is justified as the
+early-modernist's diagnosis, and the justification should be stated.** He is not a
+neomedievalist. He is the historian of the corporation stating Part I's diagnosis from
+inside the early modern archive: Weber's monopoly state and Westphalia "more myth and
+argument than reality" (p. 8); the early modern world "a cacophony of enclaved,
+self-governing communities, from city-states to merchants, mercenaries, masons,
+mendicants" (p. 9); Hobbes's "lesser commonwealths in the bowels of a greater" (p. 8);
+the state which absorbed the Company "was itself still in formation" (p. 6). **And he
+supplies the historical control for the book's own prediction — the chartered
+intermediary subordinated by statute over a century, after it had done the conquering,
+and only once "the alliance of capital and the state that came after, not before, the
+financial revolution" existed (p. 213).** The annotation should carry the correction
+recorded at ch03: "a state within a state" is Wilson's (via Sharman), not Stern's;
+Stern's formula is "a form of government, a corporation, a jurisdiction" (p. viii).
+
+**(c) A refusal, recorded.** **Hicks, McKelvie, Zmora, Ross, Vale, Allmand, Parker,
+Tierney, Aksan do NOT belong in this appendix.** They are the book's Part II
+historiography, graded at their chapters; none is a member of the neomedievalism
+literature or quoted by it as a source. (Parker is cited by Sharman, as Anderson is by
+Ruggie; the Anderson refusal of the December intake governs.)
+
+**(d) Nil.** The Watts excerpt (ch. 1 only) adds nothing to this appendix.

@@ -164,3 +164,29 @@ Ruling (l)'s Depreter carriers (pp. 40–44, 69–71, 154, 182–84,
 Annexes 5–6) would supply the Burgundy row.
 
 STATUS: PENDING HUMAN REVIEW
+
+## Revisions (2026-12-30 — intake B. PENDING HUMAN REVIEW.)
+
+**(a) The Empire row can now be built from a monograph at the page.** Zmora, *State and
+nobility in early modern Germany* (1997): the feud outlawed "unconditionally and
+indefinitely" in 1495 (p. 8); the Common Penny of 1495 as the attempted imperial fisc
+(p. 129); feuds "unabated until the second half of the sixteenth century" (p. 8), Grumbach
+executed 1567 (p. ix); the mechanism's ending — the territorial state "endowed with a
+central administration and the power of taxation. This transformation finally removed the
+deep causes of feuds" (p. 142). **The row's "assertion without substrate" (ch08) and
+"the Empire's hundred-year lag" (ch10) now have pins; the Finanzstaat phase (p. 66)
+belongs in the fiscal column.** No row text is entered here; owed to the pass that
+confirms each row at its sidecar, as the December intake ruled for France, Burgundy,
+England and Spain.
+
+**(b) The Ottoman row's ending re-dated.** Aksan 2007: 57, 7 — devolution to 1769, the
+centre's cash-paid militia tenfold 1683–1769, the Janissaries destroyed 1826, the
+Nizamiye by 1848. The row's "ran the sequence in reverse" is confirmed at pp. 12, 39, 49
+and should carry the late re-consolidation as its final cell.
+
+**(c) England's rows — a caution for the ch03/ch11 cells.** Hicks 1995: 212 (no decline in
+noble military manpower before 1607) is entered at ch03 Objection 9 and ch11 Objection 6
+and reaches rulings; the table must not state England's subordination more firmly than
+those objections are answered.
+
+STATUS: PENDING HUMAN REVIEW (intake B, 2026-12-30); earlier entries as recorded above.

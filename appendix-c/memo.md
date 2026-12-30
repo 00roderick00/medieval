@@ -2809,3 +2809,23 @@ verified at printed **p. 33**.
 
 STATUS: PENDING HUMAN REVIEW (December intake, 2026-12-30); earlier entries as
 recorded above.
+
+### (2026-12-30 — intake B: one item, from Parker. PENDING HUMAN REVIEW.)
+
+**(a) An epigraph for the timetable caveat, not an indicator.** Parker, *The Military
+Revolution* (2nd edn 1996), printed p. 160, quotes Sir John Dalrymple in 1761: "The
+effect of fire[arms] begins now to be disputed, at least, it is not believed so formidable,
+as it was; which in time may produce another military revolution, and send us back to the
+arms in use before the invention of gunpowder." **An eighteenth-century writer predicting
+the mechanism's reversal, wrongly. For the appendix's rule on reversal (memo §9's
+trace-italienne reversal, ch06 critiques Revisions 7–8): the book's wager has eighteenth-
+century ancestors who were wrong in the direction the book's own failure conditions
+contemplate. Usable as the caveat's epigraph at T2; no indicator, baseline or prediction
+changes.**
+
+**(b) Nothing else.** No intake B work supplies a baseline or a dated indicator; all
+twelve are historiography.
+
+**(c) CONTRADICTS.** Nothing in the spine. **Nil finding.**
+
+STATUS: PENDING HUMAN REVIEW (intake B, 2026-12-30); earlier entries as recorded above.
