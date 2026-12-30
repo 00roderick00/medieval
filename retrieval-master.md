@@ -1347,3 +1347,182 @@ Coda's text not naming him at present.
 **No re-ingestion performed and none owed.** Scott was read and assessed on 14 September (research/assessments-2026-09-14/Scott.md) and integrated on 16 September into ch01 (master entry), ch02, ch04, ch07, ch10, ch11, ch12, the coda, appendix-a and appendix-c. What remains open on him is a renovation item, not an intake one: the manuscript uses "legibility" twenty-eight times and does not name him, so the acknowledging clause at the Introduction's first use — rulings-sheet row (rr), carried into Sheet III — awaits Roderick's ruling.
 
 **New OPEN row:** establish whether the Veritas 2020 paperback repaginates the 1998 edition (publisher's record or a printed copy), so that the second copy can be used for verification rather than set aside.
+
+## Arrivals of 30 December 2026 — source-intake run, STEP 0 (inventory and extraction)
+
+*Per research/claude-code-instruction-source-intake-2026-12-30.md. Fourteen
+files, the first arrivals since the Phase 6 close of 29 September. Inventory
+taken by modification time after 2026-09-29; the Scott PDF of 29 September
+itself is excluded, being the second-edition copy recorded in the section
+above. Fourteen expected, fourteen found, nothing unexpected and nothing
+missing.*
+
+### The fourteen files, classed
+
+| # | Work | File (all in `corpus/retrieved/`) | Class | Status |
+|---|---|---|---|---|
+| 1 | Stasavage, *States of Credit* (Princeton, 2011) | `Stasavage - States of Credit (Princeton, 2011).pdf` | (a) on ledger, now arrived — **paginated copy** | **IN REPO 2026-12-30.** Supersedes the EPUB for citation |
+| 2 | Henneman, *Royal Taxation in Fourteenth-Century France*, vol. i (Princeton, 1971) | `Henneman - Royal Taxation in Fourteenth-Century France, i (1971).pdf` | (a) | **IN REPO 2026-12-30** — vol. i only; vol. ii row stays OPEN |
+| 3 | Vaughan, *Charles the Bold* (Longman, 1973) | `Vaughan - Charles the Bold (1973).pdf` | (a) | **IN REPO 2026-12-30** — *Philip the Good* row stays OPEN |
+| 4 | Mallett, *Mercenaries and Their Masters* (Bodley Head, 1974) | `Mallett - Mercenaries and Their Masters (1974).epub` | (a) | **IN REPO 2026-12-30** — printed pagination recovered, see below |
+| 5 | Mueller, *The Venetian Money Market* (Johns Hopkins, 1997) | `Mueller - The Venetian Money Market (1997).pdf` | (a) | **IN REPO 2026-12-30** |
+| 6 | Dollinger, *The German Hansa* (Macmillan, 1970) | `Dollinger - The German Hansa (1970).pdf` | (a) | **IN REPO 2026-12-30** — image-only, OCR'd |
+| 7 | Muir, *Mad Blood Stirring* (Johns Hopkins, 1993) | `Muir - Mad Blood Stirring (1993).pdf` | (a) | **IN REPO 2026-12-30** |
+| 8 | Pistor, *The Code of Capital* (Princeton, 2019) | `Pistor-Code-of-Capital-2019.pdf` | (a) | **IN REPO 2026-12-30** |
+| 9 | Davis (ed.), *The Paston Letters: A Selection in Modern Spelling* (OUP, 1963) | `Davis - The Paston Letters, A Selection in Modern Spelling (OUP, 1963).pdf` | (b) on ledger as a **different edition** | **IN REPO 2026-12-30** — Davis, *Paston Letters and Papers*, Parts I–II row stays OPEN |
+| 10 | Chastellain, *Œuvres*, ed. Kervyn de Lettenhove, tome 4 (Chronique 1461–64) | `Chastellain - Oeuvres t4, Chronique 1461-1464 (Kervyn de Lettenhove ed., 1864).pdf` | (a) | **IN REPO 2026-12-30** — image-only, OCR'd |
+| 11 | Chastellain, *Œuvres*, tome 5 (Chronique 1464–70) | `Chastellain - Oeuvres t5, Chronique 1464-1470 (Kervyn de Lettenhove ed., 1864).pdf` | (a) | **IN REPO 2026-12-30** — image-only, OCR'd |
+| 12 | Anderson, *Lineages of the Absolutist State* (NLB, 1974) | `Anderson - Lineages of the Absolutist State (1974).pdf` | (a) | **IN REPO 2026-12-30** — no row of its own existed; created below |
+| 13 | Oman, *A History of the Art of War in the Middle Ages* (Routledge Revivals reprint of Methuen 1978) | `Oman - A History of the Art of War in the Middle Ages (Routledge Revivals, 1978).epub` | (c) unlisted arrival — row created, **T3** | **IN REPO 2026-12-30 — VOLUME I ONLY.** The "Oman vol. II" row stays OPEN and is the volume the project actually needs |
+| 14 | Crouch, *Post-Democracy* (Polity, 2004) | `Crouch - Post-Democracy (Polity, 2004).pdf` | (e) already assessed, from an **incomplete copy** | **IN REPO 2026-12-30 — the complete Polity text.** Closes the OPEN row of 16 September |
+
+Nothing removed, nothing deleted. `.DS_Store` ignored.
+
+### Rows flipped, and the two rows created
+
+Flipped to **IN REPO 2026-12-30**: the Mallett row (line 62), Dollinger (64),
+the Lane/Mueller row's Mueller limb (65, and the 2026-09-13 row at 986 naming
+*The Venetian Money Market* as "the actual carrier of the 1262/Monte Vecchio
+debt dependencies"), Muir (85), Pistor (86), Henneman (647, 977 — vol. i limb
+only), Stasavage (1017), the Chastellain "tome IV or V (1461–1470)" row (1216),
+and the Crouch *Post-Democracy* (Polity, 2004) row (1219).
+
+**Row created — Anderson.** No row for *Lineages of the Absolutist State*
+existed anywhere in this ledger; the only Anderson entry was the Strayer &
+Munro row of 16 September (line 1222), which records that the "patchwork of
+overlapping and incomplete rights of government" phrase ch01 attributed to him
+is Strayer & Munro's by Ruggie's n. 55. Row now created at **T2**, chapters
+ch01 and ch10 (plus ch11 for the absolutism question), with the standing
+objection named: absolutism as a redeployed feudal apparatus, against ch10 §VII
+and ch11. That row is created as ARRIVED, not as a want.
+
+**Row created — Oman.** At **T3**, edition recorded as the Routledge Revivals
+reprint (Methuen 1978, of the second edition of 1924), chapters ch06 and ch10.
+
+### 0.2 — Duplicates, editions and supersessions
+
+**Stasavage.** The repo holds the EPUB ingested 14 September, whose want of
+pagination is why every Stasavage citation in the manuscript is paraphrased
+rather than pinned (Phase 6 report, "Could not be done at the pin"). **The
+Princeton PDF is now the copy of record**; printed = PDF − 15, verified at
+printed pp. 1–3. The **EPUB is recorded as SUPERSEDED FOR CITATION** and kept
+as a reading copy. Both files retained.
+
+**Crouch.** Both files kept. `corpus/retrieved/Post-Democracy.pdf` — the Fabian
+Society's 2012 web PDF of the *Coping with Post-Democracy* typescript, which is
+what the 16 September assessment actually read — is **marked SUPERSEDED** by
+the 2004 Polity book for every pin. Printed = PDF − 13, verified at printed
+pp. 6, 17 and 21, which are the three pins the manuscript uses.
+
+**Chastellain.** Tomes 4 and 5 close the row of 16 September that wanted
+"Kervyn tome IV or V (1461–1470)" for the 1467 spider ballade and Charles VII's
+death in 1461. They are **not** the tome III want and do not pretend to be:
+rows created for what they are — Louis XI's first decade and the Burgundian
+court, 1461–70.
+
+**On tome III, a correction to this run's own instruction, recorded because it
+changes a standing item.** The instruction states that the ledger's open want
+is tome III, "the Alençon scene at pp. 484–87 and the pages at 200, 216–17 that
+the review could not verify". Tome III has in fact been IN REPO since
+14 September in two scans, and the Alençon arrêt was verified at the page on
+16 September (pp. 478–488, working copy `Chastellain-Oeuvres-vol15.pdf`). What
+was outstanding was narrower: the Phase 6 report of 29 September listed
+"Chastellain t. III pp. 200 and 216–17 are not in the sidecar" among what could
+not be done at the pin. **Checked this date: those pages are in the sidecar,
+and legible.** The offset was applied in the wrong direction. At PDF =
+printed + 10, printed p. 200 carries its own running head ("200 CHRONIQUE") and
+opens "que il lui avoit escrites dès Saint-Claude, disposa à envoyer battant
+devers son beau-frère le duc de Bourgongne…"; printed p. 216 reads "216
+CHRONIQUE … oyes ici-devant, escrites à Saint-Claude, là où le fils faisoit
+mention au père comment il s'en alloit de tire devers le duc de Bourgongne, son
+bel oncle…"; printed p. 217 reads "DE CHASTELLAIN. 217". **That Phase 6 item is
+therefore closable** — not by these arrivals but by a corrected offset — and
+ch05's Charles VII paragraph need no longer rest only on the four pins that
+were found. The tome III row itself stays OPEN only for anything still unread
+in it; the two pages named are not among them.
+
+### 0.3 — What each file actually is (determined before reading)
+
+**Davis 1963 — a selection, and the sources.md entries must say so.** This is
+*The Paston Letters: A Selection in Modern Spelling* (World's Classics, 1963),
+not *Paston Letters and Papers of the Fifteenth Century*, Parts I–II, which
+remains the project's citation of record and remains OPEN (the corpus holds
+only Part II's front matter, 17 pp., a finding aid). Its letter numbering is
+its own and does not correspond to Parts I–II. **It can verify a letter's date,
+writer, recipient and sense; it cannot verify orthography**, because it
+modernises, while the drafts quote in the original spelling carried from
+Gairdner. Every entry taken from it carries that limitation.
+
+**Henneman — volume i, 1322–56.** *The Development of War Financing,
+1322–1356*. The ledger's want — the 1360s first making of permanence — is
+volume ii (*The Captivity and Ransom of John II, 1356–1370*, 1976), **not in
+repo; that row stays OPEN**. Volume i is read for the pre-history of war
+taxation and consent, which is where it bears on ch10's critiques.
+
+**Oman — VOLUME I, A.D. 378–1278, and this governs everything the run can do
+with him.** The title page reads "IN TWO VOLUMES / VOLUME I / A.D. 378–1278".
+Everything the project wants from Oman is in volume II: by his own Preface
+(printed p. v) the six sections he added in 1923 — "the origin of cannon and
+gunpowder, the Wars of the Mongols and Ottoman Turks in Europe, and the
+military history of the Italian Condottieri and the Swiss", continuing "the
+tale of Western warfare down to the year 1485" — are the new matter, and they
+sit in the second volume. **Consequences, all negative and all load-bearing:**
+this file cannot verify Bean 1973's Normandy figure at Oman II p. 226 (the
+attribution ch06 carries as PENDING VERIFICATION), nor Bean's compagnies
+payroll at Oman II p. 432, nor Howard's ch. 1 n. 6 citing Oman ii. 384, nor
+anything on the Swiss pike squares, whose earliest battle (Morgarten, 1315)
+post-dates this volume's close by thirty-seven years. **The "Oman vol. II" row
+stays OPEN and is now the more urgent for it.**
+
+**Mallett and Oman — the EPUBs are better than the instruction assumed, and the
+pins stand as printed pages.** The instruction directs that both be pinned by
+chapter and section with every pin marked "EPUB — no printed page; re-pin at
+the printed edition before press". That precaution is not needed: **both EPUBs
+carry printed-page anchors** (`id="page_N"`), 297 in Mallett (pp. 1–297) and
+538 in Oman (to printed p. 524). Mallett's were verified twice against the
+book's own apparatus — the index entry "Carmagnola, Francesco Bussone, Count
+of, 59, 61, 77, 89, 92, 93, 96, 97–100, 102, 154, 160, 168, 174–5, 203–4, 218,
+232–3, 266" falls on the anchored pages, and his bibliographical note's "The
+Alessandro Sforza letter from which I quote on p. 101" sits under the p. 101
+anchor. **Pins from both are therefore taken as printed pages and need no
+re-pinning before press.** The sidecars render each anchor as `[PRINTED p. N]`;
+a passage falls on the page of the marker preceding it.
+
+**Chastellain t4 and t5 — image-only, OCR'd.** `pdffonts` showed four font rows
+each, all scan furniture; `pdftotext` returned nothing. Both are Google Books
+scans of the Kervyn de Lettenhove edition. OCR'd this date with
+`pdftoppm -r 200 -gray -png` into `tesseract -l fra --psm 1`, page by page.
+**The method was forced and is worth recording for the next run:** `ocrmypdf
+-l fra`, which the September run used and this instruction specifies, failed
+with `OSError: [Errno 28] No space left on device` — it rasterises the whole
+document before writing, and the machine had 9.1 GB free against a 517-page
+book at 301 dpi. The page-at-a-time route holds one image in hand at any
+moment and completed on the same disk. OCR quality and unreadable ranges are
+recorded with the assessments.
+
+**Dollinger — image-only, OCR'd.** `pdffonts` returned no font rows at all.
+OCR'd `-l eng+deu` by the same route, for the German place-names and the
+Hanseatic terms of art.
+
+**The remaining nine — text layers checked, offsets established and verified at
+the page.** Anderson **printed = PDF − 0** (verified at printed 37, 100, 400);
+Crouch **− 13**; Davis **− 23**; Henneman **− 19**; Muir **− 28**; Pistor
+**− 17**; Stasavage **− 15**; Vaughan **− 16**.
+
+**Mueller is the exception and no offset may be computed for him.** Inserted
+plates and part-title leaves make the offset drift across the volume, from
+PDF − 23 in the opening chapters to PDF − 13 at the index, in at least nine
+steps. **The printed page number is the last line of each page block in the
+sidecar; it is read there, at the pin, and a pin is taken only when that
+trailing number confirms it.** The segment table is recorded at the head of the
+sidecar for orientation and is explicitly not for citation.
+
+### 0.4 — Extraction
+
+All fourteen extracted to `corpus/retrieved/source-library/text-2026-12-30/`
+(gitignored, as the September runs). Nine by `pdftotext`, two by EPUB unzip and
+HTML strip (no `pandoc` on this machine; a local stripper preserving the page
+anchors and the headings), three by page-at-a-time OCR. **The offset rule and
+the edition cautions are written at the head of each sidecar**, as the
+instruction requires, so that a pin cannot be taken from any of these files
+without meeting the caution first.
