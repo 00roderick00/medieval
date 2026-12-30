@@ -276,3 +276,50 @@ literature or quoted by it as a source. (Parker is cited by Sharman, as Anderson
 Ruggie; the Anderson refusal of the December intake governs.)
 
 **(d) Nil.** The Watts excerpt (ch. 1 only) adds nothing to this appendix.
+
+### (2026-12-30 — lineage entries from intake C. PENDING HUMAN REVIEW.)
+
+Assessments in research/assessments-2026-12-30-c/. One entry proposed for §I, one
+long-standing pending item discharged, eleven refusals.
+
+**(a) Wight, *Systems of States*, ed. Hedley Bull (Leicester UP / LSE, 1977) — proposed for
+§I beside Bull, as the founding hypothesis's historical premise.** Form for the entry:
+*[T2 — IN REPO, read first-hand; printed = PDF − 10]* The comparative theory of states-systems
+from which Bull's "new mediaevalism" takes its medieval term of comparison, published the
+same year as *The Anarchical Society* and edited by its author. The medieval order is not a
+states-system but "a uniquely complicated dualistic or double-headed suzerain state-system"
+(p. 29), with six RANKED characteristics (pp. 26–29): "unity rather than separateness, and…
+hierarchy rather than equality" (p. 26); a papal bureaucracy that was "the chief limitation
+on the rudimentary sovereignty of the civitates et regna" (p. 28); two universal heads, "two
+officers of the same undivided society", contending for "the 'third world' of the civitates et
+regna" (p. 28). The states-system "arose from the ruins of the medieval international papal
+monarchy", Constance "the dividing line" (p. 131), the break "manifest in the fifteenth"
+century (p. 151), Westphalia where it "comes of age" (p. 152). **The annotation should say
+plainly that Bull's "overlapping authority" is, in his teacher's account, a ranked order
+under universal heads — which is this book's first diagnostic claim before the book made it
+— and that Wight does not say the state is an episode: the states-system is (pp. 27, 43–44).**
+It should also carry the two categories the book borrows and must flag as its own
+applications: the **suzerain state-system** (pp. 23–24) and the **secondary states-system**
+"whose members are themselves not unitary sovereign states but complex empires or suzerain
+state-systems" (p. 25), with Wight's finding that "Most states-systems have ended in a
+universal empire" (p. 43) as the caution. Engaged: Introduction, Ch1 §VI, Ch2 §§II–III
+(cross-references), Appendix C (the caution). Bull's own register note at p. 17 — Wight
+against explanation by "mechanical factors such as… the state of military technology" — is
+recorded for the Coda. Pagination is the 1977 edition's; the IA scan's OCR is good.
+
+**(b) The "Pending integration" list — one name discharged, one refused.** The line "Martin
+Wight, Strayer, Anderson, Ullmann, Elton" loses Wight (entered above) and Ullmann (in repo,
+intake C; graded at ch02 as the superseded hierocratic reading — **not a member of the
+neomedievalism lineage and not entered here**). Strayer and Elton remain; Anderson's refusal
+of the December intake governs.
+
+**(c) Refusals, recorded.** **Berman, Johnson, Brunner, Blickle, Najemy, Caferro, Jansen,
+Castor, Kendall, Mallett & Hale and Ullmann do NOT belong in this appendix.** They are the
+book's Part II historiography and legal history, graded at their chapters (ch08, ch07, ch04,
+ch03, ch02, ch10); none is a member of the neomedievalism literature or quoted by it as a
+source. Berman is the nearest case — a legal historian of the plural order whose p. 42 the
+ch01 memo records at low weight — and the refusal is deliberate: his argument reaches
+CLAUDE.md §2 at ch08 critiques Objection 6, which is a mechanism dispute, not a lineage
+claim.
+
+**(d) Nil.** Nothing in intake C adds to §§II–VII.
