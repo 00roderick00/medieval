@@ -576,3 +576,146 @@ the draft itself makes. Added as an additional unit and reported as such.*
 - **§§V–VI, the 1469–71 risings — a T2 use-rule entered** (Ross pp. 377, 439–42): the
   evidence is weaker than the standard narrative suggests.
 - **RETRIEVAL**: Ross CLOSED; Allmand CLOSED; Watts whole OPEN (Cambridge Core).
+
+## Intake C of 30 December 2026 — new entries (see research/assessments-2026-12-30-c/)
+
+- **Najemy 2006 — John M. Najemy, *A History of Florence 1200–1575* (Blackwell, 2006).**
+  `corpus/retrieved/Najemy-History-of-Florence-1200-1575.pdf`; **printed = PDF − 14**, verified
+  at three points. **T2 — the standard synthesis; RETRIEVAL LIST item 6 / retrieval-master row
+  72 CLOSED.** Read at ch. 6 (the War of the Eight Saints and the Ciompi, pp. 151–167), ch. 7
+  (the consensus regime, pp. 181–188), and pp. 190–192, 265, 303. USED FOR **§IV**:
+  - **The chronology, pp. 164–167, 171, 173**: "July 22, the huge crowd moved from the podestà's
+    palace to the priors' palace"; Michele di Lando "variously described as a comber, carder,
+    and supervisor of textile workers" declared himself Standardbearer of Justice (p. 164); the
+    popolo minuto "for the first time, marched with the others under the banner of their own
+    guild" (p. 164); 30–31 August, "The Ciompi were crushed, a half dozen killed, twenty wounded"
+    (p. 166); 1 September, the parlamento "approved the dissolution" of the Ciompi guild (p.
+    166); the lanaiuoli "revolted in January 1382" (p. 171) and on the 21st "demanded that the
+    two new guilds be disbanded", done "that same day" (p. 173).
+  - **THE LEGACY THESIS IS NAJEMY'S OWN, pp. 156, 181–182, 303**: 1378 "frightened both elite
+    and popolo" (p. 156, the "continental divide"); Bruni's *Histories* on 1378 as "a lesson for
+    all time [perpetuum documentum] to the distinguished men of the city: never to let
+    political initiative or arms into the hands of the multitude", in "this most authoritative
+    of the city's histories, given official status" (p. 181); "Motivated by their fear of the
+    working classes" (p. 182); in 1434 "it was the memory of 1378 that held" the elite (p.
+    303). §IV's legacy sentences have their carrier.
+  - **THE FIGURES THE DRAFT CARRIES ARE NOT HIS, p. 165**: the Ciompi guild "9,000 workers and
+    all three a total of 13,000", "probably a rough guess", against "4,000–5,000 members of the
+    twenty-one guilds" in "a population of 55,000". No "fourteen thousand"; no "two hundred".
+  - **No date for the three guilds, p. 165**: "Somewhere in these days, the revolutionary
+    government divided the new workers' guild into three"; the petition for one guild received
+    21 July (p. 163), "quickly approved" (p. 164).
+  - **THE REGIME OF 1382–1434 AS HE HAS IT, pp. 182–186**: a "consensus regime" of "some fifty or
+    sixty men… whose families did not monopolize" the key offices (p. 185); "Even the Albizzi…
+    did not have the wealth or patronage resources with which to dominate the rest of the
+    elite" (p. 186); its defining rule that no one become "signore of Florence" (p. 186); and
+    its absorption — "the chastened non-elite major guildsmen" (p. 156) drawn into office
+    without power (pp. 182–185). **This, not "the emerging signorie", is what Najemy carries
+    for the [GAP]; the 1434 outcome is his ch. 10, not read.**
+  - **The 1378 fiscal programme, p. 163**: the petition's demands against the forced loans;
+    **the 1395 lenders, p. 187**; **war 1390–1454 "except in the decade 1414–23", p. 188**; the
+    state's expansion as the regime's correlate (p. 188).
+- **Blickle 1981 — Peter Blickle, *The Revolution of 1525: The German Peasants' War from a
+  New Perspective*, trans. Thomas A. Brady, Jr., and H. C. Erik Midelfort (Johns Hopkins,
+  1981), from the second revised and enlarged German edition.**
+  `corpus/retrieved/Blickle-Revolution-of-1525.pdf`; **printed = PDF − 26**, verified at three
+  points. **T2 — the interpretive monograph; RETRIEVAL LIST item 7 / retrieval-master row 73,
+  Blickle limb CLOSED** (Scott & Scribner already in). The Translators' Introduction (pp.
+  xi–xxv) is labelled separately below as Brady & Midelfort. USED FOR **§§V–VI**:
+  - **The Bundschuh dates, Brady & Midelfort p. xiii; Blickle p. 62 n.**: "the standard of the
+    Bundschuh was raised in the vicinity of Sélestat in Alsace in 1493… failed through
+    premature betrayal, as did its successors in the diocese of Speyer in 1502, at Lehen in
+    Breisgau in 1513, and throughout the Upper Rhine Valley in 1517" (p. xiii); "a south German
+    peasant conspiracy that nearly produced rebellions in 1493, 1502, 1513, and 1517" (p. 62
+    n.). **Untergrombach and Joss Fritz, p. xiii**: "a subject of the bishop of Speyer from
+    Untergrombach, who was also to appear in the southern Black Forest in 1524. Fritz first
+    raised the level of demands to a revolutionary level by grounding them on the principle of
+    'godly justice'". The 1502 programme's content (church property; Pope and Emperor) is NOT
+    in this book; the draft's Scott & Scribner pins stand and its note that they omit Fritz
+    can be answered from p. xiii. The boot "a symbol of peasant solidarity and self-help since
+    the days of the Armagnac invasions in 1439–44" (p. xiii).
+  - **Poor Conrad 1514, Brady & Midelfort p. xiii**: "provoked through the imposition of new
+    taxes… the peasants were soon joined by urban artisans. The territorial diet of
+    Württemberg, meeting at Tübingen, succeeded in splitting the rebels by redressing urban
+    grievances, and the duke was then able to crush the remaining rebels." The Treaty's
+    mechanics stay on the Landesarchiv pin.
+  - **"THE CLEANEST FISCAL TRIGGERS", pp. 43–44, 49, 78–79**: military taxes "levied throughout
+    Upper Swabia, against fierce opposition" (p. 43); "In 1488 peasants from the abbey of Rot
+    rebelled against a tax for the Swabian League" (p. 43); the legal basis of the military tax
+    "extremely shaky" (p. 44); "the consecration taxes in ecclesiastical states… the
+    contributions to the Swabian League… the imperial tax for the Turkish wars" and the levies
+    of 1519, 1523, 1524 — "all told, the peasants paid about half their annual incomes in taxes
+    and dues" (p. 79); "lordship had become government" (p. 49).
+  - **THE 1460s–70s, pp. 84–85**: no urban wave; two dated RURAL cases — "In 1462… the Salzburg
+    peasants forced their archbishop to repeal tax increases" and "In 1474 the Tyrolean
+    peasants combined with the urban assembly delegates to force through a territorial
+    constitution" (p. 85); Salzburg "since the 1460s" seeking inclusion in the estates (p. 84).
+    The draft's non-assertion stands; these are the "replace" the row allowed.
+  - **COMPOSITION, pp. 124, 188**: the common man is the householder with political rights,
+    "the polar opposite of… government" (p. 124); the rural lower class a cause of crisis, not
+    the agent (p. 188). Supports §VI's "village office-holders and guildsmen, not the
+    destitute".
+  - **THE OUTCOME, pp. 181–182, 187–190** (entered at critiques.md Objection 6): "the
+    abolition of all rights and privileges specific to particular social groups" (p. 187) —
+    levelling, not restoration; the shift to godly law "liberating and even revolutionary" (p.
+    188), the "old law" phase of 1524 "the last of the forerunners rather than the start of the
+    actual revolution itself" (Brady & Midelfort p. xiv); the territorial assembly "the child
+    of the Revolution of 1525" (p. 181), Kempten's with "participation in the assessment and
+    collection of taxes" (p. 181); "long-term cooperation between lords and peasants within
+    the bounds of a constitutional assembly. There was no general restoration of the
+    nobility" (p. 190); the prince "still bound to the active consent of the common man" until
+    the absolute state (p. 182); the state's seizure of the communal Reformation (pp. 183–186,
+    190).
+  - **Speyer 1526, pp. 165–167**: the Memorial "concerned itself only secondarily with
+    grievances of the common man" (p. 165); the small tithe (p. 167); serfdom not abolished (p.
+    167) — consistent with Scott & Scribner 1991: 314, 318.
+  - **The village commune hollowed before 1525, pp. 45–47**: "in 1400 a village might have had
+    three, four, or even more lords… a century later the weight had shifted to the advantage of
+    one lord" (p. 47); election of village officials replaced by nomination (p. 46). A German
+    small-state consolidation on serfdom and land-purchase, not guns — a DISANALOGY to record.
+- **Brunner 1992 — *Land and Lordship*** (master entries at ch03 and ch08/sources.md, intake
+  C; printed = PDF − 65; **T2**). Cross-reference for **§V**: the Brunner–Blickle lineage —
+  Blickle's *Landschaft* (1981: 181–182) is Brunner's *Landesgemeinde* in sixteenth-century
+  institutional form (Brunner pp. 192–195); Blickle wrote Brunner's obituary (Zmora 1997: 8 n.
+  16). One note.
+- **Berman 1983 and Johnson 2020** (master entries at ch08/sources.md, intake C; **T2**).
+  Cross-references for **§V's German material**: Berman p. 533 ("the peasants began to absorb
+  the manors, and the manorial system disappeared. Law had helped to pave the way") and Johnson
+  p. 20 ("the notion of 'decline' is a poor fit for… a radical transformation… brought about in
+  large part from below") — notes beside Blickle pp. 45–47.
+
+### Flags this intake touches (marked here; NOT edited in draft.md)
+
+- **§IV, "of some fourteen thousand souls in the industry, only about two hundred held guild
+  membership" — RE-SOURCE OR CUT.** Not in Najemy (whose figures are 9,000 / 13,000 against
+  4,000–5,000 guildsmen in 55,000, p. 165) and in no other work in this file.
+- **§IV, "by 30 July" — CLOSABLE AT RENOVATION** as "within days of the 22nd" (Najemy p. 165).
+- **§IV, "the Albizzi regime of 1382–1434" — CLOSABLE AT RENOVATION** as "the elite consensus
+  regime" if Najemy is the carrier (pp. 185–186); the shorthand may otherwise stand.
+- **§IV, "absorbed rather than defeated by the emerging signorie… [GAP: the framing is
+  Najemy's…]" — CLOSABLE AT RENOVATION WITH RE-ATTRIBUTION; the "signorie" replaced.** The
+  framing is NOT Najemy's: his absorption is of the non-elite major guildsmen into the
+  oligarchic consensus regime of 1382–1434 (pp. 182–186), which is the chapter's own form with
+  an oligarchy as the absorbing power. Wording Roderick's.
+- **§IV, "it was not absorbed but annihilated" — CLOSABLE AT RENOVATION** with "in two stages"
+  (1 September 1378; 21 January 1382, the second by the lanaiuoli's armed revolt — Najemy pp.
+  166, 171, 173).
+- **§V, "the cleanest fiscal triggers in the whole set" — CLOSABLE AT RENOVATION** as an added
+  pin (Blickle pp. 43–44, 49, 78–79).
+- **§V, "(…who do not mention Untergrombach or Fritz)" — CLOSABLE AT RENOVATION**: Brady &
+  Midelfort p. xiii now carry Fritz and Untergrombach; the 1502 programme's content keeps its
+  Scott & Scribner pins.
+- **§V, "the tradition of a wave in the 1460s and 70s could not be verified and is not
+  asserted here" — STANDS, with the "replace" available**: Blickle pp. 84–85 (Salzburg 1462;
+  Tyrol 1474, rural and constitutional).
+- **§V, "1525 marks the boundary where the form broke its banks upward" and "The absorption
+  came a year later, and it was minimal" — RE-SOURCE OR CUT at the register of claim** (Blickle
+  pp. 181–182, 190: the upward break produced an institutional absorption in the south-west —
+  the territorial assemblies — and it was not minimal in Upper Swabia). See critiques.md
+  Objection 6 for the reduced form the chapter can hold.
+- **§VI, "the same middling leadership (village office-holders and guildsmen, not the
+  destitute…)" — CLOSABLE AT RENOVATION** (Blickle p. 124 supports householders); **"the same
+  restorationist idiom, and, until 1525 exceeded it" — carries Blickle's disagreement as a
+  stated disanalogy for 1525** (pp. 187–188).
+- **RETRIEVAL**: items 6 and 7 (Blickle limb) CLOSED; Scott & Scribner already in; Najemy ch. 10
+  (1434) not read — the signorial outcome stays on other authority.

@@ -336,3 +336,67 @@ Pins verified in the sidecars (sources.md block of this date).*
    the official account of Lincolnshire 1470 "possessing a substantial accuracy". Where
    §§V–VI classify the 1469–71 risings, they should carry Ross's grading of the evidence
    with the classification. No spine ruling reached.
+
+## Objection 6 — Blickle's objection: 1525 was the revolution of the common man, and it was absorbed, not annihilated (**intake C, 30 December 2026**)
+
+- **Steelman (at the assessment's strength).** The chapter's form has four features —
+  leadership from the propertied middle, demands framed as restoration, a fiscal trigger,
+  re-absorption — and treats 1525 as the case that "broke its banks upward", ran "as the form
+  runs" in its first phase, and then was annihilated rather than absorbed, with an absorption
+  "a year later" at Speyer that "was minimal". The standard interpretive monograph denies
+  three of the four readings. *Motive:* the goal of 1525 was "the abolition of all rights and
+  privileges specific to particular social groups" (Blickle 1981: 187) — levelling, not
+  restoration; the "old law" phase of 1524 was "the last of the forerunners rather than the
+  start of the actual revolution itself" (Brady & Midelfort, p. xiv), and the turn to godly law
+  "liberating and even revolutionary" (p. 188). *Agent:* not a class but a constitutional
+  position — the common man is everyone who was "the polar opposite of… government" (p. 124),
+  miners and the disenfranchised of the imperial cities included. *Ending:* "long-term
+  cooperation between lords and peasants within the bounds of a constitutional assembly.
+  There was no general restoration of the nobility" (p. 190); the territorial assembly is "the
+  child of the Revolution of 1525" (p. 181), Kempten's assembly sharing "the assessment and
+  collection of taxes" (p. 181); the prince remained "bound to the active consent of the
+  common man" until the absolute state (p. 182); and the princes seized the communal
+  Reformation for themselves (pp. 183–186, 190). **So the one case the chapter uses to mark the
+  form's upper limit was, on the standard account, absorbed by exactly the
+  concession-within-consolidation device the chapter credits to Tübingen 1514 — the
+  Landschaft — and the absorption was neither "a year later" nor "minimal".**
+- **The chapter's answer (my grade: ADEQUATE on ending and composition, CONCEDED on motive;
+  marked (c) throughout).** (i) *The boundary claim survives in reduced form.* 1525 broke the
+  form's *idiom* — restoration to godly law — and its *scale*, and it was repressed in the
+  field (Scott & Scribner 1991: 3, 58, 64); that is enough for "the boundary where the form
+  broke its banks upward", provided the sentence no longer implies that what followed was
+  annihilation. (ii) *Blickle's ending is the mechanism's, not an objection to it.* The
+  League's Fugger loan and its 1488 constitution won the field; the assemblies that followed
+  collected the taxes (p. 181). Where the form broke upward and lost, the settlement was still
+  absorptive — the fourth feature re-appearing after defeat rather than instead of it — and
+  the chapter's thesis that risings "shaped settlements and did not prevent consolidation"
+  is thereby strengthened. (iii) *Composition is common ground.* Blickle's common man is the
+  householder with political rights (p. 124), and the rural lower class is for him a cause of
+  the crisis, not its agent (p. 188) — which is §VI's "village office-holders and guildsmen,
+  not the destitute". (iv) *The concession.* On motive the chapter should state the
+  disanalogy: 1525's demand was levelling, and "restorationist idiom" does not describe it
+  after the turn to godly law. Blickle's further claim (p. 182) that 1525 was not causally
+  linked to the absolute state is (b) contested interpretation against the "lords' victory"
+  reading he cites at p. 183; the book's settlement is fiscal-military, not absolutist, and
+  Blickle's own assemblies collected the taxes, so the claim does not reach it.
+- **Reach.** None. Two §V sentences flagged RE-SOURCE OR CUT at the register of claim; no
+  spine ruling or CLAUDE.md §1–2 provision touched. Cross-referenced to ch08 Objection 7
+  (Brunner's dating; the Brunner–Blickle lineage).
+
+## Revisions (2026-12-30 — intake C, PENDING HUMAN REVIEW)
+
+6. **Objection 5 (the German limb is thin and the outline's decade is wrong) — the limb is
+   no longer thin, and the decade stays unasserted.** Blickle supplies the fiscal mechanics
+   at monograph depth (pp. 43–44, 49, 78–79) and the Bundschuh series with Fritz and
+   Untergrombach (Brady & Midelfort p. xiii); he has no 1460s–70s urban wave, only Salzburg 1462
+   and Tyrol 1474, rural and constitutional (pp. 84–85). The chapter's non-assertion is
+   vindicated; the "replace" is available. No spine ruling reached.
+7. **Objection 2's composition limb (the Italian exception) — Najemy both confirms and
+   corrects.** The legacy argument is his own thesis (pp. 156, 181–182, 303), so the chapter's
+   "flagged level" can rise; but the [GAP]'s "emerging signorie" framing is not his — the
+   absorption he documents is of the non-elite major guildsmen into the oligarchic consensus
+   regime (pp. 182–186), which is the chapter's own form with an oligarchy as the absorbing
+   power. And the draft's "fourteen thousand / two hundred" has no carrier anywhere in the
+   file (RE-SOURCE OR CUT; Najemy's figures at p. 165). Re-attribute and re-figure; the
+   objection's force against the Italian case diminishes once the absorption is documented
+   rather than inferred.

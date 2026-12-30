@@ -993,3 +993,90 @@ if the chapter wants the French side in one clause.
 
 STATUS: PENDING HUMAN REVIEW (intake B, 2026-12-30); PENDING HUMAN REVIEW (December
 intake, 2026-12-30); earlier entries as recorded above.
+
+### (2026-12-30 — Najemy, *A History of Florence 1200–1575*; Blickle, *The Revolution of 1525* (Brady & Midelfort translation); both read in full at the relevant chapters; intake C. PENDING HUMAN REVIEW.)
+
+Assessments in research/assessments-2026-12-30-c/; pins in sources.md under "Intake C of
+30 December 2026". Nothing in draft.md is touched.
+
+**(a) CONFIRMS (T2).** (i) **§IV's Ciompi chronology stands to the day**: 22 July and Michele
+di Lando as Standardbearer (Najemy 2006: 164); the popolo minuto "for the first time" under
+their own banner (p. 164); 31 August (p. 166); the Ciompi guild dissolved 1 September (p. 166);
+the other two guilds disbanded 21 January 1382 (pp. 171, 173). (ii) **§IV's legacy sentences
+turn out to be Najemy's own thesis** — Bruni's *perpetuum documentum* "never to let political
+initiative or arms into the hands of the multitude" in the city's official history (p. 181);
+"Motivated by their fear of the working classes" (p. 182); "the memory of 1378 that held" the
+elite in 1434 (p. 303). The strongest confirmation this chapter has received from any
+intake. (iii) **§V's Bundschuh series and dates** (Brady & Midelfort p. xiii; Blickle p. 62 n.)
+and **Poor Conrad's split-and-crush sequence** (p. xiii). (iv) **"The cleanest fiscal triggers
+in the whole set" is now documented at the depth the sentence claimed**: the Swabian League's
+taxes against "fierce opposition", Rot 1488, the Turkish tax, the levies of 1519–24, "about
+half their annual incomes in taxes and dues" (Blickle pp. 43–44, 79); "lordship had become
+government" (p. 49). (v) **§V's non-assertion of a 1460s–70s urban wave is right**: Blickle has
+none; he has Salzburg 1462 and Tyrol 1474, rural and constitutional (pp. 84–85). (vi) **§VI's
+composition clause** — householders, not the destitute (Blickle pp. 124, 188).
+
+**(b) CORRECTS.** (i) **§IV's "fourteen thousand… two hundred" has no carrier.** Najemy's
+figures are the chronicler's 9,000 and 13,000 against 4,000–5,000 guildsmen in a city of
+55,000 (p. 165); nothing in this file supports the draft's numbers — **RE-SOURCE OR CUT**. (ii)
+**"By 30 July" is not Najemy's** — "Somewhere in these days" (p. 165); "within days of the
+22nd" is. (iii) **"The Albizzi regime" is a label Najemy argues against** — a "consensus
+regime" of fifty or sixty men whose families "did not monopolize" office, the Albizzi lacking
+the resources "to dominate the rest of the elite" (pp. 185–186). (iv) **The [GAP] framing —
+"absorbed… by the emerging signorie" — is NOT Najemy's.** His absorption is of "the chastened
+non-elite major guildsmen" (p. 156) into the oligarchic regime of 1382–1434 through office
+without power (pp. 182–185), under a rule that no one become "signore of Florence" (p. 186);
+the signorial outcome of 1434 is a later and different event. **What he supplies is better
+than what the GAP promised**: a documented case of the propertied middle absorbed into the
+consolidation by fear of those below it — the chapter's own form, with an oligarchy as the
+absorbing power. Re-attribute; replace "signorie"; wording Roderick's. (v) **"Not absorbed but
+annihilated" — in two stages** (1378; 1382), the second by the lanaiuoli's armed revolt rather
+than the state (pp. 166, 171, 173). (vi) **Untergrombach and Fritz are now carried** (Brady &
+Midelfort p. xiii); the draft's parenthesis on Scott & Scribner's omission can be answered.
+
+**(c) ADDS — proposals only.** (i) **The 1378 fiscal programme** (Najemy p. 163) as the Ciompi's
+own fiscal trigger — the petition against the forced loans — which would let §IV carry the
+pattern's third feature for the one case that otherwise lacks it. (ii) **The consensus
+regime's mechanism** (pp. 182–186) as the Italian instance of concession-within-consolidation:
+office widened, power kept. (iii) **War 1390–1454 "except in the decade 1414–23" (p. 188)** and the
+1395 lenders (p. 187) — the regime's fiscal correlate, for the bridge to ch04 and ch10. (iv)
+**Blickle's village commune hollowed before 1525** (pp. 45–47): consolidation by serfdom and
+land-purchase, a DISANALOGY the German limb should state. (v) **The Brunner–Blickle lineage**
+(Blickle's *Landschaft*, pp. 181–182, as Brunner's *Landesgemeinde*; Brunner 1992: 192–195) —
+one note. (vi) **Berman p. 533 and Johnson p. 20** beside Blickle pp. 45–47 on transformation
+from below — notes.
+
+**(d) CONTRADICTS — one item, the main event; it does NOT reach a spine ruling.** **Blickle
+pp. 181–182, 187–190 against §V's "1525 marks the boundary where the form broke its banks
+upward" and "The absorption came a year later, and it was minimal."** At full strength: the
+goal of 1525 was "the abolition of all rights and privileges specific to particular social
+groups" (p. 187) — levelling, not restoration; the agent was a constitutional position, "the
+polar opposite of… government" (p. 124), not a propertied class; and the ending was not
+annihilation but "long-term cooperation between lords and peasants within the bounds of a
+constitutional assembly. There was no general restoration of the nobility" (p. 190) — the
+territorial assembly "the child of the Revolution of 1525" (p. 181), Kempten's assembly in
+"the assessment and collection of taxes" (p. 181), the prince "still bound to the active
+consent of the common man" until the absolute state (p. 182). **So the upward break produced
+an institutional absorption of exactly the concession-within-consolidation kind the draft
+assigns to Tübingen 1514, and the state's seizure of the communal Reformation (pp. 183–186,
+190) absorbed the movement's religious form.** The chapter's answer (graded at critiques.md
+Objection 6): hold the boundary claim in reduced form — 1525 broke the form's *idiom*
+(restoration → godly law) and its *scale*, and was repressed (Scott & Scribner 1991: 3) — and
+concede Blickle's consequence: where the form broke upward and lost, the settlement was still
+absorptive, the pattern's fourth feature re-appearing after defeat rather than instead of it.
+**That reading strengthens the mechanism** (the League's Fugger loan and 1488 constitution won
+the field; the assemblies paid the taxes afterwards) **and weakens the rhetoric.** The two
+sentences are flagged RE-SOURCE OR CUT at the register of claim; Blickle's p. 182 claim that
+1525 was not causally linked to the absolute state is (b) contested interpretation against
+the older "lords' victory" reading he cites at p. 183, and bears on Part III's "settlement"
+vocabulary without reaching a ruling. **Nil finding on rulings.**
+
+**(e) Procedural.** RETRIEVAL items 6 and 7 (Blickle limb) CLOSED. Flags marked in sources.md:
+three RE-SOURCE OR CUT (the Ciompi figures; the two 1525 sentences); seven CLOSABLE AT
+RENOVATION; one STANDS with a replace available.
+
+---
+
+STATUS: PENDING HUMAN REVIEW (intake C, 2026-12-30); PENDING HUMAN REVIEW (intake B,
+2026-12-30); PENDING HUMAN REVIEW (December intake, 2026-12-30); earlier entries as recorded
+above.
