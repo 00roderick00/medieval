@@ -2697,3 +2697,115 @@ cross-reference to "ch12 §VII" noted at 7 above, which is Roderick's to
 change.
 
 STATUS: PENDING HUMAN REVIEW.
+
+---
+
+### (2026-12-30 — Stasavage (paginated), Crouch (complete Polity text), Chastellain t4–t5. Read; intake. PENDING HUMAN REVIEW.)
+
+Assessments in research/assessments-2026-12-30/. Nothing in appendix.md is touched.
+
+**(a) CONFIRMS.** The ornamental row's two Stasavage quotations are verified
+verbatim — "failed to effectively use even those formal powers that they did have"
+and the monarchy that "did away with … entirely" after 1665, both at printed
+**p. 148**; and the coding rule, "it may be possible to maintain the institution but
+without it serving its intended purpose", at printed **p. 160**. **The chapter-level
+pins the appendix made from the unpaginated EPUB (ch. 7, ch. 8) are both correct.**
+Crouch's "But they had voted for it; the policy had democratic legitimacy" is
+verified at printed **p. 33**.
+
+**(b) CORRECTS — pins, not substance.**
+- **Crouch's "they had voted for it" is cited as "(PDF p. 14)" — a pamphlet page.
+  Re-pin to printed p. 33** of the Polity book, which is now the copy of record. The
+  surrounding context is a better illustration of the row's coding rule than the bare
+  clause: "The major parties respond to this by conducting general elections as
+  tax-cutting auctions; the electorate duly favours the party offering the biggest
+  tax [cut] and a few years later discovers that its public services have severely
+  deteriorated."
+- **The second Stasavage quotation is truncated mid-clause without an ellipsis**;
+  he ends "…that they did have **at their disposal**" (p. 148).
+- **The "weakest of the Habsburg kings", wherever this appendix carries it, is
+  I.A.A. Thompson's (1982)** reported by Stasavage at p. 148.
+- **The pagination table at this memo's head gains two rows**: Stasavage **printed
+  = PDF − 15** (the paginated Princeton copy, now of record, superseding the EPUB);
+  Crouch **printed = PDF − 13** (the complete Polity text, superseding the Fabian
+  pamphlet). **Chastellain t4 = PDF − 8 and t5 = PDF − 11, with the caution that the
+  OCR misreads "1" as "4" in the running heads and every pin must be confirmed
+  against its neighbours; tome 5 has a duplicated leaf at PDF 451/453.**
+
+**(c) ADDS — proposals only, no appendix text.**
+- **THE ORNAMENTAL ROW'S CODING RULE GAINS ITS MECHANISM, and this is the largest
+  item.** The appendix borrows Stasavage's ch. 8 sentence and stops one sentence
+  short of the cause. Printed **p. 160** in full: "**The ability to hold a ruler to
+  account does not only depend on the fixed costs of formal institutional change; it
+  also involves important ongoing costs involving the acquisition of information. If
+  these costs are sufficiently high, it may not be possible to maintain the
+  institution. Alternatively, it may be possible to maintain the institution but
+  without it serving its intended purpose.** Here one can see clear parallels between
+  assemblies in very different historical contexts. Compare, for example, the Cortes
+  of Castile in the seventeenth century to the Ugandan Parliament in the twenty-first
+  century. In each case an institution has arguably failed to function as intended
+  because of **exogenous factors that have made it costly for constituents in
+  controlling their representatives**." **Spine §8(g)(2) names four falsifiers and no
+  cause. This supplies a cause that is measurable, and it suggests a variable the
+  appendix does not currently score: the information cost borne by constituents in
+  monitoring strategic commitments.**
+- **A POSITIVE ANTI-BASELINE, which the appendix has been short of.** Printed
+  **p. 161** — what kept the British Parliament from the Castilian fate was, first,
+  "**the invention of modern political party organizations [which] gave constituents
+  a new technology for monitoring their representatives**", and second, "**the
+  development of a very active print news culture [which] also certainly lowered
+  costs of information acquisition**". **The design note of 29 September records that
+  the optimistic case "produces no worked instance" and "what it offers instead is
+  restorative, and dated by its own loss". Here is a worked historical instance of the
+  mechanism working, in the same analytic currency as the failure — which is what a
+  scored indicator needs at both poles. FLAGGED for Roderick in one respect: spine
+  §8(h)(p) keeps print as an object of state capture, "the canon and the register,
+  not the plant", while Stasavage makes it the infrastructure of accountability. Not
+  in conflict, not contained either.**
+- **CC-15 GAINS A SECOND INSTANCE, AND THE INSTRUCTION'S EXPECTATION WAS WRONG.**
+  CC-15 scores Chastellain's hedged comet of 1456 (t. III, pp. 117, 387) as the
+  specimen of a forecast that survives by changing its meaning, under the re-dating
+  rule. **Tome 5 carries a SECOND comet, of 1468** — the chapter its own contents list
+  announces as "CHAPITRE LX. En ce temps-cy se monstra une comète au ciel" — observed
+  by Chastellain himself while "le roy et le duc gisoient ainsi à front l'un de
+  l'autre", pale and small-bodied with "une queue… houssue, en forme d'une queue de
+  paon" (~pp. 438–39). **And read retrospectively onto an event it had not been used
+  to predict, ~p. 440: "Mais louenge à Dieu! si ceste comète porta aucune
+  signification sur luy, sy n'estoit-ce pas en son contraire, mais en haute opération
+  future en brief, et dont l'influence tournoit sur Liége. Car en ce mesme temps, et
+  avec l'essorse de ceste comète, Liégeois machinèrent et procurèrent… leur dernière
+  [ruine]"** [TRANS. CLAUDE: "But praise be to God! if this comet bore any
+  signification upon him, it was not against him, but toward a high future operation
+  shortly to come, whose influence turned upon Liège. For at that same time, and with
+  the impulse of this comet, the Liégeois machinated and procured… their final
+  ruin."]. **The re-dating rule is therefore a habit of the same author and not a
+  single specimen, which is a stronger thing to claim. Proposed for CC-15, with the
+  duplicated-leaf caution. Nothing is proposed for the Introduction, whose
+  Chastellain material Roderick has reserved.**
+- **A second Chastellain item for the forecasting design note**, and arguably better
+  than any public prognostic: **tome 4 ~p. 445** — "le seigneur de Viteaux, grand à
+  enfoncer les choses avenir et les faire investiguer par astrologie, dont il avoit
+  emprès luy à celle heure un homme très-expert… luy interrogea par estroit secret
+  quelle chose il trouvoit de cestuy voyage que le duc avoit empris, ne quelle fin il
+  y espéroit; car désiroit fort à en savoir le vray, **afin de soy pourvoir et
+  préaviser sur ce, selon l'exigence du cas**" [TRANS. CLAUDE: "the lord of Viteaux,
+  great at probing things to come and having them investigated by astrology — having
+  about him at that hour a most expert man — questioned him in strict secrecy as to
+  what he found concerning this journey the duke had undertaken, and what end he
+  hoped for in it; for he greatly desired to know the truth of it, **so as to provide
+  for himself and take precautions accordingly, as the case required**"]. **A courtier
+  buying a private, secret forecast about his own principal's venture in order to
+  position himself: forecasting as purchased decision support, which is the
+  contemporary analogue the appendix reaches for.**
+- **The ornamental portrait sharpened, printed p. 148** — "There is less evidence
+  that the Cortes ever succeeded in exerting control over spending despite efforts to
+  the contrary." **On Stasavage's own variable the Cortes never qualified, so the row
+  is scoring an institution that had the forms from the start without the one that
+  mattered.**
+
+**(d) CONTRADICTS.** Nothing in the spine. **Nil finding.**
+
+---
+
+STATUS: PENDING HUMAN REVIEW (December intake, 2026-12-30); earlier entries as
+recorded above.
