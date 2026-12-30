@@ -3587,3 +3587,188 @@ changed only where the settlement's COMPLETION is meant; instances inside
 footer Revisions entries are left, being records of what changed. The
 change in this chapter is recorded in the report
 research/phase6-renovation-report-2026-09-29.md under "Part D".
+
+---
+
+33. **(2026-12-30 — Stasavage, *States of Credit* (paginated); Crouch,
+    *Post-Democracy* (the complete Polity text); Pistor, *The Code of Capital*.
+    Read; intake. PENDING HUMAN REVIEW.)** Assessments in
+    research/assessments-2026-12-30/; pins and editions in sources.md under
+    "Intake of 30 December 2026". Nothing in draft.md is touched. **This entry's
+    centre of gravity is a single finding: spine §8(g)(2) defines "ornamental" as
+    a demonstrable separation and names four falsifiers, but does not say what
+    produces the separation. Stasavage does, at printed p. 160.**
+
+    **(a) CONFIRMS.**
+    - **§VIII's four Stasavage quotations, all verbatim**, at printed pp. 148 and
+      160 — the cities that "gradually lost control over their representatives",
+      the representatives who "failed to effectively use even those formal powers
+      that they did have", the monarchy that "after 1665… did away with the
+      institution entirely", and the general rule that "it may be possible to
+      maintain the institution but without it serving its intended purpose". **The
+      chapter-level pins the draft made from an unpaginated EPUB (ch. 7, ch. 8) are
+      both correct.**
+    - **§VIII's four Crouch quotations, all verbatim** — pp. 6, 16, 21 and 33 —
+      subject to (b) on two page numbers.
+    - **§VIII's claim to originality against Crouch is verified at the page.** The
+      draft says "not the firm's exit option draining the state, which is Crouch's
+      story, but the state compelled to absorb a firm it cannot replace". **Crouch
+      printed p. 32 is the exit option in his own words: "If the owners of a global
+      firm do not find a local fiscal or labour regime congenial, they will threaten
+      to go elsewhere." The chapter's account of its own predecessor is accurate,
+      which matters because the whole force of §VIII's originality claim rests on
+      it.**
+    - **§VIII's ledger check against Crouch** (spine §8(i), Decisions 1–6) stands:
+      the complete text supports the genus/species relation at every pin, and
+      Crouch's object remains policy — "the growing impotence of egalitarian causes"
+      (p. 6) — against the book's object, control of strategic commitments.
+
+    **(b) CORRECTS.**
+    - **§VIII's two Crouch subcontracting pins are wrong and are now right.** The
+      draft cites "Crouch 2004: PDF pp. 17, 34 — printed pagination to be confirmed
+      before press". The quotations are genuine; the pages are pamphlet PDF pages.
+      **"loses touch with the knowledge necessary to understand certain activities…
+      It is therefore forced to sub-contract further" is at printed p. 41;
+      "has itself become endogenous to the problem of the power of the corporate
+      elite" is at printed p. 110. The caveat is discharged.**
+    - **§VIII's "a decision taken, he notes, under one of the weakest of the
+      Habsburg kings" needs its carrier named.** Stasavage printed p. 148: "as
+      argued by **I.A.A. Thompson (1982)**". "He notes" is defensible because
+      Stasavage does report it, but the attribution should read Thompson 1982 via
+      Stasavage p. 148. **This is the same class of error as the
+      Anderson/Strayer & Munro attribution corrected on 16 September and is
+      corrected the same way.**
+    - **§VIII's second Cortes quotation is truncated mid-clause without an
+      ellipsis.** Stasavage ends "…those formal powers that they did have **at their
+      disposal**" (p. 148). Close with an ellipsis or take the full clause.
+    - **Every "Crouch 2000, PDF p. N" citation in this chapter and elsewhere can
+      now move to a book page**, the pamphlet being superseded: the defining
+      sentence to printed p. 6, the liberal-society distinction to printed p. 16,
+      "they had voted for it" to printed p. 33.
+
+    **(c) ADDS — proposals only, no draft text.**
+    - **THE MECHANISM OF ORNAMENTAL FAILURE, and it is the largest single
+      contribution of the December intake.** §VIII borrows Stasavage's ch. 8
+      sentence as a coding rule and stops one sentence short of the cause.
+      Printed p. 160: "**The ability to hold a ruler to account does not only
+      depend on the fixed costs of formal institutional change; it also involves
+      important ongoing costs involving the acquisition of information. If these
+      costs are sufficiently high, it may not be possible to maintain the
+      institution. Alternatively, it may be possible to maintain the institution
+      but without it serving its intended purpose.**" With the comparison he draws
+      himself — "the Cortes of Castile in the seventeenth century to the Ugandan
+      Parliament in the twenty-first century. In each case an institution has
+      arguably failed to function as intended because of **exogenous factors that
+      have made it costly for constituents in controlling their representatives**."
+      **Spine §8(g)(2) requires "ornamental" to be a demonstrable separation and
+      not a synonym for bureaucracy or for unpopular decisions, and names four
+      falsifiers; it does not name a cause. Stasavage supplies one that is
+      measurable, and that in the contemporary case points at exactly the asymmetry
+      the chapter describes elsewhere — the strategic commitments of the stack
+      being the least legible part of the state's business. Proposed for §VIII, by
+      name, with the pin.**
+    - **THE POSITIVE POLE — why Britain did not become Castile.** Printed p. 161:
+      "**the invention of modern political party organizations gave constituents a
+      new technology for monitoring their representatives**", and "**the development
+      of a very active print news culture also certainly lowered costs of
+      information acquisition**. These changes helped ensure that the British
+      Parliament did not follow the same course as the Cortes of Castile". **Three
+      consequences. First, it gives the ornamental wager a positive pole in the same
+      analytic currency as the negative one, which is what a scored indicator needs.
+      Second, it is an independent warrant for spine §8(i) Decision 8's reading of
+      English standing taxation at the 1690s — the same decade by a cognate
+      mechanism. Third, and this one is for Roderick: spine §8(h)(p) keeps print in
+      the book as a second instance of the mechanism, with the harness named as "the
+      canon and the register, not the plant". Stasavage gives print a different and
+      arguably larger job — not an object of state capture but the infrastructure of
+      accountability, the thing that stopped one parliament going ornamental. That
+      is not in conflict with (p), but it is not contained in it either, and it bears
+      on this chapter's modern parallel, where the print-news culture's contemporary
+      equivalent is not obviously healthy. FLAGGED, NOT RESOLVED.**
+    - **The Cortes never had spending control to lose, and that makes it a better
+      case.** Printed p. 148: "The institution established clear control over the
+      administration of taxes thanks to the *comisión de millones*… **There is less
+      evidence that the Cortes ever succeeded in exerting control over spending
+      despite efforts to the contrary.**" On Stasavage's own variable — an assembly
+      that can *monitor and modify expenditures* — the Castilian Cortes never
+      qualified. **The forms of control were there from the start without the one
+      that mattered, which is a sharper portrait of the ornamental outcome than a
+      decline narrative.** And the cities, not the crown, triggered the end
+      (Thompson via Stasavage, p. 148), which complicates any reading of it as pure
+      royal absorption.
+    - **The *millones* detail, printed p. 147** — first voted 1590; the cities
+      keeping "the sole authority to administer the tax as they saw fit"; the Cortes
+      able to "request specific legislative initiatives by the Crown" in advance of
+      agreeing new taxes; the audit committee of four *procuradores*. **And the
+      figure that makes the distinction concrete for §IV and for ch11: the Consejo
+      de Hacienda had "a staff of only 150 people in a country with a population of
+      several millions" and was "obliged to rely heavily on local authorities for
+      tax collection" (pp. 147–48).**
+    - **CROUCH'S PARABOLA, printed p. 5, which closes the open row of 16
+      September.** "Rather, **democracy has moved in a parabola. If you trace the
+      outline of a parabola, your pen passes one of the co-ordinates twice: going in
+      towards the centre of the parabola, and then again at a different point on the
+      way out.**" With the disclaimer before it: "**This would not mean a return full
+      circle to conditions of the early twentieth century, because, as well as moving
+      in the opposite direction, we are located at a different point in historical
+      time and carry the inheritance of our recent past with us.**" **Spine §3 states
+      the book's framing as a pendulum rather than a cycle and CLAUDE.md §2 forbids
+      resemblance arguments; Crouch, the named predecessor, solves the same problem
+      with the same move and a better figure — a non-cyclical return. Whether the
+      book adopts the parabola alongside its own pendulum is a VOICE question under
+      §8(g)(6) and the one-metaphor rule, and is Roderick's. FLAGGED, NOT
+      PROPOSED.**
+    - **"Government becomes a kind of institutional idiot", printed p. 41** — in
+      the chapter the incomplete copy lacked, and the best line in Crouch for the
+      section that argues the state can no longer replace its suppliers. The spiral
+      is spelt out: subcontract, lose competence, lose the knowledge to understand
+      what was subcontracted, subcontract the understanding.
+    - **The contrast that would sharpen §VIII's originality claim in one clause.**
+      **Crouch's is a vulnerability story** — the firm heeded because it is fragile,
+      "just as complaints about a draught from an invalid have to be taken more
+      seriously than those from a healthy person" (p. 32) — **and the book's is a
+      capability story: the firm heeded because it is decisive and irreplaceable.**
+      Stating that in one clause does more for the chapter's claim to originality
+      than any further quotation.
+    - **Two Pistor footnotes.** Printed p. 3, "universality, which extends them in
+      space", as the jurisprudential name for what §IV claims when it calls
+      platforms institutional universalisms rather than market actors; and printed
+      p. 184, "the scalability of digital codes allows a few super-coders to
+      establish the rules of the game for everyone else".
+
+    **(d) CONTRADICTS — nothing in the spine. Two items, one a strengthening and
+    one a question.**
+    - **A strengthening: representation as cause, not residue.** The chapter's
+      fiscal argument (spine §8(g)(4), carried here) is Tilly's — broad bargained
+      taxation produced representation and rights as by-products, so a state
+      financed by stack rents consolidates without them. **Stasavage's sequence runs
+      the other way for the cases that worked: the assembly's prior capacity to
+      monitor was what made credit possible. Printed p. 156: "unlike either North or
+      Tilly, I provide an account suggesting exactly how political representation
+      mattered, and at the same time I demonstrate how the emergence of this
+      institution was endogenous to a specific set of underlying conditions involving
+      geographic scale and merchant power."** **The book's answer, marked as the
+      book's: these are compatible and the chapter should say so in one clause —
+      Stasavage's conditions are pre-conditions for intensive representation,
+      Tilly's by-products are consequences of extraction, and the book's claim
+      concerns a third thing, what happens to representation when the state's
+      decisive commitments are financed outside the bargained tax base. His p. 160
+      mechanism is the bridge, because it makes the question informational rather
+      than fiscal. No spine ruling reached.**
+    - **A question, entered from ch08 and not resolved here: Pistor's active power
+      is a profession, not a corporation.** Printed p. 162 — the masters of the code
+      "actively fashion new law — subject only to ex post scrutiny by a court, or,
+      if they so choose, by private arbitrators, many of whom, of course, are their
+      peers". **Spine §8(c)'s American instruments — licensing, revocation rights
+      over compute, constellation and foundry access, legal decomposition of vertical
+      integration — all presuppose a corporate object. A guild with a technique is
+      not subordinated by revoking a licence or turning off a system. That is a real
+      difference in the target and it bears on what §VIII says consolidation would
+      have to do. It does not reach a spine ruling and is entered as a question for
+      the renovation, not as an objection.**
+
+---
+
+STATUS: Revisions 33 PENDING HUMAN REVIEW (December intake, 2026-12-30);
+Revisions 32 PENDING HUMAN REVIEW (Phase 6 renovation, 2026-09-29); earlier
+entries as recorded above.

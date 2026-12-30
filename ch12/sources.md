@@ -2078,3 +2078,179 @@ now uses and the three changes to the record.*
      §IV's acknowledged counter-directional case. Wu 2010 ch. 3 carries
      it at T3 and the primaries are owed; already named at the
      2026-09-16 block's (oo) note and now flagged in the text.
+
+---
+
+## Intake of 30 December 2026 — new entries (see research/assessments-2026-12-30/)
+
+- **Stasavage 2011 — David Stasavage, *States of Credit: Size, Power, and the
+  Development of European Polities* (Princeton, 2011), THE PAGINATED COPY.**
+  `corpus/retrieved/Stasavage - States of Credit (Princeton, 2011).pdf`; **printed
+  = PDF − 15**, verified at printed 1–3. **T2.** **The copy of record from this
+  date; the EPUB assessed 14 September is superseded for citation, which is why
+  §VIII has quoted him in fragments and pinned him by chapter only.** Chapter
+  starts, for the chapter-level pins the draft carries: ch. 7 "Three Territorial
+  State Experiences", printed p. 132; ch. 8 "Implications for State Formation and
+  Development", printed p. 156. **Text caution: the PDF uses ligature glyphs, so a
+  search for "effectively" fails where the text reads "eﬀectively".** USED FOR
+  §VIII:
+  - **The Cortes of Castile — all four quoted fragments VERIFIED VERBATIM, three
+    of them in one passage at printed p. 148**: "Moreover, as I will next describe,
+    the individual Castilian cities **gradually lost control over their
+    representatives** to the Cortes. As a consequence, **the representatives failed
+    to effectively use even those formal powers that they did have at their
+    disposal**"; and "It entered a period of decadence as an institution, and
+    **after 1665 the monarchy did away with the institution entirely**." The
+    generalisation is at **printed p. 160**: "Alternatively, **it may be possible
+    to maintain the institution but without it serving its intended purpose**."
+  - **The *millones*, printed p. 147** — first voted 1590; the cities retaining
+    "the sole authority to administer the tax as they saw fit"; the Cortes able to
+    "request specific legislative initiatives by the Crown" in advance of agreeing
+    new taxes; the *comisión de millones* of four *procuradores* with "substantial
+    powers in terms of auditing (Jago 1981: 316)"; and the Consejo de Hacienda,
+    "with a staff of only 150 people in a country with a population of several
+    millions", "obliged to rely heavily on local authorities for tax collection"
+    (José Ucendo 2001, pp. 147–48).
+  - **The boundary of the Cortes' influence, printed p. 148** — "The institution
+    established clear control over the administration of taxes thanks to the
+    *comisión de millones*. It also played a direct role in monitoring short-term
+    indebtedness to the extent that it had a degree of oversight of *asiento*
+    contracts. **There is less evidence that the Cortes ever succeeded in exerting
+    control over spending despite efforts to the contrary.**"
+  - **ATTRIBUTION, printed p. 148** — the "weakest of the Habsburg kings" point is
+    **I.A.A. Thompson's (1982)**, reported by Stasavage: "One problem with this
+    explanation, as argued by **I.A.A. Thompson (1982)**, is that the final decision
+    of 1665 not to reconvene the Cortes occurred under one of the weakest of
+    Habsburg monarchs. Rather than being triggered by the steady advance of royal
+    power, the final demise of the Cortes, Thompson argues, was instead triggered
+    by the cities of Castile, which grew increasingly dissatisfied with the
+    functioning of the institution." Thompson, "Crown and Cortes in Castile,
+    1590–1665", *Parliaments, Estates and Representation* 2 (1982): 29–45, is in
+    Stasavage's bibliography at printed p. 184.
+  - **THE MECHANISM OF ORNAMENTAL FAILURE, printed p. 160** — "**The ability to
+    hold a ruler to account does not only depend on the fixed costs of formal
+    institutional change; it also involves important ongoing costs involving the
+    acquisition of information. If these costs are sufficiently high, it may not be
+    possible to maintain the institution. Alternatively, it may be possible to
+    maintain the institution but without it serving its intended purpose.** Here
+    one can see clear parallels between assemblies in very different historical
+    contexts. Compare, for example, the Cortes of Castile in the seventeenth century
+    to the Ugandan Parliament in the twenty-first century. In each case an
+    institution has arguably failed to function as intended because of exogenous
+    factors that have made it costly for constituents in controlling their
+    representatives."
+  - **WHY BRITAIN DID NOT BECOME CASTILE, printed p. 161** — "Certainly the formal
+    extent of parliamentary control increased after this point, but there were also
+    other very important changes at this time that arguably lowered the exogenous
+    costs for constituents in acquiring information about the actions of their
+    representatives. First, **the invention of modern political party organizations
+    gave constituents a new technology for monitoring their representatives**.
+    Second, **the development of a very active print news culture also certainly
+    lowered costs of information acquisition**. These changes helped ensure that the
+    British Parliament did not follow the same course as the Cortes of Castile, an
+    assembly which acquired very significant prerogatives but in which
+    representatives at the center eventually escaped control by their distant
+    constituents."
+  - **The separate-administration variable, printed p. 59** — "the only states in
+    the sample to which this applied were Holland, Great Britain after 1688, and
+    Württemberg".
+
+- **Crouch 2004 — Colin Crouch, *Post-Democracy* (Polity, 2004), THE COMPLETE
+  TEXT.** `corpus/retrieved/Crouch - Post-Democracy (Polity, 2004).pdf`; **printed
+  = PDF − 13**, verified at printed 6, 16, 17 and 21. **T3.** **This supersedes for
+  citation the Fabian Society web PDF of the *Coping with Post-Democracy*
+  typescript, which is what the 16 September assessment actually read and which the
+  drafts cite as "Crouch 2000, PDF p. N". Both files are kept; the pamphlet is
+  marked superseded.** **Contents, printed p. v: 1 Why Post-Democracy?, p. 1;
+  2 The Global Firm: The Key Institution of the Post-Democratic World, p. 31;
+  3 Social Class in Post-Democracy, p. 53; 4 The Political Party under
+  Post-Democracy, p. 70; 5 Post-Democracy and the Commercialization of
+  Citizenship, p. 78; 6 Conclusions: Where Do We Go From Here?, p. 104.** **OCR
+  caution: printed p. 41 is the worst page relied on — "subcontracted" reads as
+  "sUblCbntracted", "institutional idiot" as "instituti na idiot". Every quotation
+  from it has been hand-corrected against sense and must be re-verified at a
+  printed copy before press.** USED FOR §VIII:
+  - **The defining sentence, printed p. 6** — "My central contentions are that,
+    while **the forms of democracy remain fully in place** … and today in some
+    respects are actually strengthened — **politics and government are increasingly
+    slipping back into the control of privileged elites** in the manner
+    characteristic of predemocratic times; and that one major consequence of this
+    process is the growing impotence of egalitarian causes." **The draft omits "in
+    the manner characteristic of predemocratic times", which is the clause that
+    makes his a *return* claim.**
+  - **The calibration, printed p. 21** — "**One cannot call this kind of politics
+    non- or anti-democratic**, because so much of it results from politicians'
+    anxieties about their relations with citizens. At the same time **it is
+    difficult to dignify it as democracy itself**, because so many citizens have
+    been reduced to the role of manipulated, passive, rare participants." **The
+    first sentence is the calibration spine §8(g)(2) demands and should travel with
+    the second.**
+  - **Democracy and liberalism scored apart, printed p. 16** — "Vitality of this
+    kind is evidence of a strong liberal society; but this is not the same as a
+    strong democracy. **Since we have become so accustomed to the joint idea of
+    liberal democracy we tend today not to see that there are two separate elements
+    at work.**"
+  - **THE PARABOLA, printed p. 5** — "Rather, **democracy has moved in a parabola.
+    If you trace the outline of a parabola, your pen passes one of the co-ordinates
+    twice: going in towards the centre of the parabola, and then again at a
+    different point on the way out.**" With the disclaimer immediately before it:
+    "**This would not mean a return full circle to conditions of the early twentieth
+    century, because, as well as moving in the opposite direction, we are located at
+    a different point in historical time and carry the inheritance of our recent
+    past with us.**"
+  - **His mechanism — the exit option, printed p. 32** — "If the owners of a global
+    firm do not find a local fiscal or labour regime congenial, they will threaten
+    to go elsewhere. They can therefore have access to governments, and influence
+    the policies being pursued by them, far more effectively than can its nominal
+    citizens, even if they do not live there, have formal citizen rights there, or
+    pay taxes." **With his vulnerability framing on the same page: the corporate
+    sector heeded "just as complaints about a draught from an invalid have to be
+    taken more seriously than those from a healthy person".**
+  - **The subcontracting spiral, printed p. 41** [OCR hand-corrected] — "the more
+    state functions are subcontracted to the private sector, so the state begins to
+    lose competence to do things which once it managed very well. Gradually it even
+    **loses touch with the knowledge necessary to understand certain activities. It
+    is therefore forced to sub-contract further** and buy consultancy services to
+    tell it how to do its own job. **Government becomes a kind of institutional
+    idiot, its every ill-informed move being anticipated in advance and therefore
+    discounted by [expert] market actors.**"
+  - **The policy machinery captured, printed p. 110** — "a major theme of this book
+    has been the way in which governmental and party policy-making machinery, **even
+    of left-of-centre parties**, has itself become endogenous to the problem of the
+    power of the corporate elite."
+  - **The election that legitimates what it did not choose, printed p. 33** — "The
+    major parties respond to this by conducting general elections as tax-cutting
+    auctions; the electorate duly favours the party offering the biggest tax [cut]
+    and a few years later discovers that its public services have severely
+    deteriorated. **But they had voted for it; the** [policy had democratic
+    legitimacy]". **Entered here and at appendix-c.**
+
+- **Pistor 2019 — *The Code of Capital*** (Princeton, 2019); **printed = PDF − 17**.
+  **T2.** USED FOR §§IV and VIII, two footnotes at most: **printed p. 3** —
+  "**universality, which extends them in space**" as one of the four attributes
+  legal code confers, which gives the platform-as-universalism claim a
+  jurisprudential name for the thing it is claiming; and **printed p. 184** — "the
+  scalability of digital codes allows **a few super-coders to establish the rules
+  of the game for everyone else**". **CAUTION: nothing in Pistor on compute,
+  foundries, satellites, munitions or identity systems. She carries the legal-form
+  point and no limb of the decisive stack.**
+
+### Flags and pins this intake touches (marked here; NOT edited in draft.md)
+
+- **§VIII, the Stasavage Cortes quotations — ALL FOUR VERIFIED VERBATIM** at
+  printed pp. 148 and 160. **Two precision points: the second is truncated
+  mid-clause without an ellipsis (Stasavage ends "at their disposal"); and the
+  "weakest of the Habsburg kings" is I.A.A. Thompson's (1982), reported by
+  Stasavage — the carrier must be named, this being the same class of error as the
+  Anderson/Strayer & Munro attribution of 16 September.**
+- **§VIII, the Crouch pins — FOUR MATCH, TWO RE-PINNED.** "loses touch with the
+  knowledge necessary…" is **printed p. 41**, not p. 17; "endogenous to the problem
+  of the power of the corporate elite" is **printed p. 110**, not p. 34. **Both
+  were pamphlet PDF pages, as the draft's own caveat conceded; the caveat
+  "printed pagination to be confirmed before press" is DISCHARGED.**
+- **§VIII, the ledger row "Crouch, *Post-Democracy* (Polity, 2004) … the parabola
+  in its developed form for the ornamental-democracy ledger" — CLOSED.** The
+  parabola is at printed p. 5.
+- **NEW, for Roderick rather than the renovation:** whether the book adopts the
+  parabola as a figure alongside its own pendulum is a voice question governed by
+  §8(g)(6) and the one-metaphor rule. **Flagged, not proposed.**
