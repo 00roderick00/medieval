@@ -401,3 +401,23 @@ text.*
    flagged as illustration and never as evidence, in Roderick's own
    bracket, and that each of the three events is separately sourced in
    the chapters that carry it. Status: OPEN, and deliberately visible.
+
+## Revisions (2026-12-30 — intake B, PENDING HUMAN REVIEW)
+
+7. **The §VI vacuum objection (28 December review) — answered a third way, and the
+   draft's horn confirmed at the page.** Steelman: the great affinities were built not
+   "across decades of royal adequacy" but in the patronage vacuum of 1437–50, so the
+   undermighty king created the over-mighty subject after all. Answer: (i) Ross 1974:
+   424 confirms the draft's structural reading from the Yorkist end — 1483 went
+   differently from 1422 because of "the continued dependence of the Yorkist regime… on
+   a small group of over-mighty or mighty subjects", a dependence a vigorous king did not
+   remove; (ii) Hicks 1995: 167 dissolves the dilemma's premise — "absentee lordship did
+   not mean no lordship: it was exercised by someone… Any void was filled by the estate
+   officers" — so "vacuum" is the wrong word for what 1437–50 was, and the question
+   becomes who exercised the absent king's authority, which §II answers. **The
+   objection's residue: the draft's "decades of royal adequacy" is still a judgement
+   about Henry V's and the minority's years that Griffiths, not Ross, would have to
+   carry. No spine ruling reached.**
+8. **A discipline, not an objection.** Hicks 1995: 211 holds the Tudor testimony to the
+   collapse of magnate power "almost wholly anecdotal, nostalgic and ill-founded". The
+   chapter does not use it; it must not start to.

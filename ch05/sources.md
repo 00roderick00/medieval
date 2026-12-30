@@ -636,3 +636,105 @@ Revisions 20.*
   volume contains nothing on Henry VI, the English protectorates, Charles
   VI's incapacity or the minority councils, and does not repair the
   chronicle lacuna of July 1453–August 1454 recorded in memo Revisions 10.
+
+## Intake B of 30 December 2026 — new entries (see research/assessments-2026-12-30-b/)
+
+- **Watts 1996 — John Watts, *Henry VI and the Politics of Kingship* (Cambridge, 1996)
+  — PARTIAL: Chapter 1, "Introduction: ideas and politics in fifteenth-century
+  history", printed pp. 1–12 ONLY.** `corpus/retrieved/Watts - Henry VI and the Politics
+  of Kingship (1996) [13pp excerpt only].pdf`, a Cambridge Books Online chapter download;
+  **printed = PDF − 1.** **T2, PARTIAL. THE EXCERPT VERIFIES NONE OF THIS CHAPTER'S
+  PINS** — §II's "Watts, ch. 5, p. 123" and "ch. 5, p. 127" are to chapter 5, which is
+  not in the file. **The row stays OPEN for the whole book (Cambridge Core alumni access,
+  NOW — DO NOT BUY).** What the Introduction does give:
+  - **The chapter-to-period mapping the draft assumes, printed p. 12**: "Chapters 5, 6
+    and 7, finally, offer accounts of the changing structures of government and politics
+    during the rest of the reign: from 1435 to 1445, 1445 to 1450 and 1450 to 1461,
+    respectively." **§II's ch. 5 pins fall in Watts's 1435–45 chapter — the "generation
+    before the catatonia".**
+  - **The programme, printed p. 10**: "how the will of the king's government was composed
+    and conveyed; and how authority was distributed, and interests satisfied, in the late
+    medieval realm"; "How was England actually governed while Henry VI was king?"
+  - **The method, printed pp. 7 and 9** (Skinner): "the range of available principles
+    therefore determines the range of available actions"; and "the relationship between
+    the king and the nobility has emerged as the backbone of the fifteenth-century
+    polity… we need to consider the possibility that these relationships performed a
+    recognised public function". **§II treats the manufactured royal will as a
+    constitutional fact rather than a factional device; that is Watts's method, and the
+    Introduction is where he states it.**
+  - **"Inanity" is his word, printed p. 9**: "the peculiar sequence of minority,
+    'inanity' and crisis". **"Artificial king" and "artificial royal will" do NOT occur in
+    the Introduction; they remain chapter 5's and unverified from this file.**
+  - **The McFarlane ancestry, printed p. 10 n. 39**: McFarlane's Wars of the Roses essay
+    "anticipates in sketch form many of the conclusions offered in this book". **For the
+    coinage ledger.**
+
+- **Ross 1974 — Charles Ross, *Edward IV* (University of California Press, 1974; the
+  California issue).** `corpus/retrieved/Ross - Edward IV (1974).pdf`. **NO SINGLE
+  OFFSET — plate leaves shift it by two every c. 34 PDF pages (PDF 402–435 = −32;
+  436–461 = −34; the table is at the sidecar head); every pin below confirmed from the
+  page's own running head.** **T2.** Read: chs. 13–17, Conclusion, Appendices IV–V.
+  - **§VI's "not Edward IV" IS ROSS'S CONCLUSION, printed p. 424**: in 1422 "a united
+    aristocracy had no difficulty in defeating the aspirations of the infant king's
+    younger uncle… and the question of replacing Henry VI was never raised, in spite of
+    the prospect of the longest royal minority England had ever faced. **Why did things
+    go so differently in 1483? The real answer lies in the continued dependence of the
+    Yorkist regime at the highest political level on a small group of over-mighty or
+    mighty subjects. Politics had become the preserve of about one-third of the nobility,
+    nearly all of whom were either Edward's kin by blood or marriage or had been raised
+    by him to power and influence, and this group was seriously divided internally.**"
+    **The vigorous king changed the personnel of the structural problem, not its
+    existence — the draft's sentence, in the standard biography's words.**
+  - **The Lancastrian fiscal baseline, printed p. 371**: "Real revenue… fell to less
+    than £24,000 a year in the last five years of Henry VI's reign, as compared with
+    about £90,000 under Henry IV… current charges and outstanding debts mounted from
+    £225,000 in 1433 to £372,000 in 1450… borrowing at ruinous rates of interest, which
+    may sometimes have been as high as 33 per cent." **§II states the undermighty crown's
+    poverty; here are its numbers.**
+  - **"Government by the king in the interests of the king" (p. 421)**; "The very absence
+    of constitutional conflict during the reign is largely due to the separation of the
+    king's interests from those of the realm" (p. 423) — the Yorkist pole against Watts's
+    artificial king (ch09).
+  - **Edward's abstention (p. 422)**: "He did not choose to attempt the immense task of
+    imposing on his subjects their forced cooperation in foreign policies", unlike "his
+    brutal and ruthless grandson, Henry VIII" — **the Yorkist end of Decision 8's
+    two-stage shape.**
+
+- **Hicks 1995 — *Bastard Feudalism*** (master entry at ch03/sources.md, intake B;
+  printed = PDF − 13; **T2**). USED FOR **§VI, one sentence — and it answers the
+  review's vacuum objection a third way, printed p. 167**: "'Absentee lordship', suspects
+  Saul, 'was little different in practice from no lordship at all'; historians often use
+  the words 'void' and 'vacuum'. **Of course absentee lordship did not mean no lordship:
+  it was exercised by someone, not necessarily the landholder… Any void was filled by the
+  estate officers, who exercised the patronage, controlled the manpower, and generally
+  wielded the authority themselves.**" **There are no vacuums, only substitutions of
+  agent; where the king was absent his authority was exercised by somebody, and the
+  question is who.** With p. 211 — Raleigh's testimony on the earls' "thousand barbed
+  horses" is "almost wholly anecdotal, nostalgic and ill-founded" — **no Tudor testimony
+  may be used in this chapter for the decline of magnate power.**
+
+- **McKelvie 2020 — *The Statutes of Livery*** (master entry at ch03/sources.md, intake
+  B; **T2**). USED FOR **§I, one reference**: printed p. 3, the proposition McKelvie
+  names as the one to be tested — "no undermighty ruler had anything to fear from
+  overmighty subjects; and if he were undermighty his personal lack of fitness was the
+  cause, not the weakness of his office and its resources". **The chapter's §I GAP asks
+  for McFarlane's verbatim dictum; McKelvie's statement of the thesis is a T2 carrier for
+  the proposition until the BIHR text arrives, and his book is an argument that the
+  "personal lack of fitness" reading is too simple — which is §VI's argument.**
+
+### Flags this intake touches (marked here; NOT edited in draft.md)
+
+- **§II, [GAP: … the framing here rests on the verified Watts chapters] — UNCHANGED;
+  Watts row marked PARTIAL.** The excerpt is chapter 1 and verifies none of §II's four
+  load-bearing Watts claims (p. 123; p. 127 twice; the coinage). "The verified Watts
+  chapters" refers to the earlier partial material in the ledger (chs. 5–6), not to this
+  file. **Griffiths stays wanted for the administrative texture.**
+- **§I, [GAP: pin the verbatim wording at retrieval — McFarlane's essays] — UNCHANGED
+  for the verbatim; a T2 carrier for the proposition now exists** (McKelvie p. 3).
+- **§VI, "Edward IV was everything Henry VI was not — and the structural problem
+  outlasted him" — CONFIRMED AT THE PAGE** (Ross p. 424); no flag was open and none is
+  needed.
+- **§VI, the vacuum question — a third framing proposed** (Hicks p. 167); see memo
+  Revisions 22.
+- **RETRIEVAL**: Watts whole (Cambridge Core) and Griffiths stay at the top of this
+  chapter's critical path; Ross CLOSED.

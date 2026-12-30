@@ -1020,3 +1020,53 @@ PDF + 10), `Ertman.txt` (PDF = printed + 15), `Lander.txt`,
 STATUS: Revisions 21 PENDING HUMAN REVIEW (Phase 6 renovation,
 2026-09-29); earlier Revisions entries PENDING as before; the memo body
 REVIEWED as before.
+
+## Revisions 22 (2026-12-30 — Watts (excerpt, verification only); Ross, *Edward IV*; Hicks, *Bastard Feudalism*; McKelvie, *The Statutes of Livery*; intake B. PENDING HUMAN REVIEW.)
+
+Assessments in research/assessments-2026-12-30-b/; pins in sources.md under "Intake B
+of 30 December 2026". Nothing in draft.md is touched.
+
+- **CONFIRMS (T2).** (i) **§VI's "not Edward IV" is Ross's own conclusion**, reached by
+  the comparison that settles it — 1483 against 1422: "The real answer lies in the
+  continued dependence of the Yorkist regime at the highest political level on a small
+  group of over-mighty or mighty subjects" (Ross 1974: 424). The vigorous king changed
+  the personnel of the problem and not its existence. (ii) **§II's undermighty poverty
+  has its numbers**: real revenue under £24,000 a year in Henry VI's last five years
+  against £90,000 under Henry IV; debts £372,000 by 1450; borrowing at up to 33 per cent
+  (p. 371). (iii) **The chapter-to-period mapping §II's Watts pins assume** — ch. 5 =
+  1435–45 — is confirmed by Watts's own Introduction (p. 12); and the method §II adopts
+  without saying so — the manufactured royal will as a constitutional fact — is stated
+  by Watts at pp. 7 and 9.
+- **CORRECTS.** Nothing in the draft. **A nil verification, stated plainly**: the Watts
+  file is chapter 1 (pp. 1–12); §II's p. 123 and p. 127 pins and the "artificial king /
+  artificial royal will" coinage are chapter 5's and remain unverified from the repo's
+  holdings. **Nothing is contradicted; nothing is checked; the whole book stays the
+  critical-path want.** One addition for the coinage ledger: Watts himself says
+  McFarlane's Wars of the Roses essay "anticipates in sketch form many of the
+  conclusions offered in this book" (p. 10 n. 39).
+- **ADDS — proposals only.** (i) **A third answer to the §VI vacuum question.** The
+  review asked whether the affinities of the 1450s were built across decades of royal
+  adequacy or in the patronage vacuum of 1437–50; the draft takes the first horn. Hicks
+  p. 167 dissolves the dilemma: "absentee lordship did not mean no lordship: it was
+  exercised by someone… Any void was filled by the estate officers, who exercised the
+  patronage, controlled the manpower, and generally wielded the authority themselves."
+  **There are no vacuums, only substitutions of agent; the question is who exercised the
+  absent king's authority, and §II has already answered it (the men around him). One
+  sentence in §VI, marked (c), would make the two sections one argument.** (ii) **The
+  Yorkist pole for §VI**: Ross's Edward governed "in the interests of the king" (p. 421)
+  and did not attempt "the immense task of imposing on his subjects their forced
+  cooperation in foreign policies" (p. 422) — the abstention Decision 8's two-stage
+  shape requires at the Yorkist end. (iii) **A T2 carrier for §I's McFarlane
+  proposition until the BIHR text arrives**: McKelvie p. 3 states the thesis to be
+  tested in one sentence. (iv) **A discipline from Hicks p. 211**: no Tudor testimony to
+  the collapse of magnate power may be used as evidence of it.
+- **CONTRADICTS.** Nothing in this chapter. **Hicks p. 212 (no decline in noble military
+  manpower before 1607) reaches CLAUDE.md §2, Decision 8 and §8(g)(3) and is entered at
+  ch03/critiques.md Objection 9 and ch11; it bears on this chapter only as the
+  discipline at (iii) above. Nil finding on rulings here.**
+- **Procedural.** Watts row marked PARTIAL (chapter 1 only), OPEN; Ross CLOSED;
+  Griffiths unchanged at the top of the critical path.
+
+STATUS: Revisions 22 PENDING HUMAN REVIEW (intake B, 2026-12-30); Revisions 21 PENDING
+HUMAN REVIEW (Phase 6 renovation, 2026-09-29); earlier Revisions entries PENDING as
+before; the memo body REVIEWED as before.
