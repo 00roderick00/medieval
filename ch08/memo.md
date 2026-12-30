@@ -1257,3 +1257,170 @@ changed only where the settlement's COMPLETION is meant; instances inside
 footer Revisions entries are left, being records of what changed. The
 change in this chapter is recorded in the report
 research/phase6-renovation-report-2026-09-29.md under "Part D".
+
+---
+
+16. **(2026-12-30 — Muir, *Mad Blood Stirring*; Pistor, *The Code of Capital*;
+    Davis (ed.), *The Paston Letters: A Selection in Modern Spelling* (1963). All
+    read; intake. PENDING HUMAN REVIEW.)** Assessments in
+    research/assessments-2026-12-30/; pins, editions and cautions in sources.md
+    under "Intake of 30 December 2026". Nothing in draft.md is touched.
+
+    **(a) CONFIRMS.**
+    - **§§I–II's Paston readings, where Davis prints the document, are right —
+      including at the one place a careless chapter would have gone wrong.** The
+      gun-loops at Gresham are the **enemy's**, made by Partridge for Lord Moleyns
+      in the manor the Pastons had lost, and the draft says so. Letter 7 (Davis
+      pp. 13–14) matches the draft on writer, recipient, date and every element of
+      sense: the houses "so low that there may none man shoot out with no long
+      bow", Fastolf as the source of weapons, the wickets "to shoot out at both
+      with bows and with hand-guns", and the holes "scarce knee-high from the
+      plancher".
+    - **§II's sheriff passage**, Davis letter 15 (pp. 29–30), matches on writer
+      (John Osbern), recipient (John Paston I), date (27 May 1451, which Davis
+      fixes from the Walsingham sessions) and sense.
+    - **§II's Caister**, Davis letter 87 (p. 184), matches on date, on artillery
+      worked by both sides, and on the state of the garrison.
+    - **§IV's superlative is Muir's**, at printed p. xix — subject to (b).
+    - **§VI's Pistor quotation is verbatim** at printed p. 132.
+    - **§VI's disanalogy — "its fora are parasitic on state law, not rivals to it…
+      Pistor's empire of private coding runs on two *state* legal systems" — is now
+      Pistor's own conclusion and not an inference from p. 132.** Printed p. 205:
+      "capital is inextricably linked to law and state power, because in its
+      absence, the legal privileges capital enjoys would not be respected by
+      others"; printed p. 7, the code holds "as long as there is at least one state
+      that is willing to back it".
+
+    **(b) CORRECTS.**
+    - **§IV, the superlative is three words short.** Muir printed p. xix reads
+      "the most extensive **and most damaging** popular revolt in Renaissance
+      Italy". Since the phrase sits inside quotation marks, either restore the
+      words or mark the elision.
+    - **§IV, "outside a church at Villach" is wrong.** Muir p. 138: "when Messer
+      Antonio Savorgnan was killed **in the square of Villach**".
+    - **§IV, "under Antonio Savorgnan" asserts more direction than Muir does.** He
+      has Savorgnan only as "the enormously popular militia captain, whose retainers
+      played a suspiciously conspicuous role in the carnival violence" (p. xix), and
+      declines to make the rising instrumental — "Through the mysterious alchemy of
+      crowd behavior". **Soften to match.**
+    - **§I, "the fortified manor house of Gresham" misplaces Margaret Paston.**
+      Davis's editorial note (p. 13) has her driven out of "a 'mansion within the
+      said town'"; the manor itself had been in Lord Moleyns's hands since his
+      attack of 1448 (Introduction, p. viii) and was held for him by the servant
+      Partridge (p. 13, n. 2). Corroborated from inside the letter: a house "so low
+      that there may none man shoot out with no long bow" is not a fortified manor
+      house. **Proposed: "a house the family had taken in the town of Gresham, the
+      manor itself being held for Lord Moleyns since the previous year". The eviction
+      becomes the second act of a two-stage dispossession, which is a better story
+      and costs the chapter nothing. The date and the thousand are CONFIRMED, and
+      Davis independently supports the draft's correction of Gairdner's 1450
+      headnote.**
+    - **§II, "at least one defender killed" understates the file.** Margaret names
+      two, Daubeney and Berney, "and divers other greatly hurt" (Davis p. 184).
+    - **§II, the spelling "Ledeham" → "Ledham"**, per Davis's note to letter 21
+      (p. 39) and the rule of 2 August.
+    - **§VI, the "empire of law" location.** The sources.md retrieval entry sought
+      it "beyond p. 132"; it is **chapter 1, printed p. 1, and the passage is at
+      printed p. 7**.
+    - **§II, two figures NOT verifiable from this edition: the Caister garrison of
+      "about thirty men" and the duke's three thousand.** Neither appears in the
+      Caister letters Davis prints. The three thousand already carries the
+      historians' discount; **the thirty should carry the same caveat until Parts
+      I–II arrive.**
+
+    **(c) ADDS — proposals only, no draft text.**
+    - **§II: a royal letter of favour to a sheriff could be bought for a noble.**
+      Davis letter 15, printed p. 30 — Osbern advises getting "commandment of the
+      King to the sheriff for to show you favour, and to empanel gentlemen, and not
+      for to favour none such riots", and reports that the sheriff "said that he
+      sent you the letter that the King sent him, and ye said **a man should get
+      such one for a noble**". **§II argues that royal justice "was *enlisted*, a
+      factional resource like any other". This is that claim with a price on it,
+      and the chapter does not have it.** [OCR on p. 30 is poor; re-verify at Parts
+      I–II before press.]
+    - **§II: the sheriff's own account of standing** — "the indictment longeth to
+      the King and not to you, and the Lord Moleyns a great lord" — **a better
+      sentence for a constitutional history than the one the draft quotes**, and
+      with it his pricing of his own exposure: "he might none surety take that
+      passed £100, and the Lord Moleyns is a great lord, he might soon cause him to
+      lose that and much more." **And the sheriff is named: John Jermyn, esq., of
+      Metfield, Suffolk.**
+    - **§II: the Payling mechanism with a name, a date and the right instrument.**
+      Davis's note to letter 21 (p. 39): Robert Ledham was indicted in 1453 by
+      Norfolk knights and esquires "including Sir John Heveningham, John Wymondham,
+      John Berney, and John Paston… **but he succeeded in obtaining a *supersedeas*
+      to stop proceedings**". **The chapter adopts Payling's correction — "the
+      machinery of indictment worked until the pardon undid it" — and here is a
+      worked case, with John Paston among the indictors and the instrument correctly
+      a supersedeas rather than a pardon. This is the most valuable single thing the
+      selection contributes.**
+    - **§II: the surrender of Caister in the defender's own voice.** Davis letter
+      90, printed p. 190 — "We were, for lack of victual, gunpowder, [men's] hearts,
+      lack of surety of rescue, driven thereto to take appointment." **Four causes,
+      the third morale and the fourth the relief that never came — which was his own
+      brother's, as Davis's Introduction makes explicit (p. ix).**
+    - **§IV: the Udine rising at page level** — the false alarm about German
+      raiders, more than a score of palaces, twenty-five to fifty nobles and
+      retainers killed in three days (Muir p. xix), and the Della Torre letter that
+      never arrived (p. 89). **The chapter says only "massacred and burned out".**
+    - **§IV: Amaseo's title and Muir's handling of the pig and the dog** (pp. 53,
+      128, 138). **If the chapter uses the pig — and the voice rule allows one vivid
+      image — Muir's hedge must travel with it, and the hedge is the better
+      material: a historian showing how a story was authenticated by
+      character-reference rather than by evidence.**
+    - **§III or §IV: the jurisdictional map, Muir p. 2** — six categories of
+      overlapping authority in one province, drawn by a modern historian from the
+      sources. **Also offered to ch01 §II and appendix-b.**
+    - **§VI: the vocabulary the section was describing without naming.** Pistor
+      p. 3 — priority, durability, universality, convertibility. **"Universality,
+      which extends them in space" is also offered to ch12.**
+    - **§VI: Lord Campbell's epigraph** (Pistor p. 158) and the lawyers who
+      "actively fashion new law — subject only to ex post scrutiny by a court, or,
+      if they so choose, by private arbitrators, many of whom, of course, are their
+      peers" (p. 162). **Exactly this chapter's register.**
+    - **§VI: Pistor's own framing of the section's subject** — "the legal order
+      that sustains global capitalism in the absence of a global state or a global
+      legal system" (p. 21).
+
+    **(d) CONTRADICTS — nothing in the spine. Three items, all upgrades.**
+    - **The *signorie* claim stands here, and in a far harder form than
+      "tolerance" or "exploitation".** Revisions 2 recorded that the brief's claim
+      "does not survive verification in its stated form" and that what Muir supports
+      is "the Venetian regime in Friuli co-existing with and factionally exploiting
+      vendetta". **Muir supports more than that. Printed p. 137: "A band of
+      Strumiero lords who had signed the assassination contract with the Council of
+      Ten secretly entered the town with the complicity of Maximilian's
+      representative in Villach, an exiled Friulan castellan named Federico
+      Strassoldo."** The Republic subcontracted a killing to the dead man's enemies,
+      using their vendetta as the instrument and their declared motive, *per far la
+      vendetta*, as the cover — while executing Simone Scraiber and condemning
+      Alvise Spilimbergo and Antonio Vitturi on the other side (pp. xvi–xvii).
+      **§IV's "vendetta answered through vendetta in the seams between
+      sovereignties" describes gaps where the evidence shows coordination: two
+      sovereignties collaborating, not two failing to meet. Proposed: the sentence
+      is rewritten on p. 137 and the "seams" reading retired. This strengthens the
+      section's thesis that enmity was something the legal order *managed*.**
+    - **Pistor is not the rival reading the retrieval note entertained.** The
+      question was whether she makes the state the coder rather than the ranker.
+      **Neither: lawyers code (p. 162), the law ranks (p. 3, "priority, which ranks
+      competing claims"), and the state backs (pp. 7, 205).** She is an ally of the
+      section's existing disanalogy. **One real tension, recorded as a question and
+      not an objection: her active power is a profession that "actively fashion[s]
+      new law", and a profession is not subordinated by the instruments spine §8(c)
+      names, all of which presuppose a corporation. That is a question for ch12's
+      account of what consolidation would have to do, and it is entered there.
+      It does not reach a spine ruling.**
+    - **A methodological caution the section should absorb rather than resist.**
+      Muir's explanation of the rising is cultural and symbolic — carnival
+      archetypes, the Fat and the Lean (p. 114), "the mysterious alchemy of crowd
+      behavior" — and he declines to reduce it to faction or to fisc. **A chapter
+      that wants Udine 1511 as an instance of a plural legal order producing private
+      war should not make it more instrumental than its historian does. The present
+      construction — the spectacular case from Muir, the ordinary life of vendetta
+      from Dean — is the honest use and should stand.**
+
+---
+
+STATUS: Revisions 16 PENDING HUMAN REVIEW (December intake, 2026-12-30);
+Revisions 15 PENDING HUMAN REVIEW (Phase 6 renovation, 2026-09-29); earlier
+entries as recorded above.

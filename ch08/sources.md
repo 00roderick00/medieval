@@ -699,3 +699,185 @@ uses and where.*
   22, Roderick's qualification: "omit Schmitt from chapter 8"). The
   adjacency entry in the block above stands as an adjacency; nothing
   from Schmitt enters §III.
+
+---
+
+## Intake of 30 December 2026 — new entries (see research/assessments-2026-12-30/)
+
+- **Muir 1993 — Edward Muir, *Mad Blood Stirring: Vendetta and Factions in
+  Friuli during the Renaissance* (Johns Hopkins, 1993).** File:
+  `corpus/retrieved/Muir - Mad Blood Stirring (1993).pdf`; **printed = PDF − 28**,
+  verified at printed 1 and 100 and by the Introduction's own running heads.
+  **T2.** **OCR CAUTION: the Introduction's opening sentence is scrambled in word
+  order by the scan — the words are all present, the clause order is not — so any
+  quotation from printed p. xix must be re-verified at a printed copy.** USED FOR
+  §IV:
+  - **The superlative, printed p. xix, in full: "the most extensive and most
+    damaging popular revolt in Renaissance Italy"** — three words longer than the
+    draft's quotation.
+  - **The rising's scale and trigger, printed p. xix** — the militia returning on
+    "the cold gray morning of February 27, 1511" from a search for German raiders,
+    "tired, hungry, angry"; "Through the mysterious alchemy of crowd behavior, the
+    men ignited a conflagration, looting and burning the urban palaces of more than
+    a score of the great lords of Friuli"; "during three days of rioting they
+    killed between twenty-five and fifty nobles and their retainers"; Antonio
+    Savorgnan as "the enormously popular militia captain, whose retainers played a
+    suspiciously conspicuous role in the carnival violence".
+  - **The date settled, printed p. 100** — "On Friday, February 28, the day after
+    two members of the family had been killed and their property pillaged in Udine,
+    Colloredo and Susans came under attack", which places the Udine killings on
+    Thursday 27 February, Giovedì Grasso, against the Introduction's looser "first
+    day of carnival". Giovedì Grasso is identified as Fat Thursday at pp. 4, 89 and
+    114.
+  - **The night before, printed p. 89** — Alvise Della Torre's letter calling
+    Savorgnan "this beast of Antonio Savorgnan… put to such flight that he does not
+    dare show his face", entrusted to a servant to carry out at dawn: "Neither
+    messenger nor message ever arrived." Muir calls it "the critical piece of
+    evidence used to document Strumiero bad faith".
+  - **THE VILLACH KILLING WAS A CONTRACT, printed p. 137** — "A band of Strumiero
+    lords **who had signed the assassination contract with the Council of Ten**
+    secretly entered the town with the complicity of Maximilian's representative in
+    Villach, an exiled Friulan castellan named Federico Strassoldo. The assassins
+    confessed to a mixture of motives. Girolamo Colloredo… came along just 'for
+    revenge' (*per far la vendetta*)". **With the place: "in the square of Villach"
+    (p. 138), not outside a church.** And Venice punishing the other side too:
+    Simone Scraiber "executed by Council of Ten", Alvise Spilimbergo and Antonio
+    Vitturi "condemned by Council of Ten" (Dramatis Personae, pp. xvi–xvii).
+  - **Amaseo's title, printed p. 53** — *History of the Cruel Fat Thursday and
+    Other Nefarious Excesses and Horrendous Calamities That Occurred in the City of
+    Udine and Patria del Friuli in 1511*, its opening sentence "magnificently
+    malevolent"; nine accounts formed "the first generation of Giovedì Grasso
+    narrations" and Amaseo's "has no peer" (p. 128).
+  - **The pig and the dog, printed p. 138**, from a Spilimbergo family chronicle,
+    **with Muir's own hedge, which must travel with it**: "While this account is
+    widely known, I do not know from whom it originates, but I know well this
+    father and his son who, as I said, are faithful and good men."
+  - **The jurisdictional map, printed p. 2** — six categories of overlapping
+    authority in one province: imperial territories, separate territories, the
+    Dogado, territory of the communes, jurisdictions of the Savorgnan, and
+    "privileged" jurisdictions.
+  - **For ch10 rather than this chapter, printed pp. 7–8** — the *luogotenente* on
+    the Council of Ten's seized artillery; entered at ch10/sources.md.
+
+- **Pistor 2019 — Katharina Pistor, *The Code of Capital: How the Law Creates
+  Wealth and Inequality* (Princeton, 2019).** File:
+  `corpus/retrieved/Pistor-Code-of-Capital-2019.pdf`; **printed = PDF − 17**,
+  verified at printed 1, 132, 205. Born-digital text layer, clean. **Name verified
+  at the title page** per the rule of 2 August. **T2.** USED FOR §VI:
+  - **The p. 132 quotation VERIFIED VERBATIM**: "Global capitalism as we know it
+    comes remarkably close to this theoretical possibility: it is built around two
+    domestic legal systems, the laws of England and those of New York State,
+    complemented by a few international treaties, and an extensive network of
+    bilateral trade and investment regimes". **The *Social & Legal Studies* carrier
+    (entered above) can be retired for the book itself.**
+  - **"The empire of law" — the retrieval need discharged, and NOT at p. 132.**
+    "Empire of Law" is her **chapter 1, beginning at printed p. 1**, and the
+    passage the phrase names is at **printed p. 7**: "an empire of law has been
+    built that is made primarily of domestic law but remains only loosely tied to
+    specific states or their citizens. States have actively torn down legal barriers
+    to entry and offered their laws to willing takers", the code surviving a change
+    of regime "**as long as there is at least one state that is willing to back
+    it**".
+  - **The four attributes, printed p. 3** — the modules being "contract law,
+    property rights, collateral law, trust, corporate, and bankruptcy law", which
+    "bestow important attributes on assets and thereby privilege its holder:
+    **Priority, which ranks competing claims to the same assets; durability, which
+    extends priority claims in time; universality, which extends them in space; and
+    convertibility**".
+  - **The lawyers as the code's masters, printed pp. 20 and 162** — "lawyers the
+    true masters of the code of capital", who "don't just use and apply existing
+    law; they actively fashion new law — subject only to ex post scrutiny by a
+    court, or, if they so choose, by private arbitrators, many of whom, of course,
+    are their peers". **With her chapter epigraph, printed p. 158**, Lord Campbell
+    to the Lords: "There is an estate in the realm more powerful than either your
+    Lordship or the other House of Parliament, and that [is] the country
+    solicitors."
+  - **The framing of this chapter's own subject, printed p. 21** — "the legal
+    order that sustains global capitalism in the absence of a global state or a
+    global legal system".
+  - **For §VI's disanalogy paragraph, printed p. 205** — "Capital rules, and it
+    rules by law. It owes its capacity to create wealth to the modules of a legal
+    code that is **backed by state power**… capital is inextricably linked to law
+    and state power, because in its absence, the legal privileges capital enjoys
+    would not be respected by others."
+  - **CAUTIONS.** (i) **Her feudal paragraph at p. 205** — "Under feudalism, the
+    nobility enjoyed greater prerogatives than peasants; foreign merchants were able
+    to negotiate trading privileges with the authorities of cities where they
+    convened for trade fairs" — **is a resemblance claim without a mechanism, which
+    is what CLAUDE.md §2 forbids the book to make. Citable as evidence that the
+    comparison occurs to specialists independently; never as support for the
+    mechanism.** (ii) Her distributional and historical framing (the elephant curve,
+    p. 1; inequality "last seen before the French Revolution", p. 2) is framing, not
+    finding. (iii) **Nothing in this book on compute, foundries, satellites,
+    munitions or identity systems; she cannot carry any limb of the decisive
+    stack.**
+
+- **Davis 1963 — Norman Davis (ed.), *The Paston Letters: A Selection in Modern
+  Spelling*, The World's Classics (OUP, 1963).** File: `corpus/retrieved/Davis -
+  The Paston Letters, A Selection in Modern Spelling (OUP, 1963).pdf`; **printed =
+  PDF − 23**, verified at printed 1 and 100. **T1, with the edition caveat
+  below.**
+  **THIS IS NOT THE CITATION OF RECORD AND DOES NOT BECOME IT. Davis, *Paston
+  Letters and Papers of the Fifteenth Century*, Parts I–II, remains authoritative
+  and remains OPEN. This is a modern-spelling SELECTION with its own arabic letter
+  numbering, which does NOT correspond to Parts I–II numbering. It verifies a
+  letter's DATE, WRITER, RECIPIENT and SENSE; it CANNOT verify ORTHOGRAPHY, because
+  it modernises, while §§I–II quote in the original spelling carried from
+  Gairdner.** OCR degrades badly on printed pp. 14 and 30; **nothing taken from it
+  is offered as citable text.** USED FOR §§I–II as verification:
+  - **Letter 7, Margaret Paston to John Paston I, 1448**, printed pp. 13–14 — the
+    crossbows and *windases*, the houses "so low that there may none man shoot out
+    with no long bow", Sir John Fastolf as the source, **Partridge's** wickets "to
+    shoot out at both with bows and with hand-guns", the holes "scarce knee-high
+    from the plancher", **"and of such holes been made five"**, and "There can none
+    man shoot out at them with no hand-bows". Davis's n. 2 identifies Partridge as
+    "A servant of Moleyns left in charge of the manor of Gresham".
+  - **The editorial note to letter 7, printed p. 13** — the petition's own
+    chronology: residence resumed at Gresham "after 6 October in a '**mansion within
+    the said town**'", and "on 28 January his wife was forcibly driven out by 'a
+    riotous people to the number of a thousand persons'". **This independently
+    supports the draft's correction of Gairdner's 1450 headnote, and corrects the
+    draft's "fortified manor house" — see memo Revisions.** With the Introduction,
+    printed p. viii: Moleyns "attacked his manor of Gresham in 1448".
+  - **Letter 15, John Osbern to John Paston I, 1451, 27 May**, printed pp. 29–30 —
+    the sheriff, **named by Davis as "John Jermyn, esq., of Metfield, Suffolk"**,
+    who "would do for you that he may, except for the acquittal of the Lord Moleyns'
+    men, insomuch as the King hath writ to him for to show favour"; **"the
+    indictment longeth to the King and not to you, and the Lord Moleyns a great
+    lord"**; the surety ceiling of £100 against a lord who "might soon cause him to
+    lose that and much more"; and **the price of a royal letter — the sheriff "said
+    that he sent you the letter that the King sent him, and ye said a man should get
+    such one for a noble"**. Davis dates it from "the sessions known to have been
+    held at Walsingham in May 1451".
+  - **Letter 87, Margaret Paston to John Paston II, 1469, 12 September**, printed
+    p. 184 — "your brother and his fellowship stand in great jeopardy at Caister,
+    and lack victual; and **Daubeney and Berney be dead**, and divers other greatly
+    hurt, and they fail gunpowder and arrows, and the place sore broken with guns of
+    the tother part". **Two named dead, not "at least one".**
+  - **Letter 90, printed p. 190** — John Paston III on the surrender: "We were,
+    **for lack of victual, gunpowder, [men's] hearts, lack of surety of rescue**,
+    driven thereto to take appointment."
+  - **The note to letter 21, printed p. 39** — "**Robert Ledham**, of Witton by
+    Blofield, Norfolk. In 1453 a large number of 'knights and esquires' of Norfolk,
+    including Sir John Heveningham, John Wymondham, John Berney, and John Paston,
+    indicted him for various 'riots and offences', **but he succeeded in obtaining a
+    *supersedeas* to stop proceedings**." **Davis's spelling is "Ledham", not
+    "Ledeham".**
+  - **NOT IN THIS SELECTION, and therefore unverified: the Duke of Norfolk's
+    "princypall rewle and governance" proclamation (Gairdner no. 173) and the
+    Ledham "frunture and forslet" petition (no. 179).** Both remain on Gairdner
+    alone.
+
+### Flags this intake touches (marked here; NOT edited in draft.md)
+
+- **§IV, [GAP: Muir's *Mad Blood Stirring* for narrative detail; the wording is
+  carried from the scholarly apparatus] — CLOSABLE AT RENOVATION**, with the
+  superlative's three missing words restored.
+- **§VI, the Pistor retrieval need ("the 'empire of law' passage; page cites
+  beyond p. 132") — DISCHARGED** at pp. 3, 7, 20, 158, 162, 205.
+- **§§I–II, the Paston pins — THREE VERIFIED, ONE CORRECTED, TWO NOT FOUND.** The
+  two not found are marked **RE-SOURCE OR CUT pending Davis Parts I–II**, which is
+  the more urgent for it.
+- **ORTHOGRAPHY: nothing verified and nothing verifiable from this edition.**
+  Every original-spelling Paston quotation in §§I–II remains Gairdner's and
+  remains to be checked.
