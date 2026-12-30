@@ -1971,3 +1971,39 @@ B73-a to B73-c, M60-a to M60-e), Revisions 45 (P43-a to P43-h),
 Revisions 46 (C7-a to C7-f) and Revisions 47 (CC-a to CC-g), stated not
 recommended.
 
+
+## Revisions (2026-12-30 — intake B, PENDING HUMAN REVIEW)
+
+25. **Objection 14 (Anderson) — REINFORCED from a second polity, and recorded as
+    such.** Zmora, *State and nobility in early modern Germany* (1997), printed p. 66:
+    in the *Finanzstaat* phase princes "resorted to funded debt to pay for their
+    state-building activities. They commercialised their regalian rights. As a result,
+    the territorial state came to resemble an enterprise, opening up new opportunities
+    for noblemen capable of investing in it… In the case of the German late medieval
+    nobility, this led to the formation of a plutocratic elite of office-holding
+    families." **Steelman, extended**: Anderson's claim that the nobility "was never
+    dislodged from its command of political power" is here evidenced for Franconia by a
+    non-Marxist monograph — the nobility entered the fisc as its creditors and officers.
+    **The chapter's answer is unchanged and now has to carry a second case**: (i) the
+    subordination the book claims is of the ARMED intermediaries' autonomous
+    fiscal-military capacity, not of the class (CLAUDE.md §2 gloss), and Zmora's own
+    p. 142 states exactly that ending — the feud removed by "a central administration and
+    the power of taxation", the nobles' lordships having "lost their former value as
+    elements of state-building"; (ii) a plutocratic office-holding elite is what
+    Decision 14's "collecting capacity" looks like from inside, and the book has conceded
+    venality for France at §III; (iii) **the residue stands: the intermediaries were not
+    dislodged, and in Franconia they were paid.** **Reach: the rulings Anderson reaches
+    (CLAUDE.md §2, Decisions 14 and 15, §8(g)(3)) are reached again; nothing new is
+    reached. Roderick's, at the same row.**
+26. **Objection 7 (the global historians) — Parker's own Tilly sentence is of use
+    here.** Parker 1996: 159, Tilly's formula "too simplistic", with Thompson: "The
+    development of the state as a fiscal entity was thus related to the type of military
+    activity in which it was engaged." The answer to Andrade–Sharman turns on exactly
+    this — the kind of war, not the possession of guns — and the sentence is the chief
+    military-revolution author's.
+27. **Objection 6 ("How is this not Bean?") — a register note.** Parker p. 158 records
+    that "Others believe that many of the critical developments took place in the later
+    Middle Ages" and calls Rogers's punctuated-equilibrium model "elegant and
+    convincing"; the chapter's dating sits inside a framework the author of the rival
+    chronology has endorsed. The Bean concession (§VII) is unaffected and stays at full
+    strength.

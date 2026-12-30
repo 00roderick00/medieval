@@ -4110,3 +4110,67 @@ REVIEW; Revisions 42–44 PENDING
 HUMAN REVIEW; Revisions 31–41 PENDING HUMAN REVIEW; Revisions 1–30 as
 before.
 
+
+---
+
+50. **(2026-12-30 — Parker, *The Military Revolution* (2nd edn 1996); Zmora, *State and
+    nobility*; Vale, *War and Chivalry*; Allmand, *The Hundred Years War* (2001 revised
+    edn); with footnote uses of Aksan and Stern; intake B. PENDING HUMAN REVIEW.)**
+    Assessments in research/assessments-2026-12-30-b/; pins in sources.md under
+    "Intake B of 30 December 2026". Nothing in draft.md is touched.
+    - **CONFIRMS (T2).** (i) **§VII's Tilly answer, from the other side of the
+      debate**: Parker p. 159, Tilly's formula "too simplistic", with the co-evolution
+      stated as a ratchet — the Renaissance State's "improved methods of raising money"
+      as "an essential precondition for the important military changes" and the war
+      need enhancing "governments' power over their subjects" — and Thompson quoted
+      there on war-type determining fiscal form. (ii) **The establishment-cost rule
+      (spine §8(h)(aa)) in Parker's own currency** — a bastion at 44,000 ducats, Rome's
+      scheme abandoned, Palmanova cut, Siena extinguished (p. 12). (iii) **§II's
+      compagnies as the instrument of 1449–50** — Allmand p. 58 ("a much-reformed
+      army") and p. 96 ("the days of the princes must be ended"); Vale p. 147, the
+      standing army of 1445–8 "where rank no longer conferred automatic command" and the
+      banneret's pay differential eliminated. (iv) **The Empire comparator's mechanism**
+      — Zmora p. 142, central administration and the power of taxation "finally removed
+      the deep causes of feuds"; 1495 the assertion, the Common Penny the attempted fisc
+      (p. 129), 1567 the enforcement.
+    - **CORRECTS.** Nothing in the draft. **One clarification owed**: Parker p. 156's
+      "Over a century elapsed before the European states had expanded their
+      administrative apparatus sufficiently" sits beside §III's claim that the capacity
+      to collect at campaign tempo was in place by 1446–51. They are reconcilable —
+      Parker describes sustaining 150,000 men in four theatres, the chapter paying a
+      train and twenty companies — **but the chapter must say which capacity it means,
+      and Decision 14's gloss ("collecting capacity, not Weberian rationalisation") is
+      what does the reconciling.**
+    - **ADDS — proposals only.** (i) **A third category for §III's tax-not-credit
+      paragraph**: Oestreich's *Finanzstaat*, "the intermediate phase between the
+      'domain state' and the 'tax state'", princes commercialising regalian rights and
+      funding debt, the territorial state "an enterprise" noblemen invest in (Zmora
+      p. 66). **The German form of the venality §III concedes for France.** (ii)
+      **Vauban's *pré carré* for §VIII's close**: "ten fewer fortresses meant 30,000
+      more men"; 600 interior strongholds demolished or neglected, Paris's walls ordered
+      down in 1670 (Parker p. 43) — **the subordination of the armed intermediaries
+      completed as a budget line, two centuries on.** (iii) **The Major reply's premise
+      from the chivalry side** (Vale pp. 142, 147): the nobility did not resist the gun
+      — St Barbara, no Cervantes — it joined the institution that carried it, on the
+      crown's terms. (iv) **Lynn's aggregate-contract-to-state-commission categories
+      applied to the Ottomans** (Aksan p. 57), a footnote for §II's comparative frame.
+      (v) **Stern p. 213** — the Company-State's fall came "after, not before, the
+      financial revolution" — the English analogue's later echo, a footnote at §III.
+    - **CONTRADICTS — nothing new; one objection REINFORCED.** **Zmora p. 66's
+      "plutocratic elite of office-holding families", formed by investing in princely
+      debt, is Anderson's Objection 14 ("never dislodged from its command of political
+      power") evidenced in a second polity, by a scholar with no Marxist thesis to
+      defend. It strengthens Anderson's case, not the book's.** Entered at critiques.md
+      Revisions 25. **No new spine ruling is reached; the rulings Anderson reaches
+      (CLAUDE.md §2, Decisions 14 and 15, §8(g)(3)) are reached again, from Franconia.
+      For Roderick when he comes to that row.**
+    - **Procedural.** Parker, Zmora, Vale, Allmand rows CLOSED (editions at the master
+      entries). Henneman vol. ii, Oman vol. II, the 1439 ordonnance text and the Public
+      Weal witness stay OPEN and unchanged by intake B.
+
+---
+
+STATUS: Revisions 50 PENDING HUMAN REVIEW; Revisions 49 PENDING HUMAN REVIEW;
+Revisions 48 PENDING HUMAN REVIEW; Revisions 47 PENDING HUMAN REVIEW; Revisions 46
+PENDING HUMAN REVIEW; Revisions 45 PENDING HUMAN REVIEW; Revisions 42–44 PENDING HUMAN
+REVIEW; Revisions 31–41 PENDING HUMAN REVIEW; Revisions 1–30 as before.

@@ -2932,3 +2932,115 @@ Nothing in draft.md is touched by this run.*
 - **Vaughan, *Philip the Good*** — stays OPEN (ch03's gap; see that chapter).
 - **A witness for the War of the Public Weal, 1465** — NEW ROW, §V. Chastellain
   cannot supply it.
+
+## Intake B of 30 December 2026 — new entries (see research/assessments-2026-12-30-b/)
+
+- **Parker 1996 — *The Military Revolution*, 2nd edn with the Afterword** (master
+  entry at ch06/sources.md, intake B; printed = PDFPAGE − 22; **T2**). USED FOR:
+  - **§VII, the Tilly answer — a second authority from the other side of the debate,
+    printed p. 159**: "The celebrated formula of Charles Tilly that 'states made war but
+    war also made states' is too simplistic"; and the co-evolution with a ratchet in his
+    words: "The emergence of the 'Renaissance State', with its more efficient
+    bureaucratic structure and its improved methods of raising money, constituted an
+    essential precondition for the important military changes of the late fifteenth and
+    early sixteenth centuries; while, conversely, the need to mobilize resources for war
+    could enhance governments' power over their subjects." **With I. A. A. Thompson
+    quoted at length on the same page — "The development of the state as a fiscal entity
+    was thus related to the type of military activity in which it was engaged" — the
+    scholar run A found behind Stasavage's Cortes point.**
+  - **The establishment-cost discipline (spine §8(h)(aa)) in his currency, printed
+    p. 12**: one Roman bastion 44,000 ducats; Rome's eighteen-bastion scheme abandoned
+    1542; Palmanova cut from twelve bastions to nine; Siena extinguished by a
+    fortification programme it could not afford.
+  - **Vauban's *pré carré*, printed p. 43**: "ten fewer fortresses meant 30,000 more men
+    for the king's field army"; "the destruction or studied neglect of 600 or so other
+    walled cities and fortresses in the interior of the kingdom — including Paris, whose
+    fortifications the government ordered to be demolished in 1670". **A state demolishing
+    600 of its own strongholds as a fiscal calculation: the subordination of the armed
+    intermediaries completed, two centuries on. For §VIII's close and ch11.**
+  - **The administrative-capacity clarification, printed p. 156** ("Over a century
+    elapsed…") — the capacity to sustain 150,000 men across four theatres, not the
+    capacity §III claims for 1446–51; **the chapter should say which it means** (Decision
+    14's gloss).
+
+- **Zmora 1997 — *State and nobility in early modern Germany*** (master entry at
+  ch03/sources.md, intake B; printed = PDF − 14, number in the page foot; **T2**).
+  USED FOR:
+  - **§III, THE *FINANZSTAAT* PASSAGE, printed p. 66 — and it bears on critiques.md
+    Objection 14 (Anderson)**: Oestreich's term for "the intermediate phase between the
+    'domain state' and the 'tax state'. No longer able to 'live of their own', not yet
+    able to live off universal taxation, princes resorted to funded debt to pay for their
+    state-building activities. They commercialised their regalian rights. As a result,
+    the territorial state came to resemble an enterprise, opening up new opportunities
+    for noblemen capable of investing in it… In the case of the German late medieval
+    nobility, this led to the formation of a plutocratic elite of office-holding
+    families." **Three uses: a named third category between domain and tax state for
+    §III's tax-not-credit paragraph; the state as "an enterprise" noblemen invest in,
+    the German form of the venality §III concedes for France; and — for Roderick —
+    Anderson's objection evidenced in a second polity by a scholar with no Marxist
+    thesis to defend.**
+  - **§VII / the Empire comparator, printed p. 142 — the mechanism in German**: the
+    territorial state "endowed with a central administration and the power of taxation.
+    This transformation finally removed the deep causes of feuds. The dissolution of the
+    territorial ties to the princes meant that the nobles and their lordships lost their
+    former value as elements of state-building." With the section "The Common Penny of
+    1495" (p. 129) — the imperial tax voted at the Diet that outlawed the feud — and the
+    sequence 1495 (assertion) → Common Penny (the attempted fisc) → 1567 (Grumbach's
+    execution, the enforcement). **The Empire's hundred-year lag as a narrative; appendix-b
+    can build its Empire row from pp. 8, 129, 142.**
+
+- **Vale 1981 — *War and Chivalry*** (master entry at ch06/sources.md, intake B;
+  printed = PDF − 14; **T2**). USED FOR **§II and §VII (the Major reply)**: printed
+  p. 147, "One of the earliest isolable forces was undoubtedly the creation of the French
+  standing army in 1445–8. This was a permanent, professional body, in the direct employ
+  of the crown, **where rank no longer conferred automatic command**. From 1445 to 1560
+  the French royal army was led by professional captains who were no longer
+  differentiated according to social rank by the administration — differences in the
+  pay-scale (which had marked off the banneret from other nobles) were, for example,
+  eliminated"; and p. 142, "No objections were raised to the cannon, least of all by the
+  Church, which gave gunners a patron saint, St Barbara… **The gun, like the standing
+  army, had come to stay.**" **The nobility did not resist the train; it entered the
+  institution that carried it as salaried officers on the crown's terms — the Major
+  reply's premise from the chivalry side.** And p. 147 on Charles the Bold, who "had
+  failed to make effective use of artillery in his battles" — §VI's Burgundian
+  anti-determinism in Vale's words.
+
+- **Allmand 2001 — *The Hundred Years War*, revised edn** (master entry at
+  ch06/sources.md, intake B; printed = PDF − 16; **T2/T3 boundary, textbook**). USED FOR
+  **§II, one sentence**: printed p. 96, Charles VII's "attempt, more than partly
+  successful, to restore royal control over the composition and discipline of the French
+  army. As under Charles V, it was realised how essential it was for the crown to
+  nominate the army's leaders: **the days of the princes must be ended**." And p. 58:
+  the campaign of 1449–50 "carefully and confidently organised by the king, and carried
+  out by a much-reformed army" — the compagnies of 1445 as the instrument of the
+  reconquest. **Index pointer**: "'Cessante causa' (principle of), 104" — the fiscal
+  doctrine Henneman (intake A) made central, at textbook level, for §III.
+
+- **Aksan 2007 — *Ottoman Wars 1700–1870*** (master entry at ch11/sources.md, intake B;
+  printed-page anchors; **T2**). USED FOR **§II, one footnote**: printed p. 57, Lynn's
+  categories applied to the Ottomans — the shift "from aggregate contract ('off the
+  shelf') to 'state commission' armies", the Ottoman system after 1700 having "resembled
+  the Bourbon case". **A caution travels with it: Lynn is also the author ch06/critiques.md
+  Revisions 8 misattributes to Parker (see ch06, intake B).**
+
+- **Stern 2011 — *The Company-State*** (master entry at ch03/sources.md, intake B;
+  printed = PDF − 15; **T2**). USED FOR **§III, one footnote**: printed p. 213, the East
+  India Company's fall "was inseparable from… ironically, the alliance of capital and the
+  state that came after, not before, the financial revolution" — **the sequence
+  permanent finance → subordination in a case the chapter does not otherwise reach, and
+  the English analogue's later echo.**
+
+### Flags this intake touches (marked here; NOT edited in draft.md)
+
+- **§III, the tax-not-credit paragraph — a third category to acknowledge**, Oestreich's
+  *Finanzstaat* via Zmora p. 66; a clause, not a flag.
+- **§VII, the Tilly answer — STRENGTHENED** by Parker p. 159 and Thompson there.
+- **critiques.md Objection 14 (Anderson) — REINFORCED from a second polity** (Zmora
+  p. 66); see critiques Revisions. **No new ruling reached; the ruling Anderson reaches is
+  reached again.**
+- **§VI/§VII, the Major reply — the premise now pinned** at Vale p. 147.
+- **The administrative-capacity clarification owed** (Parker p. 156 against §III's
+  1446–51 claim): say which capacity; Decision 14's gloss reconciles.
+- **RETRIEVAL**: nothing on this chapter's critical path moves — Henneman vol. ii and
+  Oman vol. II stay PROMOTED and OPEN; the 1439 ordonnance text and the Public Weal
+  witness stay OPEN.
