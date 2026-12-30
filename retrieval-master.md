@@ -1661,3 +1661,139 @@ created at T3, **volume I only**).
    comprising "toute la guerre du Bien public".
 10. **NEW ROW — the Veritas 2020 Scott repagination** (carried from 29 September),
     unchanged.
+
+## Arrivals of 30 December 2026 (B) — second intake run of the day, STEP 0
+
+*Per research/claude-code-instruction-source-intake-2026-12-30-b.md. Twelve further
+files arrived after the run A report was committed (3ddacf3, 01:28). Inventory taken
+by modification time after that commit; **twelve expected, twelve found**, nothing
+unexpected and nothing missing. Run A is not redone: its fourteen works and their
+entries stand as recorded in research/intake-report-2026-12-30.md.*
+
+### The twelve files, classed
+
+| # | Work | File (all in `corpus/retrieved/`) | Class | Status |
+|---|---|---|---|---|
+| 1 | Parker, *The Military Revolution* | `Parker - The Military Revolution (1988).pdf` | (a) on ledger, now arrived | **IN REPO 2026-12-30 (B)** — image-only, OCR'd; edition to be confirmed from the title page |
+| 2 | Hicks, *Bastard Feudalism* (Longman 1995; this printing Routledge 2013) | `Hicks - Bastard Feudalism (1995).pdf` | (a) | **IN REPO 2026-12-30 (B)** |
+| 3 | McKelvie, *Bastard Feudalism, English Society and the Law: The Statutes of Livery, 1390–1520* (Boydell, 2020) | `McKelvie - Bastard Feudalism, English Society and the Law (2020).pdf` | (a) | **IN REPO 2026-12-30 (B)** |
+| 4 | Zmora, *State and nobility in early modern Germany* (CUP, 1997) | `Zmora - State and Nobility in Early Modern Germany (1997).pdf` | (a) | **IN REPO 2026-12-30 (B)** |
+| 5 | Ross, *Edward IV* (California, 1974) | `Ross - Edward IV (1974).pdf` | (a) | **IN REPO 2026-12-30 (B)** |
+| 6 | Vale, *War and Chivalry* (Georgia, 1981) | `Vale - War and Chivalry (1981).pdf` | (a) | **IN REPO 2026-12-30 (B)** |
+| 7 | Allmand, *The Hundred Years War* (Cambridge Medieval Textbooks) | `Allmand - The Hundred Years War (1988).pdf` | (a) | **IN REPO 2026-12-30 (B)** — **the REVISED EDITION of 2001, not the 1988 first; see 0.2** |
+| 8 | Stern, *The Company-State* (OUP, 2011) | `Stern - The Company-State (2011).pdf` | (a) | **IN REPO 2026-12-30 (B)** |
+| 9 | Tierney, *Foundations of the Conciliar Theory* | `Tierney - Foundations of the Conciliar Theory (1955).pdf` | (a), **but not the edition the row names** | **IN REPO 2026-12-30 (B)** — the 1955 text, 1968 reprint; the row's 1998 enlarged edition stays OPEN |
+| 10 | Bratton, *The Stack: On Software and Sovereignty* (MIT, first printing) | `Bratton - The Stack, On Software and Sovereignty (MIT Press, 2016).pdf` | (b) a different edition | **IN REPO 2026-12-30 (B)** — the original text, which carries the ch12 §IV and ch02 pins; **the tenth-anniversary 2026 edition row stays OPEN for "Hemispherical Stacks"** |
+| 11 | Aksan, *Ottoman Wars 1700–1870* (Pearson Longman, 2007, EPUB) | `Aksan - Ottoman Wars 1700-1870 (2007).epub` | (b) a different work from the one the row names | **IN REPO 2026-12-30 (B)** — see 0.2 |
+| 12 | Watts, *Henry VI and the Politics of Kingship* (CUP, 1996) | `Watts - Henry VI and the Politics of Kingship (1996) [13pp excerpt only].pdf` | (b) **PARTIAL** | **IN REPO 2026-12-30 (B) — PARTIAL: chapter 1 only, printed pp. 1–12. The row stays OPEN for the rest** |
+
+Nothing removed, nothing deleted. `.DS_Store` ignored.
+
+### Rows flipped
+
+Flipped to **IN REPO 2026-12-30 (B)**: the Hicks/McKelvie row (line 67) — **both
+limbs now in, and this closes the ch03 statutory-enforcement want in one stroke**;
+the Hicks limb of the ch08 row (92); Parker (46, with the edition recorded as that
+row requires); Zmora 1997 (68, the Brunner limb still open; the Zmora 2011 and Algazi
+row at 89 unchanged); Allmand (43); Tierney (53, **partially — see 0.2**); the Watts
+row (32, **marked PARTIAL**); and the Ross, Stern and Vale rows. Never removed.
+
+### 0.2 — What each file actually is, determined from its own title page
+
+**Four findings change what the run can do, and three of them correct the
+instruction's own expectations.**
+
+**(i) WATTS IS CHAPTER 1 ONLY, printed pp. 1–12, and this is the governing scope
+fact of the run.** The excerpt's own Cambridge Books Online cover sheet at PDF 1
+reads: "Henry VI and the Politics of Kingship / John Watts / Book DOI:
+10.1017/CBO9780511583179 … **Chapter 1 - Introduction: ideas and politics in
+fifteenth-century history pp. 1-12** / Chapter DOI: …583179.002". Printed = PDF − 1;
+PDF 2 is printed p. 1, PDF 13 is printed p. 12. **Consequence: ch05 and ch09 rest on
+Watts at the interpretive level — the "artificial king", the conciliar manufacture of
+a royal will — and the excerpt holds his Introduction and nothing else. It can verify
+only what falls in those twelve pages. The book is NOT assessed from it, per the
+instruction. The row stays OPEN and is marked PARTIAL.**
+
+**(ii) ALLMAND IS THE REVISED EDITION OF 2001, not the 1988 first edition the
+filename claims.** The copyright page carries "© Cambridge University Press 1988 /
+First published 1988 / Reprinted 1989, 1991, 1994, 1996, 1999 / **Revised edition
+2001**". A 1988 first printing cannot list its own later reprints, so the file is the
+2001 revised edition or a later printing of it, and "1988" is the copyright year.
+**Every Allmand pin must be given as the 2001 revised edition until a printing line
+proves otherwise.** The instruction asked for Parker's edition and did not anticipate
+this one.
+
+**(iii) TIERNEY IS THE 1955 TEXT IN ITS 1968 REPRINT, not the 1998 enlarged edition
+the ledger names.** The title page reads "CAMBRIDGE AT THE UNIVERSITY PRESS 1968 |
+1955 REPR[INTED]", with a Cambridge University Press Library Editions publisher's
+note. **The 1955 chapters are here; the 1998 edition's new introduction and
+retractationes are not, and that part of the row stays OPEN.**
+
+**(iv) THE AKSAN ROW IS WRONG ON TWO COUNTS, and the arrival is better than what the
+row asked for.** The row reads "Aksan (2011) | the EIC-versus-sultan spending
+comparison Sharman cites". Settled against Sharman's own bibliography and notes, both
+in corpus:
+- **This arrival is Sharman's "Aksan 2007a"** — his bibliography: "Aksan, Virginia H.
+  2007a. *Ottoman Wars 1700–1870: An Empire Besieged*. Harlow: Pearson Longman."
+- **"Aksan 2011" in Sharman is a different work** — "Ottoman Military Ethnographies of
+  Warfare, 1500–1800", in *Empires and Indigenes* — cited for Janissary numbers
+  (his nn. 30, 31) and decentralisation.
+- **The EIC-versus-sultan comparison is Sharman's note 70, and note 70 reads "Aksan
+  2002: 256"** — "Breaking the Spell of Baron de Tott: Reframing the Question of
+  Military Reform in the Ottoman Empire 1760–1830", *International History Review* 24
+  (2): 253–277. **Neither the book that has arrived nor the work the row names. That
+  article is a NEW OPEN ROW.**
+- **What the arrival IS:** the first-hand carrier of the Ottoman-decentralisation
+  argument ch11 takes from Sharman. His note 67, attached to "this led to the growing
+  fiscal and military strength of these local notables, which gave the empire an
+  increasingly decentralized cast", reads "**Aksan 2007a: 38**"; with further
+  citations at his nn. 61, 64, 71 and 77. **The row is therefore flipped as satisfied
+  in a better form than it was written, and the comparison it wanted is re-pointed to
+  Aksan 2002.**
+
+**(v) Bratton is the original text, as the instruction predicted.** Copyright page:
+"© 2015 Massachusetts Institute of Technology", ISBN 978-0-262-02957-5, printing line
+"10 9 8 7 6 5 4 3 2 1" — first printing. **The ch12 §IV and ch02 pins live here; the
+tenth-anniversary 2026 edition row stays OPEN for "Hemispherical Stacks".**
+
+**(vi) Two further edition notes.** **Hicks** is the **2013 Routledge reissue** of the
+1995 Longman text ("First published 1995 by Longman Group Limited / Published 2013 by
+Routledge"). **Ross** is the **University of California** edition of 1974, not the
+Eyre Methuen London issue of the same year; the paginations have not been collated.
+**Vale** is the **University of Georgia** issue, not the London Duckworth one. All
+three are recorded in the entries.
+
+**(vii) The OCR prediction was wrong, and in the project's favour.** The instruction
+expected "Tierney and Ross" to need OCR. **Both have usable text layers. The only
+image-only file is PARKER**, `pdffonts` returning no font rows at all; it was OCR'd
+page-at-a-time with `pdftoppm -r 200 -gray -png` into `tesseract -l eng`, the route
+established in run A after `ocrmypdf` exhausted the disk.
+
+**(viii) Aksan's EPUB carries printed-page anchors**, 608 of them to printed p. 599,
+exactly as Mallett's and Oman's did in run A. **The instruction's "EPUB — no printed
+page; re-pin at the printed edition before press" precaution is not needed and is not
+applied.**
+
+### Offsets, each verified rather than assumed
+
+**Parker − 22** (consecutive run, PDF 24→2, 26→4, 30→8); **Bratton − 19**
+(consecutive run, PDF 61→42 through 71→52; even PDF pages carry the running head
+only); **Allmand − 16**; **Hicks − 13** (241 pages corroborating); **McKelvie − 13**
+(249 corroborating); **Ross − 18** (consecutive run, PDF 120→102 through 130→112);
+**Stern − 15**; **Tierney − 12** (239 corroborating); **Vale − 14**; **Watts − 1**;
+**Zmora − 14**, *the printed number sitting in the page FOOT, not the head*.
+
+**Three caution notes recorded at the sidecar heads.** **Ross's** running-head
+numerals are mangled — "I06" for 106, "io8" for 108, "no" for 110 — so a pin is
+confirmed from the offset and its neighbours and never from a single head, and the
+plate pages (PDF 131–133) are gibberish. **Vale's** mid-book plate section is rotated
+and its OCR unusable, so no plate caption may be quoted from the sidecar. **Parker's**
+OCR is clean in the body.
+
+### 0.3 — Extraction
+
+All twelve into `corpus/retrieved/source-library/text-2026-12-30-b/` (gitignored):
+ten by `pdftotext`, one by EPUB unzip and the local stripper preserving page anchors,
+one (Parker) by page-at-a-time OCR. **The offset rule and the edition cautions are
+written at the head of each sidecar**, so that a pin cannot be taken from any of these
+files without meeting the caution first.
