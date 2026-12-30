@@ -1925,3 +1925,81 @@ flipped as Aksan 2007a, *Ottoman Wars 1700–1870*, IN REPO**).
     Pullan; Wolfe; Kantorowicz; Mallett & Hale; Strayer & Munro p. 115; the 1439
     ordonnance text; the Public Weal witness; the Veritas 2020 Scott repagination** —
     ALL OPEN AND UNCHANGED by intake B.
+
+## Arrivals of 30 December 2026 (C) — third intake run of the day, STEP 0
+
+*Executed against research/claude-code-instruction-source-intake-2026-12-30-c.md, after
+run B's report was committed (db735ec). Twelve files with modification times
+07:52–07:55 UTC (02:52–02:55 local) on 30 December — after run B's instruction (72a8979,
+06:51 UTC) and unrecorded by it. Twelve were expected and twelve were found; nothing
+unexpected, nothing missing.*
+
+### The twelve files, classed (0.1)
+
+| # | File | What it is (from its own title page) | Class | Row |
+|---|---|---|---|---|
+| 1 | `Berman-Law-and-Revolution.pdf` | Berman, *Law and Revolution: The Formation of the Western Legal Tradition* (Harvard, 1983) — **volume I** | (a) on ledger, arrived | row 90 → **IN REPO 2026-12-30 (C)** |
+| 2 | `Blickle-Revolution-of-1525.pdf` | Blickle, *The Revolution of 1525*, **trans. Thomas A. Brady, Jr., and H. C. Erik Midelfort (Johns Hopkins, 1981), from the 2nd revised and enlarged German edn (1981)** | (a) | row 73, Blickle limb → **IN REPO (C)**; Scott & Scribner limb already in |
+| 3 | `Castor-Blood-and-Roses.epub` | Castor, *Blood and Roses* (Faber, 2004) — EPUB, **no printed-page anchors** | (a) | row 87 → **IN REPO (C), pin by chapter** |
+| 4 | `Brunner-Land-and-Lordship.pdf` | Brunner, *Land and Lordship*, **Kaminsky–Melton translation of the 4th revised edn (Penn, 1992)** — as the instruction expected | (a) | row 68 Brunner limb and row 89 Brunner limb → **IN REPO (C)** |
+| 5 | `Johnson-Law-in-Common.epub` | Johnson, *Law in Common* (OUP, 2020) — EPUB **built from OUP's final corrected proofs; page numbers survive and are converted to printed-page markers (proof pagination, caveat recorded)** | (a) | row 91 → **IN REPO (C)** |
+| 6 | `Caferro-John-Hawkwood.pdf` | Caferro, *John Hawkwood* (Johns Hopkins, 2006) | (a) | row 69 → **IN REPO (C)** |
+| 7 | `Jansen-Peace-and-Penance-Late-Medieval-Italy.pdf` | Jansen, *Peace and Penance in Late Medieval Italy* (Princeton, 2018) | (a) | row 88 Jansen limb → **IN REPO (C)**; Dean already in |
+| 8 | `Kendall-Louis-XI-Universal-Spider.pdf` | Kendall, *Louis XI: the universal spider* (Allen & Unwin, London, 1971) — IA scan | (a) | row 103 Kendall limb → **IN REPO (C)**; Favier OPEN |
+| 9 | `Najemy-History-of-Florence-1200-1575.pdf` | Najemy, *A History of Florence 1200–1575* (Blackwell, 2006) | (a) | row 72 → **IN REPO (C)** |
+| 10 | `Mallett-Hale-Military-Organization-16pp-EXCERPT.pdf` | Mallett & Hale, *The Military Organization of a Renaissance State* (Cambridge, 1984) — **SIXTEEN PAGES, ALL OF THEM THE BOOK'S INDEX. No running text.** | (c) PARTIAL — and a different kind of partial from the instruction's expectation | row 70 → **PARTIAL (index only); OPEN for the whole text** |
+| 11 | `Wight-Systems-of-States.pdf` | Wight, *Systems of States*, ed. Hedley Bull (Leicester UP / LSE, 1977) — IA scan | (a) | row 48 → **IN REPO (C)** |
+| 12 | `Ullmann-Growth-of-Papal-Government.pdf` | Ullmann, *The Growth of Papal Government in the Middle Ages* — **3rd edn (Methuen, 1970), Routledge Library Editions reprint 2010**; 1st 1955, 2nd 1962 (text unchanged + Appendix B), corrections 1965 | (a) | row 31 → **IN REPO (C)**, edition recorded |
+
+### 0.2 — Identification findings that change what the run can do
+
+1. **The Mallett & Hale "excerpt" is the index.** Every one of its sixteen pages is headed
+   "Index". It verifies no claim and no quotation; it can tell the project only *where* in
+   the book a topic is treated (e.g. "army administration, 3, 4-5, 23, 28, 42-3, 52-3,
+   101-51, 186, 248-83"; "condotte, 17-18, 22, 23, 24-5, 29, 31, 32, 40, 101, 114-16, 133,
+   136, 138, 259, 300, 304"; "inspections (mostre), 63, 68, 81, 105-6, 108, 109-10,
+   117-23, 124"). **STEP 1 item 9 becomes a map of what to retrieve, not a verification.**
+2. **Johnson is citable to the page, with a caveat.** The EPUB was made from OUP's
+   "CORRECTED AUTOPAGE PROOFS – FINAL, 27/11/2019"; the proof header at every page break
+   carries the page number, converted to `[PRINTED p. N]` (274 captured, pp. 1–309; 22
+   front-matter breaks uncaptured; seven chapter-opening pages re-set from the chapter
+   number). Final-proof pagination normally equals the published book's; **every pin is
+   marked "proof pagination — confirm against the printed book before press".** The
+   instruction's "EPUB — no printed page" precaution is therefore applied in this
+   weaker form.
+3. **Castor has no page anchors** (calibre page-breaks only). Pinned by chapter title and
+   nearest dated event; every pin marked "EPUB — no printed page; re-pin before press".
+4. **Berman is a reflowed text, not a scan**: PDF page ≠ printed page, but the printed
+   page breaks survive as inline markers (647, pp. 1–674), converted to `[PRINTED p. N]`.
+   Pin by marker only.
+5. **No OCR was needed.** The instruction expected Brunner and Ullmann to be image-only;
+   both carry text layers (Brunner's clean, with a watermark line at page feet; Ullmann's
+   moderate — 'I I22' for 1122, 'so/us' for solus — every quotation checked against
+   sense). Kendall and Wight are Internet Archive scans with IA's OCR layer, good. Blickle
+   is an ABBYY layer, good, **but the title page is image-only — the translators' names
+   were recovered by OCR of PDF 3 (tesseract).**
+6. **Editions as the instruction asked**: Blickle is Brady & Midelfort's translation of
+   the *second* German edition; Brunner is Kaminsky–Melton from the fourth revised
+   edition (the 1965 printing); Ullmann is the third edition's text; Berman is volume I.
+
+### Offsets, each verified at two or three pages rather than assumed
+
+Berman — inline markers (no offset); Blickle **− 26** (124/150, 174/200); Brunner **− 65**
+(85/150, 135/200, 235/300); Caferro **− 21** (79/100, 179/200, 279/300); Jansen **− 23**
+(77/100, 177/200, 227/250); Kendall **− 8** (143/151, 192/200, 288/300); Najemy **− 14**
+(86/100, 186/200, 286/300); Wight **− 10** (140/150, 190/200); Ullmann **− 26** (124/150,
+174/200, 274/300); Johnson — proof-page markers; Castor — none; Mallett & Hale — none
+(index). Each rule is written at the head of its sidecar.
+
+### 0.3 — Extraction
+
+All twelve into `corpus/retrieved/source-library/text-2026-12-30-c/` (gitignored): ten by
+`pdftotext -layout`; two by EPUB unzip and the local stripper (Castor by file order, its
+spine idrefs not matching the manifest; Johnson in spine order with the proof headers
+parsed). Headers carry identification, edition, offset rule and text-quality notes.
+
+**STEP 1 follows in the instructed order, five works per session: session 1 — Ullmann,
+Berman, Johnson, Brunner, Blickle; session 2 — Najemy, Caferro, Jansen, Mallett & Hale
+(index), Kendall; session 3 — Castor, Wight.** Assessments into
+`research/assessments-2026-12-30-c/`. Manuscript confirmed unchanged before STEP 1:
+123,801 words, 295 endnotes, 156 flags (assemble run this session).
