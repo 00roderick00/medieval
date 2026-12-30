@@ -2060,3 +2060,42 @@ Kendall's, RE-SOURCE OR CUT**; spider is Molinet's (p. 270 n.); "good luck and m
 (p. 351) is the dynastic-accident reading. **No spine ruling touched in session 2.**
 
 **Session 3 next: Castor, Wight.**
+
+### Intake C — STEP 1, session 3 complete (Castor, Wight) — STEP 1 CLOSED, 12/12
+
+Assessments in `research/assessments-2026-12-30-c/` (commits d06df06, 01f2474). Findings
+STEP 2 must carry: **Castor** — T3, EPUB, pins by chapter only; the ch08 §§I–II sequence
+confirmed in every checked particular (Gresham Tuesday 28 January 1449, "a household of
+twelve", the thousand discounted as a petitioner's figure, ch. THREE; Suffolk impeached 7
+Feb and taken 30 April 1450, ch. THREE; the oyer and terminer at Norwich 17 Sept 1450, Lynn
+13 Jan 1451, Walsingham in the spring, ch. FOUR; Sheriff Jermyn's words to Osbern 27 May 1451,
+ch. FOUR; Fastolf d. Saturday 3 Nov 1459, ch. SEVEN; Caister: about thirty men, twenty guns,
+Daubeney killed c. 9 Sept, terms 26 Sept 1469, "almost five weeks", ch. TEN). **Moleyns was
+acquitted at Walsingham on his oath** ("sworn on a book"), so the draft's "probably acquitted"
+can firm at T3; **the Gresham failure was a royal letter to the sheriff to pack the panel
+("writing from the King that he shall make such a panel to acquit the Lord Moleyns"), not a
+pardon** — the draft's "It was the king's pardon" clause wants reconciling with its own
+"enlisted" sentence, CLOSABLE AT RENOVATION; the 3,000 is Worcester's, not strictly "a Paston
+number" (ch. TEN n. 1, discounted to two or three hundred); the recovery of Gresham is later
+and quieter than a consequence of May 1450 (John still weighing re-entry in Jan 1451) — the
+draft's hedge stands and wants "eventually". **Wight** — T2; "the state is an episode" is
+**not Wight's**: his bounded phase is the **states-system** ("the centuries of international
+anarchy which we call a states-system", p. 27; "Most states-systems have ended in a universal
+empire", p. 43), dated from Constance ("the dividing line", p. 131), "manifest in the
+fifteenth" century (p. 151), Westphalia "comes of age" (p. 152) — the ch01 §VI sentence is
+CLOSABLE AT RENOVATION with the states-system/state distinction made; the medieval order is
+"a uniquely complicated dualistic or double-headed suzerain state-system" (p. 29) with six
+**ranked** characteristics (pp. 26–29) — the history behind Bull ch. 10's "overlapping
+authority", and CLAUDE.md §1 claim 1 before the book made it; the **secondary states-system**
+(p. 25) is the category the book's bloc end-state will be seen to use — the book's inference,
+flagged; Wight's own terminus (universal empire, pp. 43–44) differs from the book's and is a
+rival, not support; 1495 Ewige Landfriede p. 150 (ch03/ch08 beside Brunner). Appendix A §I
+lineage entry drafted in the assessment. **No spine ruling touched in session 3.**
+
+**STEP 1 totals across three sessions (12 works):** spine/CLAUDE.md §1–2 touches — **one**
+(Berman's rival religious-legal mechanism, ch08; stopped). RE-SOURCE OR CUT — Johnson's
+"thousand law-courts" quotation (blog post, not book); Blickle's two 1525-outcome sentences
+(ch07); Najemy's "fourteen thousand / two hundred" (ch07); Caferro's Castagnaro date (ch04);
+Kendall's "day before he died" (ch10). PARTIAL — Mallett & Hale (index only; text OPEN).
+**STEP 2 next, in the instruction's order: ch08, ch07, ch04, ch02, ch10, ch03, ch01,
+appendix-a.**
