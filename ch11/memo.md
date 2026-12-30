@@ -2315,3 +2315,85 @@ changed only where the settlement's COMPLETION is meant; instances inside
 footer Revisions entries are left, being records of what changed. The
 change in this chapter is recorded in the report
 research/phase6-renovation-report-2026-09-29.md under "Part D".
+
+---
+
+### (2026-12-30 — Anderson, *Lineages of the Absolutist State*; Stasavage, *States of Credit* (paginated); Vaughan, *Charles the Bold*; Chastellain t4–t5. Read; intake. PENDING HUMAN REVIEW.)
+
+Assessments in research/assessments-2026-12-30/; pins in sources.md under "Intake
+of 30 December 2026". Nothing in draft.md is touched.
+
+**(a) CONFIRMS.** Nothing in this chapter is confirmed outright by the arrivals;
+what they supply is the aristocratic correlate of §II's two-stage English shape,
+which the chapter asserts institutionally and does not yet evidence socially.
+
+**(b) CORRECTS.** Nothing. **Recorded as a nil finding.**
+
+**(c) ADDS — proposals only, no draft text.**
+- **§II: the armed intermediaries disarmed themselves, early, and by a route the
+  chapter does not describe.** Anderson printed p. 125 — "In the isolationist
+  context of the island kingdom, therefore, there was an exceptionally early
+  demilitarization of the noble class itself. **In 1500, every English peer bore
+  arms; by Elizabeth's time, it has been calculated, only half the aristocracy had
+  any f[ighting experience]**", the reason being a nobility "reluctant… to submit to
+  the massive build-up of royal power at home that was the logical consequence of a
+  large standing army". **Spine §8(i) Decision 8 reads England as fisc without
+  permanence, the 1530s as the turn and standing taxation at the 1690s; this is
+  CLAUDE.md §2's last link occurring in England by abstention rather than by
+  subordination, which is a third route the chapter should at least name. One
+  sentence, with the figure marked as Anderson's reported calculation.**
+- **§II: the standing army that was on the table in 1536–7 and refused.** Anderson
+  printed p. 121 and n. 11 — the draft scheme "prepared in 1536–7 and found in the
+  files of Cromwell's office", with a juridically privileged peerage, and
+  "**neither was acceptable to a Parliament which welcomed State control of the
+  Church and a royal peace in the countryside, but was aware of the logic of
+  professional troops**". **§II's "fisc without permanence" gains its missing limb:
+  the 1530s settlement had a standing army on the table and Parliament took the
+  dissolution while refusing the army. That is the two-stage shape explained rather
+  than described.**
+- **§III: the number that makes Decision 15 concrete.** Stasavage pp. 147–48 — the
+  Consejo de Hacienda with "a staff of only 150 people in a country with a
+  population of several millions", "obliged to rely heavily on local authorities for
+  tax collection", against a *comisión de millones* of four *procuradores* with
+  "substantial powers in terms of auditing". **The chapter states that Castile
+  subordinated the armed intermediaries and not the fiscal ones; 150 officials is
+  why it could not have done otherwise.**
+- **§VII or appendix-b: Sweden as a comparator.** Anderson p. 183 — copper and iron
+  as "the indispensable materials for its arms industry", "Bronze-cast cannon were
+  the decisive artillery arm in this epoch", and De Geer's arrival in the 1620s
+  giving Sweden "one of the largest armaments complexes in Europe". **The apparatus
+  as a supply chain rather than a weapon, which is ch10 §VI's point arriving in a
+  second polity.**
+- **One footnote: diplomacy as the Renaissance state's "indelible birth-mark"**,
+  institutionalised at the Peace of Lodi and adopted across Europe in the sixteenth
+  century, with Ermolao Barbaro's definition of an ambassador's first duty
+  (Anderson pp. 37–38).
+
+**(d) CONTRADICTS — one, and it is entered at full strength in ch10/critiques.md
+as Objection 14 and cross-referenced here because it bears on this chapter as
+directly as on that one.** Anderson printed p. 18: absolutism was "a redeployed and
+recharged apparatus of feudal domination… **the new political carapace of a
+threatened nobility**", and the nobility "**was never dislodged from its command of
+political power**"; printed p. 19: "Diluted at village level, it became
+concentrated at 'national' level". **For this chapter the objection lands on §III
+and §VII: if the New Monarchies were the instrument of the class they are said to
+have subordinated, then what the chapter calls consolidation is relocation.** The
+answer is the one given at ch10/critiques.md — the claim is about capability and not
+about personnel; a nobility commanding the state's coercion is not a nobility
+commanding its own; and Anderson concedes the form while contesting the
+beneficiary. **The residue is the same and is sharper here, because this is the
+chapter about the men who staffed the new monarchies.**
+**SPINE RULINGS REACHED, AND STOPPED THERE: CLAUDE.md §2 and its 29 September
+gloss; spine §8(i) Decisions 14 and 15; spine §8(g)(3) on absorption by alliance.
+Roderick's.**
+
+**(e) Procedural.** **§VII's [GAP — Part B: Chastellain t. III, the Alençon
+judgment] is untouched**: the new tomes are 1461–70. And **none of this chapter's
+Chastellain citations falls in that span, so nothing required verification.** An
+upgrade is available at the renovation — tome 5 carries the Liège material in
+quantity and could make Liège 1468 a T1 anchor in the Burgundian voice.
+
+---
+
+STATUS: PENDING HUMAN REVIEW (December intake, 2026-12-30); earlier entries as
+recorded above.

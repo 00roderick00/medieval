@@ -1446,3 +1446,78 @@ pagination) and Chastellain (OCR).*
   still in this chapter's draft whose source is **not in the corpus** are
   listed at memo Revisions 22 as REVIFY-OR-CUT. None was hardened,
   re-pinned or extended this pass.
+
+---
+
+## Intake of 30 December 2026 — new entries (see research/assessments-2026-12-30/)
+
+- **Anderson 1974 — Perry Anderson, *Lineages of the Absolutist State* (NLB,
+  1974).** `corpus/retrieved/Anderson - Lineages of the Absolutist State
+  (1974).pdf`; **printed = PDF, offset ZERO**, verified at printed 37, 100, 400.
+  **T2.** USED FOR §II and for critiques.md:
+  - **The early English demilitarisation of the nobility, printed p. 125** — the
+    English nobility "was reluctant — like any nobility at a comparable stage of its
+    evolution — to submit to the massive build-up of royal power at home that was
+    the logical consequence of a large standing army. In the isolationist context of
+    the island kingdom, therefore, there was an **exceptionally early
+    demilitarization of the noble class itself. In 1500, every English peer bore
+    arms; by Elizabeth's time, it has been calculated, only half the aristocracy had
+    any f[ighting experience]**." **The "half the aristocracy" figure is reported by
+    Anderson as a calculation and is to be cited as such.**
+  - **Cromwell's standing army, refused, printed p. 121 and n. 11** — "Plans were
+    also mooted at this time for a standing army and a juridically privileged
+    peerage — two measures which, **if implemented, would have altered the whole
+    course of 16th and 17th century English history**. In fact, neither was
+    acceptable to a Parliament which welcomed State control of the Church and a royal
+    peace in the countryside, but was aware of the logic of professional troops", the
+    draft scheme "prepared in 1536–7 and found in the files of Cromwell's office"
+    (citing L. Stone, "The Political Programme of Thomas Cromwell", *BIHR* XXIV,
+    1951).
+  - **The new military apparatus, printed p. 123** — "The creation of the
+    *compagnies d'ordonnance* and the *tercios*, the utilization of mercenary
+    infantry and field artillery, all led to a new type of royal military apparatus —
+    far larger and more costly than anything known in the mediaeval period. The
+    build-up of their troop-strengths was an indispensable condition of survival for
+    the Renaissance monarchies on the mainland."
+  - **Sweden's armaments complex, printed p. 183** — copper and iron as "the
+    indispensable materials for its arms industry. **Bronze-cast cannon were the
+    decisive artillery arm in this epoch**, while all other types of weaponry demanded
+    high-grade iron. With the arrival of the legendary Walloon entrepreneur Louis De
+    Geer in the 1620's, Sweden soon possessed one of the largest armaments complexes
+    in Europe."
+  - **Diplomacy as the Renaissance state's birth-mark, printed pp. 37–38** —
+    "inaugurated in the miniature area of Italy in the 15th century, institutionalized
+    there with the Peace of Lodi, and adopted in Spain, France, England, Germany and
+    throughout Europe in the 16th century", with Ermolao Barbaro quoted as its
+    "inaugural theorist": "The first duty of an ambassador is exactly the same as that
+    of any other servant of a government, that is, to do, say, advise and think
+    whatever may best serve the preservation and aggrandizement of his own state."
+  - **FOR CRITIQUES: the steelman at printed pp. 18–19 and 87.** Entered in full at
+    ch10/critiques.md Objection 14 and cross-referenced here.
+  - **CITATION CAUTION: p. 87 reads "the taille royale of 1439, which became the
+    regular taille des gens d'armes in the 1440's" — the permanent-taille tradition
+    Major destroyed and spine §8(i) Decision 12 retired. Anderson carries a
+    superseded chronology and may never be cited for the 1439 date without that
+    correction.**
+
+- **Stasavage 2011 (paginated copy) — printed = PDF − 15.** **T2.** USED FOR §III,
+  one footnote, and it makes Decision 15's distinction concrete: **printed pp.
+  147–48** — the *millones*, first voted 1590, with the cities retaining "the sole
+  authority to administer the tax as they saw fit" and a *comisión de millones* of
+  four *procuradores* with "substantial powers in terms of auditing"; and the royal
+  Council of Finance, **"an institution with a staff of only 150 people in a country
+  with a population of several millions"**, "obliged to rely heavily on local
+  authorities for tax collection" (citing José Ucendo 2001). **Spine §8(i) Decision
+  15 states that Castile subordinated the armed intermediaries and not the fiscal
+  ones; 150 officials is the number that makes the distinction concrete.**
+
+### Flags this intake touches (marked here; NOT edited in draft.md)
+
+- **§VII, [GAP — Part B: Chastellain t. III, the Alençon judgment] — UNTOUCHED by
+  this intake.** Chastellain tomes 4 and 5 cover 1461–70 and do not reach it.
+- **NOTE on the Chastellain arrivals, for the record:** none of this chapter's
+  Chastellain citations falls in 1461–70, so nothing here required verification
+  against the new tomes. **An upgrade is nevertheless available at the renovation:
+  tome 5 carries the Liège material in quantity (128 occurrences against tome 4's
+  43), so Liège 1468 — which ch10 §VI takes from Vaughan at T2 — could become a T1
+  anchor in the contemporary Burgundian voice.**
