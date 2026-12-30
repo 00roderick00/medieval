@@ -2254,3 +2254,96 @@ now uses and the three changes to the record.*
 - **NEW, for Roderick rather than the renovation:** whether the book adopts the
   parabola as a figure alongside its own pendulum is a voice question governed by
   §8(g)(6) and the one-metaphor rule. **Flagged, not proposed.**
+
+## Intake B of 30 December 2026 — new entries (see research/assessments-2026-12-30-b/)
+
+- **Bratton 2015 — Benjamin H. Bratton, *The Stack: On Software and Sovereignty* (MIT
+  Press, 2015) — THE PRINT-PAGINATED COPY.** `corpus/retrieved/Bratton - The Stack
+  (2015).pdf`, 517 PDF pages. **NO SINGLE OFFSET: PDF 1–91 = printed − 19; PDF 92–306 =
+  − 17; PDF 308–517 = − 15; printed pp. 73–74 and 290–292 are absent (PDF 307 blank).
+  Every pin below is a printed page confirmed from the page itself.** **T2.** Read:
+  Introduction, the Cloud Layer (chs. 20–27), the Conclusion, and every passage the
+  drafts pin. **This supersedes memo Revisions 12's "nothing in the repo shows true
+  printed page images"; the concordance note in this file's September entry is
+  discharged. The 2026 edition row stays OPEN — "Hemispherical Stacks" (§IV) is cited
+  from the 2026 text and is not in this book.**
+  - **§IV's four pins, re-set — ALL MATCH**: "not another prophecy of the declining state
+    withering away" — **pp. 11 AND 114**, the sentence occurring twice (Introduction, Cloud
+    Layer), continuations differing; "interlacing and folding up in new ways" — **p. 121**,
+    verbatim; "sometimes absorbing them as their own new norms" — **p. 115** (the draft's
+    "[its]" singularises his "states… their"; the bracket is honest); the tax-flows sentence
+    — **p. 142**, with one precision: Bratton opens "**In one sense,** the practical locus
+    of governmental control is…", which the draft drops; restore or mark the ellipsis.
+  - **The refusal, at the page**: "The Stack suggests no teleology or necessary outcome,
+    and the specter of Cloud feudalism becoming the normal twenty-first-century
+    macroeconomics is a real possibility, **but the state pushback against today's version
+    of planetary-scale computation should not be seen as extrinsic, or even contradictory,
+    to the logics of Stack geopolitics**" (**p. 143**); "As Cloud platforms absorb state
+    functions and states realize Cloud platform topologies and methods, The Stack does not
+    necessarily privilege either in favor of the other" (**p. 316**); "It is not at all
+    clear whether, in the long run, Cloud platforms will overwhelm state control on such
+    flows, or whether states will continue to evolve into Cloud platforms absorbing the
+    displace[d]…" (**p. 327**). **p. 327 is the cleanest pin for "the space this book's
+    wager fills"; p. 143 is the sentence §IV should add — Bratton himself denies that state
+    reassertion is a reaction from outside the stack, which is the book's position.**
+  - **The bloc scenario at the printed page, p. 316**: "antagonistic fiefdoms and
+    empires"; a Chinese "state services apparatus… part of a transnational bloc…
+    programmed to prevent interoperation with the EU platform" — the closest the 2015 text
+    comes to the hemispheres of 2026 (Revisions 12's e-book pin, now printed).
+  - **The six layers, p. 66**: Earth, Cloud, City, Address, Interface, User — a
+    *descriptive* anatomy; **the Address layer (universal resolvable identifiers) is the
+    closest single Bratton concept to the book's legibility stack and is not yet in the
+    manuscript.**
+  - **"Cloud polis", pp. 109, 115**: "the delamination of normative Westphalian state
+    sovereignty from its referent territory"; platforms taking on "public cartography,
+    legal identity, currency" (p. 109); the Sino-Google conflict as "a cognitive
+    capitalist proto-polis predicated on universal information rationalization" against
+    "a geographically circumscribed central command" (p. 115) — ch02's universalism
+    diagnosis in his vocabulary; an ally.
+  - **The council misdescribed him; the drafts have him right** (pp. 11, 114, 143, 316).
+
+- **Stern 2011 — Philip J. Stern, *The Company-State: Corporate Sovereignty and the Early
+  Modern Foundations of the British Empire in India* (Oxford, 2011).**
+  `corpus/retrieved/Stern - The Company-State (2011).pdf`; **printed = PDF − 15.** **T2.**
+  Read: Introduction, chs. 1, 7, Conclusion (master entry at ch03/sources.md, intake B).
+  USED FOR **§V's ledger and the wager's platform condition**:
+  - **"Chartered-company forms were invented where the crown wanted capacity it could
+    licence but not run" — AT THE PAGE, p. 22**: Bombay, 1660s — a Crown governor and
+    garrison took possession, but "state officials almost immediately sought to unload the
+    island. The Crown had little experience governing in India and at such a distance" —
+    and it went to the Company.
+  - **The ledger's list from the other side, p. 213**: the nation-state "triumphing over
+    its rivals… from the East India Company to… municipal corporations, monasteries, even
+    the church" — **CLAUDE.md §2's chain stated by the historian of the corporation as the
+    summary of modern state formation.**
+  - **The charter as the off-switch, 1693, p. 151**: "The Company paid its taxes a day
+    late. This technically violated the terms of its charter and rendered it forfeit"; the
+    king had a legal opinion that he could dissolve the charter on three years' notice.
+    **For wager condition 3: the chartered intermediary never escaped the state's
+    instruments; the question from 1689 was only whether Crown or Parliament held them
+    ("Auspicio Regis et Senatus Angliae", ch. 7's title).**
+  - **The tempo and the tribute, p. 209**: £400,000 a year from 1767 — the intermediary
+    paying the state for its sovereignty; subordination by statute 1773–1858, "in the wake
+    of the Indian Rebellion of 1857–58". **A century from Plassey to 1858: the caution
+    §V should carry beside the precedent.** And p. 213: the Company's fall "was inseparable
+    from… the alliance of capital and the state that came **after, not before**, the
+    financial revolution."
+  - **Correction carried from ch03**: "a state within a state" is Wilson's (Sharman
+    n. 13), not Stern's; Stern's own formula is "a form of government, a corporation, a
+    jurisdiction" (p. viii). With Aksan 2007: 239 (intake B) — the Company's army 90,000
+    (1793) → 230,000 (1820) — for the same paragraph.
+
+### Flags and pins this intake touches (marked here; NOT edited in draft.md)
+
+- **§IV, "[scan pp. 22, 150, 145 — every Bratton pin in this chapter to be re-set against
+  the printed edition before assembly]" — CLOSABLE AT RENOVATION**: pp. 11/114, 121, 115.
+- **§IV, "[scan pp. 164–65]" — CLOSABLE AT RENOVATION**: p. 142, with "In one sense"
+  restored or an ellipsis marked.
+- **§IV, "he will not say which absorbs which" — PINNABLE**: pp. 121, 143, 316, 327; and
+  p. 143's "not… extrinsic" PROPOSED as an addition (memo).
+- **§V's ledger sentence on chartered forms — CONFIRMED at the page** (Stern p. 22); the
+  tempo caution PROPOSED (p. 209).
+- **memo Revisions 12's acquisition note and this file's concordance note — SUPERSEDED**;
+  the 2026 edition row OPEN; ch11 §VII's duplication of §IV's Bratton material recorded
+  (renovation: ch12 carries, ch11 refers).
+- **RETRIEVAL**: Bratton 2015 CLOSED; Bratton 2026 OPEN; Stern CLOSED.

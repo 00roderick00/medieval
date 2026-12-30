@@ -1522,3 +1522,29 @@ STATUS (Revisions 21): PENDING HUMAN REVIEW.
       remains ch10's critiques' to carry.
 
 STATUS (Revisions 22): PENDING HUMAN REVIEW.
+
+## Revisions (2026-12-30 — intake B, PENDING HUMAN REVIEW)
+
+23. **Objection 2 (the platforms escape — forum migration, the wager's condition 3) —
+    the historical control arrives, and it cuts both ways.** Stern, *The Company-State*
+    (2011): the chartered intermediary's existence was revocable at law from 1693 (p. 151,
+    the taxes "a day late"); its subordination was fiscal first (£400,000 a year from
+    1767, p. 209), then statutory over eighty-five years (1773–1858). **For the chapter:
+    the precedent is absorption, not escape. Against the chapter: the tempo — a century
+    from Plassey — is slower than any date in Appendix C, and the state subordinated the
+    Company only after it had done the conquering and only once the "alliance of capital
+    and the state that came after, not before, the financial revolution" (p. 213) existed
+    to do it.** The objection's steelman gains a clause: the platform may be absorbed and
+    the book's dates still fail. The chapter's answer should concede the tempo and hold
+    the direction. No spine ruling reached.
+24. **Objection 1 (Bratton's refusal as the better epistemic position) — re-pinned and
+    sharpened.** The refusal at pp. 121, 143, 316, 327 is now at the printed page; and
+    p. 143 supplies the chapter's best reply in his own words: state pushback is "not…
+    extrinsic, or even contradictory, to the logics of Stack geopolitics". **If the
+    pushback is intrinsic to the stack, the question which absorbs which is a question
+    about the stack's own economics — which is where the book's price-of-force answer
+    lives.** The disagreement is narrowed to one variable, not dissolved; Bratton still
+    declines it. (c).
+25. **A housekeeping correction.** Revisions 12's acquisition note ("nothing in the repo
+    shows true printed page images") is superseded by the print-paginated copy; offsets
+    at sources.md. The 2026 edition remains wanted for "Hemispherical Stacks".

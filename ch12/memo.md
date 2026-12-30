@@ -3772,3 +3772,57 @@ research/phase6-renovation-report-2026-09-29.md under "Part D".
 STATUS: Revisions 33 PENDING HUMAN REVIEW (December intake, 2026-12-30);
 Revisions 32 PENDING HUMAN REVIEW (Phase 6 renovation, 2026-09-29); earlier
 entries as recorded above.
+
+34. **(2026-12-30 — Bratton, *The Stack* (the print-paginated copy); Stern, *The
+    Company-State*; with Aksan 2007 for one figure. Read; intake B. PENDING HUMAN
+    REVIEW.)** Assessments in research/assessments-2026-12-30-b/; pins and offsets in
+    sources.md under "Intake B of 30 December 2026". Nothing in draft.md is touched.
+    - **CONFIRMS (T2).** (i) **Every Bratton pin in §IV, at the printed page**: pp. 11
+      and 114 ("not another prophecy"), 121 ("interlacing and folding up"), 115
+      ("absorbing them as their own new norms"), 142 (the tax-flows sentence). (ii) **The
+      drafts' reading of Bratton against the Model Council Synthesis** — the state
+      redefined, not dissolved; the outcome undecided — unambiguous four times over
+      (pp. 11, 114, 143, 316). The council misdescribed him; Revisions 5 and 12 had him
+      right. (iii) **§V's "chartered-company forms were invented where the crown wanted
+      capacity it could licence but not run"** — Stern p. 22, Bombay unloaded to the
+      Company within years of its acquisition; and the ledger's list (monastic wealth,
+      franchise jurisdictions, chartered forms) is Stern's own summary of state formation
+      from the other side (p. 213).
+    - **CORRECTS.** (i) **Revisions 12's "nothing in the repo shows true printed page
+      images" is superseded**: the print-paginated copy is in; the offsets are three, not
+      one (sources.md). (ii) **One textual precision at p. 142**: Bratton's sentence opens
+      "In one sense, the practical locus…"; the draft drops the qualifier. Restore or mark.
+      (iii) **The "[its]" bracket at p. 115** is honest and may stand. (iv) **Nothing in
+      the draft's argument is contradicted.**
+    - **ADDS — proposals only.** (i) **p. 143 beside the refusal**: "the state pushback
+      against today's version of planetary-scale computation should not be seen as
+      extrinsic, or even contradictory, to the logics of Stack geopolitics" — **Bratton
+      himself denies that state reassertion comes from outside the stack, which is the
+      book's position: the mechanism runs through the stack, not against it.** (ii)
+      **p. 327 as the single pin for "the space this book's wager fills"**: "It is not at
+      all clear whether, in the long run, Cloud platforms will overwhelm state control on
+      such flows, or whether states will continue to evolve into Cloud platforms". (iii)
+      **p. 316's "antagonistic fiefdoms and empires"** — the 2015 bloc scenario at the
+      printed page, for the sentence before "Hemispherical Stacks". (iv) **The Address
+      layer (p. 66)** as the nearest Bratton concept to the legibility stack — not yet in
+      the manuscript; a clause in §IV would name the correspondence and refuse the
+      borrowing. (v) **For §V and wager condition 3, Stern's tempo**: the charter
+      forfeitable at law from 1693 (p. 151); tribute from 1767 and statute 1773–1858
+      (p. 209); the fall "after, not before, the financial revolution" (p. 213). **The
+      historical control for the platform condition is absorption, not escape — slowly,
+      over a century, and only after the intermediary had done the conquering. The
+      chapter's dated predictions should carry that tempo as a caution.** (vi) Aksan
+      2007: 239 — the Company's army 90,000 → 230,000 (1793–1820) — a T2 figure in repo for
+      the same paragraph, replacing nothing.
+    - **CONTRADICTS.** Nothing. **Bratton's standing tension — he will not say which
+      absorbs which (pp. 121, 143, 316, 327) — is the one the draft names and uses. No
+      spine ruling or CLAUDE.md §1–2 point reached; nil finding for both works.**
+    - **Procedural.** Bratton 2015 CLOSED, 2026 OPEN; Stern CLOSED. The §IV "[scan pp.…]"
+      flags CLOSABLE AT RENOVATION. ch11 §VII duplicates §IV's Bratton material; proposed
+      that ch12 carry and ch11 refer.
+
+---
+
+STATUS: Revisions 34 PENDING HUMAN REVIEW (intake B, 2026-12-30); Revisions 33 PENDING
+HUMAN REVIEW (December intake, 2026-12-30); Revisions 32 PENDING HUMAN REVIEW (Phase 6
+renovation, 2026-09-29); earlier entries as recorded above.
