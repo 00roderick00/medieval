@@ -2265,3 +2265,16 @@ unlisted arrivals; questions taken from their ledger rows).** Assessments into
 ### NEW ROW (0.1, class (c))
 
 | Curry & Hughes (eds.), *Arms, Armies and Fortifications in the Hundred Years War* (Boydell, 1994) | ch06, ch10 (R. D. Smith on artillery myth; Curry on the fifteenth-century English establishment; Kenyon on coastal artillery fortification; Ormrod on the domestic fiscal response); the Introduction's Curry concession is NOT here (Curry 2010: 188) | T2 | **IN REPO 2026-12-30 (D)** — `Curry-Hughes-…-1994.epub`; sidecar `text-2026-12-30-d/Curry-Hughes-1994.txt` |
+
+### Intake D — STEP 1, session 1 complete (30 December 2026)
+
+Five assessments written and committed in `research/assessments-2026-12-30-d/`: **Bonney.md** (0c31922), **Agoston.md** (ba12a4d), **Curry-Hughes.md** (c90e5f9), **Burne.md** (59d4516), **Febvre-Martin.md** (this commit). Every pin opened at the page in the gitignored sidecars; offsets as recorded at STEP 0 (Bonney −11; Ágoston −20 on the OCR'd copy; Curry & Hughes page-per-file; Burne `[p. N]` = 2014 Frontline; Febvre & Martin +1).
+
+Findings that STEP 2 must carry, in one line each:
+- **Bonney** — "fiscal state" is a credit-defined term of art (pp. 14–15); the artillery state is a *tax state* in that vocabulary (register correction, ch06 §VI, ch10, Intro). Henneman 1999 p. 118 still dates continuous taille collection from 1440 after Major — Decision 12's 1451 is the revisionist's date; (b) recorded; **reaches spine §8(i) Decision 12 — stopped**. Tax-not-credit confirmed (Henneman p. 120; Bonney p. 150). Ormrod p. 33 the England counter-case. Comparative revenues c. 1450–1500 assembled (row 106 answered). Consolidated Henneman–Parker–Bonney critiques entry due at ch10.
+- **Ágoston** — ch11 §IV's reversed sequence confirmed in the author's voice (pp. 20, 22–23, 28, 178); artillery payroll Table 2.2 added; Tophane superlative (2014: 101) and "military devolution" (2014: 121–3) are the article's, not the book's; 2014: 109 **RE-CHECK** (book p. 66 less sceptical of guns at 1453); p. 59 Safavid counterfactual states the mechanism's scope condition (walls) — **reaches CLAUDE.md §2 — stopped**; third item to reach §2 (with Hicks, Berman).
+- **Curry & Hughes** — the Curry concession is **not** in this volume; drafts' pin to Curry 2010: 187–88 verified in repo. Smith ch. 9 the T2 evidence audit (p. 153) that grants siege effectiveness by mid-century (p. 157) and dates trunnions/carriages after 1453 (p. 158). Ormrod 1994 p. 94 "loss of political will". Curry p. 60 private fortifications and betrayals. No ruling touched.
+- **Burne** — T3; dates MATCH where he dates them; Honfleur "January 1450" vs draft 18 Feb (Blondel) MISMATCH, draft stands; Cherbourg 11 vs 12 Aug one day; Bordeaux 1453 "10 Oct" vs draft 19 Oct (Escouchy) vs Vale 20 Oct — three dates, RE-CHECK AT PRESS to say what each dates. Nothing in ch06 corrected.
+- **Febvre & Martin** — the 20 million is 30–35k editions × assumed run of 500 (p. 248; n. 343); ch11 §V GAP **CLOSABLE AT RENOVATION**; press 9–20 livres, type the capital (p. 110); continental licensing 1475–1563 (pp. 241–247); Stationers' charters p. 141. No contradiction; spine row (p) confirmed with the type/press refinement.
+
+Session 2 next: Rollo-Koster, Lubkin, Wickham, Brady–Oberman vol. 1, Guéhenno. Session 3: Oman II, la Marche t. IV.
