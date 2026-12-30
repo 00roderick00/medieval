@@ -1575,3 +1575,89 @@ steelmanned for ch10/ch11 critiques.md); Oman (T3, **volume I only**, 378–1278
 record only what a chapter could use, and whether anything in the drafts rests on
 him second-hand); Crouch (STEP 2's verification, not a re-assessment — pp. 6,
 16–17, 21 opened at the complete Polity text).
+
+### STEP 1 session 3 and STEPS 2–3 complete (2026-12-30) — rows flipped, rows still open
+
+| # | Work | Assessment | Headline |
+|---|---|---|---|
+| 11 | **Anderson**, *Lineages of the Absolutist State* | `Anderson.md` | **The ch01 §II [PENDING VERIFICATION] SETTLED in the chapter's favour**: the phrases are his at printed pp. 37–38 and he is NOT quoting Strayer & Munro — the sentence's n. 38 is to Engels. **The hardest objection of the intake, because it accepts the centralisation and denies the subordination** (pp. 18–19, 87). **And p. 87 puts the whole chain in one sentence of 1974, so he joins Finer and Bean on the predecessor list — while carrying the 1439 taille tradition Decision 12 retired.** |
+| 12 | **Oman**, *Art of War*, **vol. I** | `Oman.md` | **VOLUME I (378–1278). Closes nothing and sharpens the want.** By his own Preface p. v the cannon, the Condottieri, the Swiss and the narrative to 1485 are volume II. Cannot verify Bean's Oman II p. 226, Bean's II p. 432, or Howard's ii. 384. Gives a T3 period baseline only (pp. 107, 136–37, 279, 334). |
+| 13 | **Crouch** (verification, not re-assessment) | `Crouch-verification.md` | Six pins: **four MATCH, two re-pinned** (printed pp. 41 and 110, not pamphlet PDF 17 and 34). **The open row's stated purpose is DISCHARGED: the parabola is at printed p. 5**, with his own disclaimer that it is not "a return full circle". ch12's claim to originality against him verified at p. 32. |
+
+**STEP 2 (integration) complete**, in the instructed order — ch10, ch04, ch08, ch12,
+ch03, ch11, ch01, ch06, coda, appendix-a, appendix-c — **plus ch07 as an additional
+unit outside that order**, four arrivals bearing on it and the §V note asking for
+exactly the re-pin Stasavage's paginated copy supplies.
+
+**STEP 3: assembly confirmed unchanged — 123,801 words, 295 endnotes, 156 flags
+(TRANS. CLAUDE 72, BRIDGE 21, GAP 48, RE-CHECK AT PRESS 15), exactly as the
+instruction specifies. No draft.md, spine.md, CLAUDE.md, brief.md or outline.md was
+touched, and nothing under research/review-2026-12-28/ was read into the provenance
+chain. Eighteen register rows appended to the rulings sheet, (uuuu) to (lllll).**
+
+### Rows CLOSED by this intake
+
+Mallett; Dollinger; Mueller (*The Venetian Money Market* as the carrier of the
+1262/Monte Vecchio dependencies, the row of 13 September); Muir; Pistor (the "empire
+of law" retrieval, discharged at p. 7); Vaughan *Charles the Bold*; Stasavage (the
+paginated copy, now of record); **Chastellain "Kervyn tome IV or V (1461–1470)"**;
+**Crouch *Post-Democracy* (Polity, 2004), including its stated purpose, the parabola
+in its developed form**; Anderson (row created and closed the same day); Oman (row
+created at T3, **volume I only**).
+
+### Rows SUPERSEDED, not removed
+
+- **Stasavage EPUB** — superseded for citation by the Princeton PDF. Kept as a
+  reading copy.
+- **Crouch, the Fabian Society web PDF of *Coping with Post-Democracy*** — superseded
+  for citation by the Polity book. Kept.
+- **Luzzatto, *I prestiti*** — **superseded on the War of Chioggia figure** (41 per
+  cent of assessed patrimony, "not 107 percent, as Luzzatto put it", Mueller printed
+  p. 461) and no longer required for an English-language account of the Monte
+  Vecchio, which Mueller supplies.
+- **Pezzolo** (the in-repo proof chapter) — the pointer in ch04 §VI's flag can be
+  dropped; Mueller is the carrier.
+
+### Still OPEN on the critical path after these arrivals
+
+*The instruction's list, checked item by item, with this run's consequences.*
+
+1. **Henneman, vol. ii** (*The Captivity and Ransom of John II, 1356–1370*,
+   Princeton, 1976) — **OPEN, and PROMOTED to the top of the critical path.** The
+   December arrival is volume i and ends at 19 September 1356; **ch10 §III's Charles
+   V sentence, "Henneman's account, carried here through Hoffman (Hoffman 2015:
+   135)", cannot be re-pinned without volume ii.**
+2. **Oman, vol. II** — **OPEN, and PROMOTED.** Three PENDING VERIFICATION items in
+   two chapters depend on it: Bean's Normandy figure at II p. 226, Bean's compagnies
+   payroll at II p. 432, and Howard's ch. 1 n. 6 citing ii. 384.
+3. **Davis, *Paston Letters and Papers*, Parts I–II** — **OPEN, and sharpened.**
+   Wanted for the orthography of every quoted Paston passage (the 1963 selection
+   modernises and cannot verify it), for the Duke of Norfolk's "princypall rewle and
+   governance" proclamation (Gairdner no. 173), for the Ledham petition (no. 179),
+   and for the Caister garrison figure — none of which is in the selection.
+4. **Vaughan, *Philip the Good*** — **OPEN.** *Charles the Bold* cannot stand in:
+   Vaughan expressly declines to excerpt la Marche's *Estat de la maison* or the
+   *escroes* (printed p. 193). **NEW ROW beside it, and a better target for the
+   Charles-era figures: Olivier de la Marche, *L'estat de la maison du duc Charles de
+   Bourgogne* (November 1474), in his *Mémoires*, ed. Beaune and d'Arbaumont, vol.
+   iv.**
+5. **Chastellain, tome III** — **OPEN only for what is still unread in it.** The two
+   pages the Phase 6 report listed as "not in the sidecar", pp. 200 and 216–17, **are
+   in it and legible** at PDF = printed + 10; that item is closable by a corrected
+   offset rather than by retrieval.
+6. **Mallett & Hale, *The Military Organization of a Renaissance State: Venice
+   c. 1400 to 1617* (1984)** — **OPEN**, and named by Caferro (Mallett printed
+   p. xii) as the amplification of *Mercenaries and Their Masters* for Venice.
+7. **Strayer & Munro, *The Middle Ages, 395–1500* (4th edn, 1959), p. 115** —
+   **OPEN, but no longer load-bearing.** Anderson pp. 37–38 settle the attribution
+   question from the other side; the row now wants only the page itself.
+8. **Samaran tome II; Blockmans 1998; Hoyle; the English Eisenstein; Harvey 1991;
+   Chambers & Pullan; Wolfe; Griffiths and Wolffe; Kantorowicz; the 1439 ordonnance
+   text** — **ALL OPEN AND UNCHANGED.** Nothing in the December arrivals touches any
+   of them.
+9. **NEW ROW — a witness for the War of the Public Weal, 1465 (ch10 §V).**
+   Chastellain cannot supply it: Kervyn's own note at tome 5 ~p. 212 records "une
+   lacune considérable … du mois de novembre 1464 au mois de septembre 1466"
+   comprising "toute la guerre du Bien public".
+10. **NEW ROW — the Veritas 2020 Scott repagination** (carried from 29 September),
+    unchanged.
