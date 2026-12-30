@@ -332,3 +332,21 @@ date). Numbering continues the five objections above.*
     pinned at first hand.** Hicks for the affinity (pp. 20, 147–48, 206); Zmora for the
     feud (pp. 6–8, 23, 142) — **with Zmora's qualification of Brunner's legality claim
     (p. 8), which the composite's German limb must carry.** McFarlane 1945 still wanted.
+
+## Revisions (2026-12-30 — intake C, PENDING HUMAN REVIEW)
+
+13. **Objection 2 (unsourced synthesis) — the composite's German limb now has its
+    foundational owner at first hand.** Brunner 1992: 30, 44, 53, 65, 93 for the right-to-feud
+    doctrine; Kaminsky's quoted "basic right of every noble" turns out to be Kaminsky's gloss,
+    so the chapter should cite the monograph beside the article. Zmora's hedge (intake B,
+    Revisions 12) is adjudicated half-right: Brunner documents the contemporaries' condemnation
+    himself (pp. 91, 93) and answers it (p. 44). The limb is pinned; McFarlane 1945 still wanted
+    for the English one.
+14. **Objection 7 (tempo — "it did not work quickly") gains a second dating and a stated
+    disagreement.** The draft's "three generations" is Zmora's Franconian terminus (Grumbach
+    1567); Brunner dates the end of self-help to absolutism and the Enlightenment (pp. 92–93).
+    The chapter's lesson about tempo is strengthened, not weakened, by the longer dating —
+    and the clause should carry both (CLOSABLE AT RENOVATION). Brunner's mechanism objection
+    itself is steelmanned and answered at ch08 critiques Objection 7 through Decision 14;
+    Wight 1977: 150 supplies the states-system reading of 1495 as "collective security". No
+    spine ruling reached.

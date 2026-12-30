@@ -891,3 +891,61 @@ two CLOSABLE AT RENOVATION, one CORRECTION PROPOSED.
 
 STATUS: PENDING HUMAN REVIEW (intake B, 2026-12-30); earlier entries as recorded
 above.
+
+### (2026-12-30 — Brunner, *Land and Lordship* (Kaminsky–Melton translation), read at chs. 1 and 4; Blickle and Wight cross-referenced; intake C. PENDING HUMAN REVIEW.)
+
+Assessment in research/assessments-2026-12-30-c/Brunner.md; pins in sources.md under
+"Intake C of 30 December 2026". Nothing in draft.md is touched.
+
+**(a) CONFIRMS (T2).** **§II's German pillar is now at first hand.** The draft carries the
+doctrine through Kaminsky 2002; Brunner's own sentences are pp. 44 ("only those fully
+entitled to bear arms had a full right to feud… the mounted knight"; none "for unarmed
+persons like the clergy, children, women, and Jews"), 53, 65 (a challenge by the unentitled
+"equivalent to murder") and 30 (the rulers' "law of the feud"). The Perpetual Peace of 1495 as
+the Empire's outright ban is confirmed from the states-system side (Wight 1977: 150, "a public
+peace without limitation of time… This enactment deserves its place in a history of
+collective security") and given its structural premise (Brunner p. 90, entered at ch08).
+The chapter's promissory note — "the right-to-feud doctrine behind Kaminsky" — is discharged.
+
+**(b) CORRECTS.** (i) **Kaminsky's "the basic right of every noble to use force to pursue
+his rights" is Kaminsky's gloss, not Brunner's wording**; §II should cite Brunner directly
+(pp. 44, 93) beside him. (ii) **The tempo lesson — "took three generations to become fact" —
+is Zmora's Franconian terminus, not Brunner's.** Brunner's mechanism for the end of
+self-help is later and different: "When the looser polity based on self-help gave way to the
+absolutist state, this brought with it a profound transformation of all values" (p. 93); "the
+advent of absolutism and the Enlightenment" (p. 92). One clause: "three generations in
+Franconia (Zmora), longer in the Habsburg lands and in principle (Brunner pp. 92–93)" — (b)
+contested dating, sides named. (iii) **Zmora's hedge on Brunner's legality claim (intake B,
+row (qqqqq)) is half-right**: fair on reception, unfair on the text, which documents the
+contemporaries' condemnation itself (Atto of Vercelli; the Estates of 1440; Aeneas Silvius,
+p. 91) and answers that legality is not approval (p. 44). The hedge stands, with Brunner as its
+carrier.
+
+**(c) ADDS — proposals only.** (i) **The *Land* as legal community** (pp. 192–195) — "This
+unity lay not in lordship, which encompassed a plurality of jurisdictions, but in the Land"
+(p. 195) — for appendix-b's Empire row (offered there; not entered by this run), and the
+Swiss cantons as peasant *Länder* (p. 194) as the Brunnerian form of the book's Swiss
+anti-determinism case. (ii) **The Brunner–Blickle lineage**: Blickle's *Landschaft* (1981:
+181–182) is Brunner's *Landesgemeinde* in sixteenth-century institutional form — one note,
+pairing §II with ch07 §V. (iii) **The inverse pattern at T2** (pp. 6, 91): where "no such state
+power functioned at all" the feud proliferated; Austria after 1457 "devastated and ruined
+almost everywhere" — for §II's closing sentence on recurrence wherever the centre's capacity
+lapsed. (iv) **The 1930s caution** in one sentence for the entry (translators, pp. xiii–xv,
+xx–xxi), recorded without colouring the doctrine's legal-historical content.
+
+**(d) CONTRADICTS.** Brunner's absolutism dating is a mechanism objection of the Berman kind
+(ch08 critiques Objection 7): the end of the feud as a transformation of values, not a
+fiscal-military event. Answered there through Decision 14's gloss — capacity, not idea; the
+Empire as the control case where the legal idea of 1495 ran ahead of the fiscal fact, which
+Brunner's p. 90 predicts — and the concession is the tempo clause above. **No spine ruling
+reached; §7's tense (reassertion compelled, not accomplished) is applied, not touched. Nil
+finding on rulings.**
+
+**(e) Procedural.** RETRIEVAL item 6 CLOSED. Flags marked in sources.md: two CLOSABLE AT
+RENOVATION (the Kaminsky pin-and-hedge; the tempo clause); one CONFIRMED; the Zmora
+statistics GAP unchanged.
+
+---
+
+STATUS: PENDING HUMAN REVIEW (intake C, 2026-12-30); PENDING HUMAN REVIEW (intake B,
+2026-12-30); earlier entries as recorded above.

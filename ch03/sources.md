@@ -800,3 +800,92 @@ at the foot of memo.md Revisions 13.*
   medieval number; Stern pp. 209, 213 the historical control. See memo Revisions.
 - **RETRIEVAL LIST rows 2 (Hicks), 3 (McKelvie), 5 (Zmora) CLOSED; row 1 (McFarlane)
   and row 4 (Vaughan, *Philip the Good*) stay OPEN.**
+
+## Intake C of 30 December 2026 — new entries (see research/assessments-2026-12-30-c/)
+
+- **Brunner 1992 — Otto Brunner, *Land and Lordship: Structures of Governance in Medieval
+  Austria*, translated from the fourth, revised edition (1959; 1965 printing) with an
+  Introduction by Howard Kaminsky and James Van Horn Melton (University of Pennsylvania
+  Press, Middle Ages Series, 1992).** `corpus/retrieved/Brunner-Land-and-Lordship.pdf`;
+  **printed = PDF − 65** (roman front matter PDF − 1), verified at three points. **T2 — the
+  foundational monograph behind Kaminsky 2002; RETRIEVAL LIST item 6 / retrieval-master row 68
+  Brunner limb CLOSED** (Zmora 1997 in, intake B; Zmora 2011 and Algazi OPEN). **CAUTION
+  SENTENCE for the entry**: first published 1939, reprinted 1942 and 1943, revised 1959; the
+  translators' Introduction (pp. xiii–xv, xx–xxi) sets the book's origins in the Nazi-era
+  critique of liberal constitutional history and records that its vocabulary was revised
+  after 1945 — the doctrine is cited here for its legal-historical content, with the
+  translators' own caution attached. Read at the Introduction, ch. 1 (the feud, pp. 1–94) and
+  ch. 4 (the Land, pp. 139–199). USED FOR **§II's German variant**:
+  - **The right-to-feud doctrine in his words, pp. 30, 44, 53, 65, 93**: "The well-known formula
+    that only those fully entitled to bear arms had a full right to feud is on the whole
+    correct. In the Middle Ages this meant the mounted knight, while the feuds of burghers and
+    peasants were limited to blood feuds avenging murder. There was no right to feud at all
+    for unarmed persons like the clergy, children, women, and Jews" (p. 44); "In principle
+    peasants and burghers had no general right to feud" (p. 53); a challenge by those without
+    the right "was treated as an unforgivable crime, equivalent to murder" (p. 65); rulers
+    "developed a 'law of the feud' in the narrow sense, which aimed at limiting the right to
+    feud and defining how feuds were to be waged" (p. 30). **Kaminsky's "the basic right of
+    every noble to use force to pursue his rights" is Kaminsky's gloss, not Brunner's wording**;
+    the substance is at pp. 44 and 93. §II should cite Brunner directly beside Kaminsky.
+  - **ZMORA'S HEDGE (1997: 8) ADJUDICATED, pp. 44, 91, 93**: Brunner documents the
+    contemporaries' condemnation himself — the feud "in religious thought… always [stood under
+    the sign] of sin… an evil, but one as unavoidable as crop failures and famine" (Atto of
+    Vercelli, p. 91); the Austrian Estates in autumn 1440 on "extreme brigandage and
+    aggression… in a manner never before witnessed"; Aeneas Silvius's *vestigia rapinarum* (p.
+    91); and states the objection ("One might well object that non-knightly feuds were
+    prohibited… One could further argue that even though the medieval state did sanction
+    knightly feuds, it did so more or less reluctantly", p. 93), answering that legality is not
+    approval: "No universal right to feud existed, since there were no universal rights at all
+    but only privileges held by particular corporate [groups]" (p. 44). **The hedge of row
+    (qqqqq) is right on reception and unfair on the text; it stands, with Brunner as its
+    carrier.**
+  - **HIS OWN TEMPO, pp. 92–93**: "When the looser polity based on self-help gave way to the
+    absolutist state, this brought with it a profound transformation of all values" (Heusler,
+    quoted with approval, p. 93); "it was the advent of absolutism and the Enlightenment that
+    made the feud seem to be nothing but 'the law of the fist'" (p. 92). On his dating the
+    subordination is seventeenth-century; the draft's "three generations" is Zmora's
+    Franconian terminus (Grumbach 1567). (b) contested dating, sides named.
+  - **The structural inverse of the mechanism, pp. 6, 91**: the feud proliferated where "no such
+    state power functioned at all" (p. 6); after Ladislaus's death in 1457 the Land "was
+    devastated and ruined almost everywhere by violent plundering, burning, and exactions" (p.
+    91). For §II's closing sentence on recurrence "wherever the centre's capacity lapsed".
+  - **The *Land* as legal community, pp. 192–195** (offered to appendix-b's Empire row):
+    "'Unitary' governmental power can be said to have existed only in the sense that
+    territorial lordship was lordship over a unitary sphere of territorial law. This unity lay
+    not in lordship, which encompassed a plurality of jurisdictions, but in the Land" (p. 195);
+    the Swiss cantons as peasant *Länder* (p. 194) — a *Land* without a lord, the Brunnerian form
+    of the book's Swiss anti-determinism case.
+- **Blickle 1981 — *The Revolution of 1525*** (master entry at ch07/sources.md, intake C;
+  printed = PDF − 26; **T2**). Cross-reference for **§II**: the Brunner–Blickle *Landschaft*
+  lineage — Blickle's territorial assemblies of 1525–26 (pp. 181–182) as Brunner's
+  *Landesgemeinde* (pp. 192–195) in institutional form; Blickle wrote Brunner's obituary
+  (Zmora 1997: 8 n. 16). One note.
+- **Wight 1977 — *Systems of States*** (master entry at ch01/sources.md, intake C; printed =
+  PDF − 10; **T2**). Cross-reference for **§II's 1495**: **p. 150** — the post-Interregnum
+  Landfrieden as leagues whose members undertook "not to wage war on any other, to observe
+  certain rules in the interest of public order, and to assist, whether by money or by men,
+  in chastising disloyal members or troublesome outsiders"; the Reichstag of Worms, 1495,
+  "declared the Ewige Landfriede, a public peace without limitation of time, in which private
+  war was forbidden to the states of the Empire under pain of imperial ban… This enactment
+  deserves its place in a history of collective security." The feud's abolition read from the
+  states-system side.
+
+### Flags this intake touches (marked here; NOT edited in draft.md)
+
+- **§II, the Kaminsky legal-institution sentence — the CORRECTION PROPOSED at intake B (hedge
+  per Zmora p. 8) STANDS, with Brunner pp. 91, 93 now its carrier**; and Kaminsky's quoted
+  "basic right of every noble" is his gloss — cite Brunner pp. 44, 93 directly beside him.
+  CLOSABLE AT RENOVATION as a pin and a hedge.
+- **§II, "a legal ban on private force, issued by a weak centre, took three generations to
+  become fact" — CLOSABLE AT RENOVATION, ONE CLAUSE**: "three generations in Franconia (Zmora),
+  longer in the Habsburg lands and in principle (Brunner pp. 92–93)". (b) contested dating,
+  sides named.
+- **§II, "the Perpetual Peace of 7 August 1495… banned the feud outright" — CONFIRMED** from
+  the states-system side (Wight p. 150) and given its structural premise (Brunner p. 90, at
+  ch08: a prohibition that did not "transform the very structure of the medieval polity").
+- **§II, [GAP: Zmora for the post-1495 statistics] — UNCHANGED from intake B** (Zmora 1997 in;
+  the 2011 monograph still wanted for the figures).
+- **The closing sentence on recurrence "wherever the centre's capacity lapsed" — a T2 carrier
+  offered** (Brunner pp. 6, 91).
+- **RETRIEVAL**: item 6 CLOSED; row 68's Zmora 2011/Algazi limb OPEN; McFarlane 1945 and
+  Vaughan, *Philip the Good*, OPEN as before.
