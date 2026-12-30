@@ -1526,3 +1526,35 @@ anchors and the headings), three by page-at-a-time OCR. **The offset rule and
 the edition cautions are written at the head of each sidecar**, as the
 instruction requires, so that a pin cannot be taken from any of these files
 without meeting the caution first.
+
+### STEP 1 progress — session 1 of 3 complete (2026-12-30)
+
+*The ledger is the memory between sessions, per the instruction's five-works
+cap. Assessments are in research/assessments-2026-12-30/.*
+
+**Session 1 — items 1–5 of the instructed order, DONE:**
+
+| # | Work | Assessment | Headline |
+|---|---|---|---|
+| 1 | **Stasavage**, *States of Credit* | `Stasavage.md` | **The re-pin done: 10 loci, 9 MATCH, 1 MISMATCH, 4 verbatim quotations all MATCH.** Mismatch: the Coda's "before 1500 no territorial state had a funded debt at all" is wrong by his Table 2.1, which dates Castile to 1489; ch10 has it right. The "weakest of the Habsburg kings" is I.A.A. Thompson's (1982), reported at his p. 148. Largest ADD: p. 160 supplies the MECHANISM of ornamental failure (constituents' information costs) that spine §8(g)(2) asserts without a cause, and p. 161 names what saved the British Parliament (party organisation, print news culture). CONTRADICTS at Decision 10 — cheap credit let small sovereigns survive the rise in military costs. Negative finding: zero hits for artillery, cannon, gunpowder. |
+| 2 | **Henneman**, *Royal Taxation*, vol. i | `Henneman.md` | **The ch10 §III carrier CANNOT be replaced from this volume** — Charles V's levies are vol. ii, so "carried here through Hoffman (Hoffman 2015: 135)" stands and the vol. ii row becomes the critical path's most urgent. CONFIRMS: war subsidies never equalled ordinary revenues before 1356 (p. 309); the Estates were bodies of counsel, not consent, and the crown "did not call central assemblies of Estates for the purpose of obtaining consent" (p. 326) — the strongest support in corpus for Decision 12. CONTRADICTS, the main event: fiscal regularity came from catastrophe and ransom — "the capture of John II ultimately served the cause of royal absolutism" (p. 307); "An extended period of manifest emergency would only serve the cause of royal taxing power at the expense of the Estates" (p. 328). Reaches §8(a) and Decision 12. Zero hits for artillery. |
+| 3 | **Vaughan**, *Charles the Bold* | `Vaughan-CharlesTheBold.md` | Ordinance detail pinned, **four corrections**: Abbeville 1471 = **1,250** lances not 1,200 (p. 206); drill is 1473's innovation not 1471's (p. 209); the roll-call is 1472's and the uniform 1471's (pp. 206, 208); Lausanne is undated and only probably early May 1476 (p. 210). **The Heimpel GAP is CLOSABLE** with Rochefort's lecture, p. 205. ADDS Liège 1468 (guns confiscated, walls down, jurisdiction absorbed — the mechanism's own act) and the Franco-Swiss subsidy in full terms (p. 292). Negative findings: no *recette de l'artillerie* anywhere; **"built the apparatus and lost the continuous political centre" is the BOOK'S, not Vaughan's** — the narrative ends with the corpse at p. 432 and there is no verdict chapter. **ch03's [GAP: Vaughan, *Philip the Good*] STAYS OPEN.** |
+| 4 | **Mallett**, *Mercenaries and Their Masters* | `Mallett.md` | **EDITION: the corpus file is the Pen & Sword 2009 reissue with Caferro's foreword, not 1974**; all pins are the reissue's. The condotta anatomy pinned, pp. 82–86 — *ferma*, *ad beneplacitum*/*di rispetto*, *prestanza*, *condotta in aspetto*, and the wartime/peacetime establishment clause of the early 1440s. **Terminological correction to this run's own instruction: the option period is NOT "aspetto".** THE CENTRAL CONTRADICTION: "market competition among solvent buyers" is the book's reading and has the arrow backwards — Mallett says domestication came from the *collapse* of competition, pay halving from 20 florins to about 10 and converging across states (pp. 102, 136, 257). Replacement proposed: plural permanence against singular monopoly. No "lifetime condotta of 1380" — a life pension of 2,000 florins (pp. 55–56); the fresco is Uccello's of 1436 and "a piece of Medici inspired propaganda" (p. 55). |
+| 5 | **Mueller**, *The Venetian Money Market* | `Mueller.md` | **ch04 §VI's [GAP: the yield series and the estimo] is CLOSABLE.** The estimo existed by 1207, the Loan Office 1224–52, the 5 per cent monte only "at the latest by 1262" (p. 459) — the legibility sequence demonstrable rather than inferred. Lane's superlative independently carried (p. 461). **Largest ADD: Venice made the tax turn in 1463 with the *decima* and its creditors partly reversed it in 1482 (p. 466)** — a documented reversal, which is the sharpest contrast with France available. COLLISION: ch04 §VI's Stasavage clause ("very low rates into the eighteenth century") against Mueller's three centuries of arrears on the same fund (pp. 468–69) — both true of different instruments; the chapter must say "on each successive fund". Luzzatto superseded on the Chioggia figure: 41 per cent, "not 107 percent, as Luzzatto put it" (p. 461). |
+
+**Session 2 takes items 6–10, in the instructed order:** Dollinger (ch04 §VI,
+ch01 §II — the Hansetag 1356 variants, the Stralsund consent clause, the Bergen
+regime, and the pins that would turn ch01's sixty-word parenthesis into a note);
+Muir (ch08 — Udine 1511 at page level, the superlative's exact wording, the
+*signorie* claim); Pistor (ch08 §VI and ch12 — the "empire of law" passage, which
+is her **chapter 1 beginning at printed p. 1**, not p. 132); Davis 1963 (ch08
+§§I–II — every Paston pin for date, writer, recipient and sense, orthography
+excepted); Chastellain t4 and t5 (ch10 §V, ch11 — every 1461–70 citation, and
+whether either tome carries the astrologers' term or the comet, which it should
+not).
+
+**Session 3 takes items 11–13:** Anderson (the p. 37 attribution, then the
+absolutism objection steelmanned for critiques.md); Oman (T3, **volume I only** —
+record what a chapter could use and whether anything rests on him second-hand);
+Crouch (STEP 2's verification, not a re-assessment — pp. 6, 16–17, 21 opened at
+the complete text).
