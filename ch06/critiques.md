@@ -1075,3 +1075,42 @@ Priorities to stress-test on the draft:
     French firepower with the stronger claim to "legitimate and effective rule"; the
     chapter's answer to Andrade–Sharman should keep that pairing in view, since
     legitimacy is the variable the global cases vary.
+
+## Revisions (2026-12-30 — intake D, PENDING HUMAN REVIEW)
+
+15. **Objection 10 (Parker) — consolidated with Bonney–Ormrod and Henneman at
+    ch10/critiques.md Objection 15.** The three periodisations (1356 / 1439–51 / 1520–1660) are
+    one objection from three directions and are now stated together there, with the chapter's
+    answer (consecutive windows; the explanandum is closure of the sub-state path, not the
+    credit state). One register consequence lands here: §VI's "fiscal state" is, in the fiscal
+    historians' own vocabulary, a *tax state* (Bonney 1999: 14–15) — REGISTER CORRECTION
+    PROPOSED in sources.md. The objection's reach (CLAUDE.md §1 claim 2's window) is recorded
+    and stopped at ch10.
+16. **Objection 2 ("they surrendered") — Curry 1994 says so in her own words, and it helps.**
+    "Private fortifications … unable to offer any resistance"; "betrayed by disgruntled natives
+    on watch duty" (Curry & Hughes 1994: 60). The chapter's answer — surrender under the gun's
+    reputation is the mechanism, not its absence — is unchanged; Oman II p. 226 put the same
+    mechanism in 1924: "many places surrendered the moment that the big guns had been
+    successfully placed in battery". A period baseline and the revisionist agree on the datum.
+17. **Objection 4 (Curry's gradualism) — the volume behind her 2010 concession does not carry
+    it.** Curry & Hughes 1994 is a decade earlier; the concession is Curry 2010: 187–88 and is
+    verified in repo. Ormrod's chapter in the same volume (p. 94: "loss of political will") is the
+    English half of the asymmetry the chapter states at §VI, from an authority — the answer to
+    Objection 4 gains a carrier for "could no longer afford".
+18. **Objection 5 (anachronism) — a historian of technology is now in the file.** Smith 1994:
+    151–160: trunnions and carriages "after 1453" (p. 158), Mons Meg 1449, the bastion lag "a
+    generation and more" (n. 24), the "revolution" located in organisation and supply more than
+    in the gun (pp. 153, 157). The chapter's hedges ("attributed by the historians of technology
+    to no single hand"; "about 1465") are compatible and may now cite him. Ágoston 2005: 28
+    (Ottoman carriages 1473; French "end of the century") is recorded as a variance, not adopted.
+19. **Objection 7 (Bean, via ch10 Objection 6) — the Oman dependency is verified.** Oman II p.
+    226 and p. 432 read at the running head; §VII's "a sentence and a figure taken from Oman"
+    stands as written and the December RE-SOURCE OR CUT closes. Bean's "misdated militia" is
+    Bean's, not Oman's. The public judgement on a named scholar's evidence base is now made on
+    the page, not on a reconstruction.
+20. **Objection 3 (Formigny) and the Talbot paragraph — two baselines agree with the chapter
+    and disagree with each other on one point.** Oman pp. 400–402 carries the chapter's
+    numbers (2,500 "at most"; 600 lances; two culverins; 3,774); Burne pp. 315–323 the dates.
+    On Talbot's death Burne (pp. 341–342, the exhumation) has the axe and Oman (p. 404) the
+    cannon-ball; the Introduction's axe stands. Three dates for Bordeaux 1453 (19, 20, 10
+    October) — RE-CHECK AT PRESS; the Handbook's "27 July" for Castillon is a misprint.

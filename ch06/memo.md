@@ -2911,7 +2911,66 @@ marked in sources.md: one RE-SOURCE OR CUT (the Lynn/Vauban misattribution), one
 REGISTER CORRECTION PROPOSED, one UNCHANGED by ruling, one STRENGTHENED, one
 clarification owed.
 
+### (2026-12-30 — Oman, *A History of the Art of War in the Middle Ages*, vol. II (1924), read at Books VIII–XI as pinned; Curry & Hughes (eds), *Arms, Armies and Fortifications* (1994), read at Ayton, Curry, Ormrod, Kenyon and Smith; Burne, *The Agincourt War* (1956/2014), read at chs 17–19; with Ágoston 2005 p. 28, Bonney 1999 and the Handbook at their ch06 pins; intake D. PENDING HUMAN REVIEW.)
+
+Assessments in research/assessments-2026-12-30-d/ (Oman-II.md, Curry-Hughes.md, Burne.md,
+Agoston.md, Bonney.md, Brady-Oberman.md); pins in sources.md under "Intake D of 30 December
+2026". Nothing in draft.md is touched.
+
+**(a) CONFIRMS.** **The Oman dependency, carried on trust since September, is verified at the
+page**: Bean's "60 fortified places being reduced in 369 days" is Oman II p. 226's "sixty
+successful siege-operations in a year and four days", and Bean's compagnies pin is p. 432; §VII's
+"a sentence and a figure taken from Oman" is exactly right, and the December entry's "VOLUME I
+ONLY" is lifted. Howard's "ii. 384" is the Agincourt page and carries nothing here. §VI's
+Formigny (Kyriell 2,500 "at most"; Clermont c. 3,000; two culverins enfilading, seized by the
+archers; 3,774 dead) and Castillon (Talbot under 3,000; the entrenched park; the forced
+offensive) MATCH Oman pp. 400–404 as period baseline. Burne's dates MATCH at Rouen, Kyriell's
+landing, Formigny, Caen, Bordeaux 1451, Talbot's landing and Castillon; **Talbot's death by
+the axe (the Introduction, on Pollard) is Burne's too (pp. 341–342, the 1860 exhumation).**
+§V's census and Objection 2's "they surrendered" are in Curry's own 1994 words — "private
+fortifications … unable to offer any resistance", "betrayed by disgruntled natives on watch
+duty" (p. 60). §II's hedged technology — trunnions and carriages "fixed … by about 1465" —
+has its authority in Smith 1994: 158 ("after 1453"); Objection 5's answer now has a technologist
+to cite (pp. 153–159; the bastion lag at n. 24).
+
+**(b) CORRECTS.** (i) **Register — "fiscal state" (§VI, "The fiscal state that could afford the
+train faced a fiscal state that could no longer afford walls")**: the Bonney–Ormrod typology
+(Bonney 1999: 14–15) reserves "fiscal state" for the credit stage Britain alone reached; France
+in 1450 is a *tax state* and England a domain state that had briefly tried to be more (Ormrod
+1999: 33). Propose "fisc" or "tax state" at renovation; the sentence's point survives and gains
+its cause from Ormrod 1994: 94 — the English fall in taxation was "a reduction in the
+willingness, rather than the sheer ability, of the political community to pay". (ii) **Oman's
+"mortally wounded by a cannon-ball" (p. 404) is the older tradition**; the Introduction's axe
+stands and must not be "corrected" from Oman. (iii) **The Handbook's "Castillon (27 July 1453)"
+(Chevalier p. 373) is a misprint**; 17 July stands (Burne pp. 333–341). (iv) **Bordeaux 1453 has
+three dates in the file** — Escouchy 19 October (draft), Vale's table 20 October, Burne 10
+October (p. 342): RE-CHECK AT PRESS. (v) Honfleur "January 1450" and Cherbourg "11 August" in
+Burne are variances against the draft's Blondel dates, not corrections; the T1 stands.
+
+**(c) ADDS — proposals only.** (i) Oman pp. 225–227 as the before-state in one paragraph (Audruicq
+1377; Rouen and Meaux "interminable"; Harcourt's first shot through the rampart — verify at
+Stevenson before use). (ii) Oman p. 405 — "no decisive employment of artillery" at Towton, Barnet,
+Tewkesbury — for §VI's English side and ch08/ch11. (iii) Oman pp. 265–267 — the composite
+Burgundian army, the English archers from Picquigny, the whole train lost at Granson — for
+Objection 1's Swiss case at T3. (iv) Ormrod 1994: 94 as the carrier for "could no longer afford".
+(v) Kenyon pp. 145–148: English artillery bought for towers, not for a train — "guns without an
+institution" from the archaeology. (vi) Ágoston 2005: 28 — Ottoman carriages in 1473 before the
+French "at the end of the century" — as a recorded variance to §II's 1465, with Smith's "after
+1453" the third dating.
+
+**(d) CONTRADICTS.** Nothing. Burne's military-balance thesis (p. 326) is the T3 reading the
+chapter supersedes and is recorded as such. **Nil finding on rulings.** Bonney–Ormrod's
+periodisation, which touches this chapter's §VI register, is stated at full strength at
+ch10/critiques.md Objection 15 with Parker (Objection 10 here) and Henneman, and reaches CLAUDE.md
+§1 claim 2's window there — stopped there.
+
+**(e) Procedural.** Oman vol. II CLOSED (the critical-path PROMOTION discharged); Curry & Hughes
+CLOSED (new ledger row); Burne (row 54) CLOSED. Flags in sources.md: one RE-SOURCE OR CUT closes
+(CLOSABLE AT RENOVATION — the Oman sentence and figure); one REGISTER CORRECTION PROPOSED ("fiscal
+state"); one RE-CHECK AT PRESS (Bordeaux 1453); three STANDS (1465 carriages; 17 July; the axe);
+one STRENGTHENED (§V census via Curry 1994: 60).
+
 ---
 
-STATUS: PENDING HUMAN REVIEW (intake B, 2026-12-30); earlier entries as recorded
-above.
+STATUS: PENDING HUMAN REVIEW (intake D, 2026-12-30); PENDING HUMAN REVIEW (intake B,
+2026-12-30); earlier entries as recorded above.

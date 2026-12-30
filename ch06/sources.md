@@ -1704,3 +1704,155 @@ the page above, and has not been hardened.
   joins Hall's p. 164; Metz (Parker p. 165) is the counter-case to state.
 - **RETRIEVAL: Parker, Vale, Allmand rows CLOSED**, with editions recorded (2nd edn
   1996; Georgia 1981; 2001 revised).
+
+## Intake D of 30 December 2026 — new entries (see research/assessments-2026-12-30-d/)
+
+- **Oman 1924, vol. II — Sir Charles Oman, *A History of the Art of War in the Middle Ages*,
+  2nd edn, vol. II, *1278–1485* (Methuen, 1924).** `corpus/retrieved/Oman-ArtOfWar-vol2-1924.pdf`
+  (sidecar `text-2026-12-30-d/Oman-ArtOfWar-vol2-1924.txt`). **THE GOVERNING FACT OF THE
+  DECEMBER ENTRY ("VOLUME I ONLY") IS LIFTED: volume II is in repo.** **OFFSET WARNING: the
+  scan's printed pages do not sit at a constant distance from the PDF pages (plates); read the
+  running head. Anchors: p. 226 = PDF 268; p. 265 = PDF 309; p. 384 = PDF 432; p. 400 = PDF 448;
+  p. 432 = PDF 482; index p. 444 = PDF 494.** **T3 for interpretation, T2 as period baseline**
+  (the grading above holds: "Nothing structural may rest on him"). **RETRIEVAL: Oman vol. II
+  CLOSED; critical-path item falls.** Read: Book VIII ch. II pp. 225–227; Book IX ch. III pp.
+  265–270; Book X ch. I p. 384; Book X ch. II pp. 400–404; p. 405; Book XI p. 432. USED FOR
+  **§§II, V, VI, VII**:
+  - **P. 226 — THE DEPENDENCY, VERIFIED**: "We may almost say that the triumph of artillery only
+    commences in the middle years of the fifteenth century … the perfected siege-artillery of
+    the brothers Bureau, the great gunners of Charles VII., was reducing the English strongholds
+    in France with a celerity which seemed incredible to those who remembered the leaguers of
+    previous generations … **In the re-conquest of Normandy in 1449–50, the French conducted
+    sixty successful siege-operations in a year and four days.** The power of the battering-
+    train had become so indisputable that many places surrendered the moment that the big guns
+    had been successfully placed in battery." Bean 1973: 207's "60 fortified places being
+    reduced in 369 days" is this sentence (365 + 4); Oman gives no source for the count;
+    Bean's "fortified places" hardens Oman's "siege-operations". Repeated at p. 404 n. 1 ("See
+    above, p. 226"). **§VII's "a sentence and a figure taken from Oman" is exact.**
+  - **P. 432 — Bean's compagnies page, VERIFIED** (the sentence): "The first real standing army,
+    as opposed to the personal guard of the king, was undoubtedly that composed of the twenty
+    Compagnies d'Ordonnance … after he had concluded his long truce with the English in 1444 …
+    the king nominated all officers, paid the men individually" (Beaucourt iv. 387–400 cited);
+    **no payroll sum**; n. 2 names Gaspard Bureau as a captain.
+  - **P. 384 — Howard's "Oman ii. 384" (ch. 1 n. 6) is the Agincourt page** — the archers' onset
+    "as though they were smiths hammering upon anvils" (Gesta/Walsingham); it concerns
+    hand-to-hand combat, not artillery. Nothing in the chapter rests on it.
+  - **Pp. 400–402 — Formigny, MATCHES §VI**: "Some four thousand five hundred English"; Kyriel's
+    reinforcement "two thousand five hundred men at most"; Clermont "six hundred lances garnies
+    (i.e. three thousand combatants), two field-guns"; "Giraud, 'master of the royal ordnance,'
+    brought up his two culverins, and placed them in a spot from which they enfiladed the
+    English line … part of the archers rushed out from behind their stakes, charged the French,
+    seized the culverins" (p. 401); Richemont and Laval "three hundred lances garnies, i.e.
+    twelve hundred men"; "their heralds counted next day three thousand seven hundred and
+    seventy-four English corpses" (p. 402). Oman's lance multiplier (×5) is his own.
+  - **Pp. 403–404 — Castillon, MATCHES §VI with one register variance**: Bordeaux "fell in
+    August 1451"; Talbot "less than three thousand men … landed in October 1452"; the French
+    lines "lined (it is said) with more than a hundred pieces of artillery"; "the column of
+    attack was blown to pieces by the French artillery"; **"Talbot, who had been mortally
+    wounded by a cannon-ball, was killed" (p. 404) — the OLDER TRADITION; the Introduction's
+    axe (Pollard; the 1860 exhumation, Burne 2014: 341–342) is the documented one. Do not
+    "correct" the Introduction from Oman.** The tactical moral: English tactics "presupposed a
+    defensive battle" and "lost its efficiency when the enemy refused to attack" (p. 404).
+  - **Pp. 225–227 — the before-state (§§II–III) at T3**: Audruicq 1377 "the first case on
+    record" of artillery breaching main stone defences (p. 225); Henry V's "interminable sieges
+    of Rouen and Meaux, where artillery proved unable to finish off its task" (p. 226); Harcourt
+    1449, "the first shot thrown pierced completely through the rampart of the outer ward" (p.
+    226 — colour, from the chronicle; verify at Stevenson before use); Bayonne 1451 (pp.
+    226–227).
+  - **P. 405 — the English counter-case**: in the Wars of the Roses "no decisive employment of
+    artillery" at Towton, Barnet or Tewkesbury; guns "rarely affected the fate of the day".
+  - **Pp. 265–267 — Granson (Objection 1, the Swiss)**: Charles's army "from every warlike
+    nation of Europe", "many English archers enlisted from the army which Edward IV. had
+    disbanded after the treaty of Picquigny" (p. 265); "the whole of his artillery and the
+    riches of his camp fell into the hands of the enemy" (p. 267); Swiss 18,113 by muster-roll,
+    Burgundians "perhaps fifteen thousand", "the Duke had field artillery and horse in great
+    strength — the Swiss practically none" (p. 267 n. 1).
+- **Curry & Hughes 1994 — Anne Curry and Michael Hughes (eds), *Arms, Armies and
+  Fortifications in the Hundred Years War* (Boydell, 1994).** `corpus/retrieved/` (page-per-file
+  text, 1994 Boydell pagination; sidecar `text-2026-12-30-d/curry-hughes-arms-armies.txt`). **T2
+  — essay volume; chapters cited by author.** **retrieval-master: a NEW ROW (not previously
+  listed) — Curry & Hughes CLOSED.** **The Curry concession the Introduction and §VI carry is
+  NOT in this volume — it is Curry 2010 ("Guns and Goddams"), pp. 187–88, verified in repo;
+  the Introduction's and ch10's pins to Curry 2010 are unaffected.** Read: Ayton ch. 2 (pp.
+  21–38); Curry ch. 3 (pp. 39–68); Ormrod ch. 6 (pp. 83–101); Kenyon ch. 9 (pp. 145–149);
+  Smith ch. 10 (pp. 151–160). USED FOR **§§II, III, V, VI** and Objections 2, 4, 5:
+  - **Robert D. Smith, "Artillery and the Hundred Years War: Myth and Interpretation", pp.
+    151–160 — THE TECHNOLOGY AUTHORITY Objection 5 wanted**: artillery "effective, at least for
+    sieges" by the mid-fifteenth century (p. 157); **trunnions and wheeled carriages "after
+    1453"** (p. 158) — the draft's "fixed in their mature form by about 1465" is compatible and
+    more cautious; **Mons Meg 1449** (p. 158) as the last of the great wrought-iron bombards;
+    **the bastion lag, n. 24** (p. 159): the fortification response "a generation and more"
+    behind — Parker's p. 24 from the technologist; **the myth-list, pp. 153, 157**: the
+    "revolution" was in organisation and supply more than in the gun.
+  - **Curry, "English Armies in the Fifteenth Century", pp. 39–68**: field armies rarely
+    exceeded 2,000 (p. 45); the garrison establishment over 3,000 in 1418 (p. 49); **the
+    1449–50 collapse, p. 60**: the "private fortifications" of Normandy "unable to offer any
+    resistance", places "betrayed by disgruntled natives on watch duty" — **§V's census of
+    *par traison* entries and Objection 2's "they surrendered" both in the revisionist's own
+    words, five years before her concession.**
+  - **Ormrod, "The Domestic Response to the Hundred Years War", pp. 83–101**: the 1422
+    parliament cut the wool subsidy by 23 per cent, "throwing the fiscal burden onto the king's
+    new dominions" (p. 94); the fall in taxation under Henry VI "a reduction in the willingness,
+    rather than the sheer ability, of the political community to pay … an expression not of
+    destitution but, quite simply, of the loss of political will" (p. 94) — **§VI's "fiscal state
+    that could no longer afford walls, powder or relief" has a cause named by the authority:
+    will, not capacity.**
+  - **Kenyon, "Coastal Artillery Fortification in England", pp. 145–148**: the English artillery
+    towers at Dartmouth and Southampton — guns bought for walls, not for a train (§VI's
+    "guns without an institution").
+  - **Ayton, "English Armies in the Fourteenth Century", p. 23**: English royal armies "wholly
+    paid" by the mid-1330s — the paid army a century before France's, never made permanent.
+- **Burne 1956/2014 — Alfred H. Burne, *The Agincourt War* (1956; Frontline, 2014).**
+  `corpus/retrieved/` (sidecar `text-2026-12-30-d/burne-agincourt-war.txt`; `[p. N]` = 2014
+  pagination). **T3 — a soldier's narrative on the printed chronicles; dates and sequences
+  only, never interpretation.** **retrieval-master row 54 CLOSED.** Read: chs 17–19 (pp.
+  305–342). USED FOR the **§§V–VI date-check** — nothing corrected:
+  - **MATCHES**: Rouen's capitulation 16/19 October 1449 (p. 313); Kyriell 2,500 landed at
+    Cherbourg 15 March 1450, reinforced by 1,800 (p. 314); Formigny 15 April (pp. 315–323); Caen
+    bombarded from 5 June, three weeks (pp. 324–325); Castillon 17 July 1453 (pp. 333–341);
+    Bordeaux surrendered 30 June 1451 (p. 331); Talbot landed 17 October 1452 (p. 332); **Talbot's
+    death, pp. 341–342: the horse killed by a ball, the skull split by an axe (the 1860
+    exhumation) — the Introduction's version, against Oman's cannon-ball.**
+  - **VARIANCES recorded, none adopted**: Honfleur "January 1450" (p. 313) v. the draft's 18
+    February on Blondel (T1 stands); Cherbourg 11 August (p. 325) v. the draft's 12 August — one
+    day; **Bordeaux 1453: Burne "10 October" (p. 342), the draft "19 October" (Escouchy), Vale's
+    table (above) 20 October — THREE DATES, RE-CHECK AT PRESS.** Gower's "splendid resistance"
+    at Cherbourg (p. 325) v. Barker's bribe — (b), the draft carries Barker and may note Burne.
+    P. 326: Burne's own military-balance thesis (the French won because they were stronger),
+    recorded as the T3 reading the chapter supersedes.
+- **Ágoston 2005, p. 28** (§II, carriages): Ottoman gun carriages in the 1473 campaign
+  "preceding the French who were the first in Western Europe to introduce mobile land carriages
+  for heavy ordnance at the end of the century" — the draft's "French–Burgundian … by about
+  1465" is earlier than Ágoston's "end of the century" and later than the Ottoman 1473; record,
+  do not resolve (Smith p. 158 "after 1453" is the third dating). Full entry at ch11/sources.md.
+- **Brady, Oberman & Tracy 1994, Chevalier p. 373: "Castillon (27 July 1453)" is a MISPRINT**
+  for 17 July; recorded so no one corrects §VI from the Handbook. Full entry at ch10/sources.md.
+
+### Flags this intake touches (marked here; NOT edited in draft.md)
+
+- **§VII and critiques.md, "Bean's French evidence is a sentence and a figure taken from Oman"
+  — the RE-SOURCE OR CUT of the December entry CLOSES → CLOSABLE AT RENOVATION**: Oman II p. 226
+  (the figure) and p. 432 (the sentence) read at the running head; the characterisation is
+  exact. The attribution is no longer "a reconstruction from Bean's footnote sequence".
+- **§VI, "The fiscal state that could afford the train faced a fiscal state that could no
+  longer afford walls, powder or relief" — REGISTER CORRECTION PROPOSED**: in Bonney–Ormrod's
+  typology (Bonney 1999: 14–15) the "fiscal state" is credit-defined and reached by Britain
+  alone; Charles VII's France is a *tax state* and Henry VI's England a domain state that
+  briefly tried to be one (Ormrod 1999: 33). "Fisc" or "tax state" at renovation; the sentence's
+  point survives and gains Ormrod 1994 p. 94 ("loss of political will") as its carrier.
+- **§II, "The trunnion and the mobile carriage are French–Burgundian developments of the
+  mid-century, fixed in their mature form by about 1465" — STANDS, with the authority now
+  named**: Smith 1994: 158 (after 1453); Ágoston 2005: 28 (Ottoman 1473; French "end of the
+  century") recorded as the variance.
+- **§V, the "hundred entries" census and Objection 2 — STRENGTHENED**: Curry 1994: 60 (private
+  fortifications; betrayals) in the revisionist's words.
+- **§VI, Castillon, "17 July 1453" — STANDS** (Burne pp. 333–341); the Handbook's "27 July" is a
+  misprint. **Talbot's death — the Introduction's axe STANDS** (Burne pp. 341–342); Oman's
+  cannon-ball (p. 404) is the older tradition.
+- **§VII, "French troops entered on 19 October 1453" — RE-CHECK AT PRESS**: three dates in the
+  file (Escouchy 19; Vale 20; Burne 10 October).
+- **§V, Cherbourg "12 August 1450" — STANDS**; Burne's 11 August is a one-day variance.
+- **Objection 5 — a technology authority is now in the file**: Smith 1994 pp. 153–159 for the
+  chapter's hedges on trunnions, corned powder and carriages.
+- **RETRIEVAL: Oman vol. II CLOSED (the critical-path PROMOTION discharged); Curry & Hughes
+  CLOSED (new row); Burne (row 54) CLOSED.** Nicolle and the Stevenson re-pins unchanged.
