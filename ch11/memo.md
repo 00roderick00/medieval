@@ -2397,3 +2397,91 @@ quantity and could make Liège 1468 a T1 anchor in the Burgundian voice.
 
 STATUS: PENDING HUMAN REVIEW (December intake, 2026-12-30); earlier entries as
 recorded above.
+
+---
+
+### (2026-12-30 — Ross, *Edward IV*; Hicks, *Bastard Feudalism*; McKelvie, *The Statutes of Livery*; Aksan, *Ottoman Wars 1700–1870*; Bratton, *The Stack* (print-paginated); Parker (2nd edn) for footnotes. Read; intake B. PENDING HUMAN REVIEW.)
+
+Assessments in research/assessments-2026-12-30-b/; pins in sources.md under "Intake B
+of 30 December 2026". Nothing in draft.md is touched. **Hicks is this chapter's main
+event in the intake, and the one item that reaches rulings.**
+
+**(a) CONFIRMS.**
+- **§II's two-stage English shape begins under Edward IV, and the Yorkist's biographer
+  says so.** Ross p. 374: the chamber "long before the end of the reign had superseded the
+  exchequer as the chief financial office of the state", receiving "even the proceeds of
+  parliamentary taxation"; a second-reign phenomenon (p. 376). **And Decision 8's
+  "stock, not a flow" is Ross's diagnosis of both kings** — the New Monarchy reforms "were
+  the direct and immediate product of the campaign to accumulate royal treasure" (p. 422);
+  war needed "the necessary ready cash in hand — and this he could never have saved from
+  his ordinary revenue" (p. 386); "solvency was immediately at risk by any involvement in
+  warfare". The lay subsidy of 1472–5, £93,000, "all… spent on the expedition of 1475"
+  (p. 385) — a grant consumed by one campaign, which is a flow that did not become one.
+- **§II's Chamber figure** — Grummitt's £105,163 and Ross's £104,863 (p. 386) are the
+  same number within rounding; the two sides of the dispute agree on the sum.
+- **§IV's close — "ran the sequence in reverse and ended in devolution" — at the page, by
+  the authority most hostile to the decline stereotype** (Aksan pp. 12, 38, 39, 49, 55,
+  56, 72). Ágoston is not an outlier; the chapter may say "the authorities".
+- **§I's licence — a norm before it ceased to be a rule.** The 1504 act lapsed with the
+  king (McKelvie p. x); Henry VIII's spears swore not to retain "without the king's
+  'especialle licence'" (p. 23). Prosecutions: under ten a year 1491–1504, fifty-one in
+  1504–09 (pp. 74, 77) — Bergavenny's fine sits in the window the statute opened.
+- **§VII's Bratton binary and refusal — at the printed page** (pp. 109, 111, 143, 316,
+  327); the drafts' reading against the council's is confirmed.
+
+**(b) CORRECTS.**
+- **§II's "Wolffe against Grummitt, Ross and Hoyle" misplaces Ross.** He follows Wolffe on
+  the land-revenue experiment (p. 374, "described at length in the writings of Dr B. P.
+  Wolffe") and dissents only on its yield (p. 376). **Proposed: "Wolffe, qualified by
+  Ross, against Grummitt and Hoyle".** A sentence; no ruling.
+- **The Sharman apparatus entries (memo above, the 2026-09 intake; sources.md) cite the
+  EIC-outspent-the-sultan comparison to "p. 112".** That is Sharman's page, reporting
+  **Aksan 2002: 256**, a journal article not in repo; *Ottoman Wars* does not carry the
+  figure. **Corrected in sources.md; the memo entry is left as written and corrected here
+  (no silent revision): read "Aksan 2002: 256, via Sharman p. 112; article OPEN".**
+- **Nothing in draft.md is contradicted by these works except as (d) states.**
+
+**(c) ADDS — proposals only, no draft text.**
+- **The Ottoman re-consolidation for §IV's close** (Aksan pp. 57, 7, 53): centre-paid
+  militia 10,000 → 100,000 between 1683 and 1769; the Janissaries destroyed 1826; the
+  Nizamiye by 1848. **Devolution was the Ottoman ending inside the window, not its last
+  word — the mechanism ran a century and a half late, which is a stronger statement for
+  the book than "ended in devolution", and it is Aksan's.**
+- **Bulmer for §I** (McKelvie pp. 26–27): Henry VIII's staged outburst that none of his
+  servants "should hang on another mannes sleue" — the settlement announced by the king
+  who would attaint Buckingham in 1521. **The scene the chapter's opening lacks beside the
+  Bergavenny ledger.**
+- **The English stock from the Yorkist side** (Ross pp. 385, 422): the §II "[BOOK'S
+  ARGUMENT (c)]" stock-and-flow inference keeps its flag, but its English half now has a
+  T2 carrier; the contrast with the French flow remains the book's.
+- **Edward's abstention from "forced cooperation in foreign policies" (p. 422)** — the
+  Yorkist end of Decision 8's two stages, in Ross's words.
+- **Aksan p. 180 for the §8(g) wager**: the Western creation of modern armies "a
+  constitutional rather than a cultural issue".
+- **Spain's credit (Parker p. 63)** — 18 to 49 per cent, 1520s to 1550s, the 1557 decree —
+  for §III's Spain at T2; **Granada's 180 guns (p. 8)** for the Iberian comparator.
+- **Procedure for §VII**: ch12 §IV carries the same Bratton material; the renovation
+  should let ch12 carry it and §VII refer, with pp. 109/111/143/316/327.
+
+**(d) CONTRADICTS — one item, and it reaches rulings; stopped.** **Hicks p. 212**: "There
+was no significant decline in the military manpower of the nobility before 1607" — 20,000
+armed men and 4,000 horse from lay peers and bishops alone, "over half the most expensive
+part of the available forces… from the personal followings of the magnates"; and the
+reason private armies lapsed was not deprivation but a cheaper route — the magnates
+officered the militia and billed the rates. **At full strength: the English armed
+intermediaries' capacity was undiminished seventy years after Decision 8's Tudor turn, and
+what Hicks describes is the intermediary absorbing the state's instrument — §8(g)(3)'s
+absorption by alliance running the other way, in the book's home case.** The chapter's
+best answer is sketched at critiques.md Objection 6 (decisive force, not manpower; the
+Lord Lieutenant's commission as dependence) and graded; its third limb — the book has no
+account of the English intermediaries 1540–1640 — is UNANSWERED. **Reaches CLAUDE.md §2
+and its gloss, spine §8(i) Decision 8, spine §8(g)(3). Roderick's. Not resolved here.**
+
+**(e) Procedural.** Ross, Hicks, McKelvie, Aksan 2007a, Bratton 2015 CLOSED; Aksan 2002
+(one figure) and Bratton 2026 OPEN; Hoyle OPEN. Six flags marked in sources.md; the §VII
+re-pin CLOSABLE AT RENOVATION.
+
+---
+
+STATUS: PENDING HUMAN REVIEW (intake B, 2026-12-30); PENDING HUMAN REVIEW (December
+intake, 2026-12-30); earlier entries as recorded above.

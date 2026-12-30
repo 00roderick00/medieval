@@ -1521,3 +1521,149 @@ pagination) and Chastellain (OCR).*
   tome 5 carries the Liège material in quantity (128 occurrences against tome 4's
   43), so Liège 1468 — which ch10 §VI takes from Vaughan at T2 — could become a T1
   anchor in the contemporary Burgundian voice.**
+
+## Intake B of 30 December 2026 — new entries (see research/assessments-2026-12-30-b/)
+
+- **Ross 1974 — Charles Ross, *Edward IV*** (master entry at ch05/sources.md, intake B;
+  NO SINGLE OFFSET — segment table at the sidecar head, every pin confirmed from the
+  page's running head; **T2**). USED FOR **§II — the chamber, the Yorkist precedent, and
+  Decision 8's stock-not-flow diagnosis**:
+  - **The chamber is Edward's, printed p. 374**: "the 'land revenue experiment', described
+    at length in the writings of Dr B. P. Wolffe… coincided with **the rise of the chamber
+    as both a revenue-collecting and spending department, which long before the end of the
+    reign had superseded the exchequer as the chief financial office of the state**… even
+    the proceeds of parliamentary taxation, including, it would appear, the war taxes of
+    1472–5."
+  - **A second-reign phenomenon, p. 376**: "Before 1471 he showed no consistent intention
+    to accumulate or retain lands in his own grasp"; "Because of the disappearance of the
+    chamber records, we have no means of assessing how much land revenues contributed".
+  - **The comparison with Henry VII, in Henry's favour, pp. 381, 386**: after eighteen
+    years Henry VII drew land revenue "of the order of £42,000"; income "£104,863… in the
+    last few years of his reign" — **the draft's £105,163 (Grummitt) is the same figure
+    within rounding; the two authorities agree.**
+  - **THE DIAGNOSIS, p. 422 — DECISION 8'S "STOCK, NOT A FLOW" IN THE STANDARD BIOGRAPHY**:
+    the 'New Monarchy' reforms — "**chamber finance, household reform, the 'land revenue
+    experiment', the beginnings of the exploitation of royal feudal and prerogative rights,
+    effective exploitation of the customs system — were the direct and immediate product of
+    the campaign to accumulate royal treasure**"; and p. 386, applied to Edward "with equal
+    force": "**War is a terribly expensive business which no responsible king could face
+    without the necessary ready cash in hand — and this he could never have saved from his
+    ordinary revenue**"; "solvency was immediately at risk by any involvement in warfare".
+    **The English fisc as a hoard against emergencies, not a permanent revenue, said of
+    both kings by the Yorkist's biographer.**
+  - **The flows, p. 385**: customs "about £34,000 after 1471"; "£86,250 received from
+    France… in the last seven years"; clergy £77,100 (1471–83); lay taxation £93,000,
+    "**all of this latter sum was spent on the expedition of 1475**"; and **p. 422**,
+    Edward "did not choose to attempt the immense task of imposing on his subjects their
+    forced cooperation in foreign policies", unlike "his brutal and ruthless grandson".
+  - **CORRECTION TO §II's historiographical sentence**: Ross is a *qualified Wolffeian* —
+    he follows Wolffe on the experiment (p. 374) and dissents on scale only ("very much
+    less than it might have been", p. 376). **"Wolffe against Grummitt, Ross and Hoyle"
+    misplaces him; read "Wolffe, qualified by Ross, against Grummitt and Hoyle".**
+
+- **Hicks 1995 — *Bastard Feudalism*** (master entry at ch03/sources.md, intake B;
+  printed = PDF − 13; **T2, RIVAL on one point**). USED FOR **§II and critiques.md
+  Objection 6**: printed **p. 212**, "**There was no significant decline in the military
+  manpower of the nobility before 1607, when official muster returns revealed that lay
+  peers and bishops alone could raise 20,000 armed men and 4,000 horses**… 'over half the
+  most expensive part of the available forces were reckoned to come from the personal
+  followings of the magnates'… **In characteristically bastard feudal manner, they had made
+  the militia into a further instrument and reflection of their private influence that
+  obviated much of the need for their own private armies. Why incur military expenditure
+  yourself when it could be financed from the rates?**" With p. 211, the Tudor testimony to
+  magnate decline "almost wholly anecdotal, nostalgic and ill-founded". **Reaches CLAUDE.md
+  §2, Decision 8 and §8(g)(3); entered at Objection 6, stopped.**
+
+- **McKelvie 2020 — *The Statutes of Livery*** (master entry at ch03/sources.md, intake B;
+  **T2**). USED FOR **§I — the licence after the statute, and the settlement staged**:
+  - **The 1504 act and its lapse, printed p. x**: passed "at Henry VII's final parliament,
+    which stated it would remain in force only during the king's lifetime"; **p. 23**: the
+    licensing principle outlived the statute by oath — the king's spears swore "that they
+    would not retain anyone without the king's 'especialle licence'"; "The use of oaths to
+    reinforce existing obligations was a technique Henry VII employed on several occasions".
+    **§I's Bergavenny bond is of this family; the licence became a norm before it ceased to
+    be a rule.**
+  - **Bulmer, pp. 26–27 — THE SCENE**: "Sir William Bulmer wore Stafford livery while
+    serving as a member of the royal household. Henry VIII is reported to have said,
+    angrily: that he would [have it that] none of his seruauntes should hang on another
+    mannes sleue, and that he was aswel able to maintain him as the duke of Buckingham";
+    McKelvie: "**This was a publicly staged event**." **A king staging a quarrel over a
+    badge to assert that a servant has one master: §I's settlement announced in one
+    sentence of reported speech, by the king who would attaint Buckingham in 1521.**
+  - **The case-count, pp. 74, 77**: fewer than ten cases a year 1491–1504; fifty-one
+    1504–09 (6.13 a year) — **enforcement by prosecution rose under the licensing act and
+    fell with it; the Bergavenny fine sits in that window.**
+
+- **Aksan 2007 — Virginia Aksan, *Ottoman Wars 1700–1870: An Empire Besieged* (Pearson
+  Longman, 2007).** `corpus/retrieved/Aksan - Ottoman Wars 1700-1870 (2007).epub`;
+  **printed-page anchors preserved (608 anchors, pp. 1–599); every pin printed.** **T2.
+  This is Sharman's "Aksan 2007a". Its window begins where §IV's ends; used for the
+  direction of the Ottoman case, not its fifteenth-century substance.** Read:
+  Introduction; ch. 1 pp. 38–39; ch. 2 pp. 49–57; pp. 72, 180, 239.
+  - **§IV's close — "ran the sequence in reverse and ended in devolution" — CONFIRMED by
+    the historian most hostile to the decline stereotype**: "the Ottomans failed to make the
+    transition in the eighteenth century. They also failed to design a fiscal system as
+    well-organised as their European foes around the business of war" (**p. 12**); "just as
+    the latter two were centralising the administration of warfare, the Ottomans
+    decentralised it" (**p. 49**); provincial governors' "Janissary-style mercenary armies
+    in their own entourages, called the *kapu halkı*… could not be ruled as much as co-opted"
+    (**p. 38** — = Sharman n. 67, MATCH); timar "not sufficient", fiefs converted to tax
+    farms, "revenue collection devolved to emerging gentry households" (**p. 55**); regiments
+    "became the private armies of ambitious local lords" (**p. 56**); *malikane* "creating a
+    gentry class of brokers… powerful enough to negotiate their share in the war effort"
+    (**p. 72**). **The sequence is the mechanism in reverse from the revenue side: in-kind
+    base insufficient → farmed → brokers → private armies.** Her formula: "'decentralisation'
+    in the Ottoman or 'centralisation' in the European case" (**p. 39**).
+  - **THE ADDITION — the Ottoman re-consolidation, p. 57 and p. 7**: "between 1683 and
+    1769, the number of mustered state militia-men, paid directly from the centre, rose from
+    roughly 10,000 to 100,000"; the transition "to a (modern) conscript army"; by 1848 the
+    Nizamiye "that would allow them to monopolise violence within Ottoman realms" (p. 7),
+    the Janissaries destroyed 1826 (p. 53). **Devolution was the Ottoman ending inside the
+    book's window, not its last word: the mechanism ran late, not never.**
+  - **p. 180**: in western Europe "the question of the creation of modern armies was a
+    constitutional rather than a cultural issue" — **for the §8(g) constitutional-form
+    wager**. **p. 239**: the EIC's army 90,000 (1793) → 230,000 (1820).
+  - **CORRECTION to this file and memo.md**: the EIC-outspent-the-sultan comparison
+    (1768–70, "p. 112") is **Sharman's page, reporting Aksan 2002: 256 — a journal article
+    not in repo**. This book does not carry the figure (searched; its EIC material is at
+    pp. 236, 239). **Read "Aksan 2002: 256, via Sharman p. 112; article OPEN" wherever the
+    apparatus says "p. 112".** The row "Aksan (2011)" was wrong in title and purpose;
+    flipped to 2007a IN REPO, 2002 added as a one-figure want.
+
+- **Bratton 2015 — *The Stack*** (master entry at ch12/sources.md, intake B; **print-
+  paginated copy now in repo; no single offset — PDF 1–91 = −19, 92–306 = −17, 308–517 =
+  −15**; **T2**). USED FOR **§VII — the binary re-pinned at the printed page**: "Empire" is
+  Kojève's, the Cloud Layer's epigraph, "The modern State is only truly a State if it is
+  an Empire" (**p. 109**); "the prototype of a future Cloud feudalism" (**p. 111**); the
+  refusal — "The Stack suggests no teleology or necessary outcome… the state pushback…
+  should not be seen as extrinsic" (**p. 143**), "does not necessarily privilege either"
+  (**p. 316**), "It is not at all clear whether, in the long run…" (**p. 327**). **The §VII
+  "[scan pins — re-pin]" flag is CLOSABLE AT RENOVATION; and §VII duplicates ch12 §IV's
+  material — the renovation should let ch12 carry it and §VII refer.**
+
+- **Parker 1996 — *The Military Revolution*, 2nd edn** (master entry at ch06/sources.md,
+  intake B; **T2**). USED FOR **footnotes**: Granada's siege train of 180 guns, "the
+  English-held towns in Normandy and Aquitaine… reduced by mobile artillery" (**p. 8**);
+  **Spain's credit, p. 63** — Charles V borrowing 9.6 million ducats 1552–56, interest
+  "from an average of 18 per cent… in the 1520s to almost 49 per cent in the 1550s", the
+  bankruptcy decree of June 1557. **For §III's Spain, at T2.**
+
+### Flags this intake touches (marked here; NOT edited in draft.md)
+
+- **§II, "Wolffe against Grummitt, Ross and Hoyle" — CORRECTION PROPOSED**: Ross is a
+  qualified Wolffeian (pp. 374, 376). See memo.
+- **§II, the stock-not-flow inference "[BOOK'S ARGUMENT (c)… she draws no such contrast]"
+  — THE (c) NOW HAS A T2 CARRIER FOR ITS ENGLISH HALF**: Ross p. 422 and p. 386 make the
+  hoard-not-revenue diagnosis of both Edward IV and Henry VII. **The contrast with the
+  French flow remains the book's; the English stock is Ross's.** Flag stands; its weight
+  changes.
+- **§IV's close — CONFIRMED at the page** (Aksan pp. 12, 39, 49); **ADDITION PROPOSED**
+  (the eighteenth-century re-consolidation, p. 57).
+- **§VII, Bratton "[scan pins — re-pin]" — CLOSABLE AT RENOVATION** (pp. 109, 111, 143,
+  316, 327); duplication with ch12 §IV recorded.
+- **memo.md (the Sharman entry) and this file's Sharman entry, "Aksan… p. 112" —
+  CORRECTED above**: Aksan 2002: 256 via Sharman; article OPEN.
+- **critiques.md — Objection 6 (Hicks p. 212) ENTERED; reaches CLAUDE.md §2, Decision 8,
+  §8(g)(3); stopped.**
+- **RETRIEVAL**: Ross, Hicks, McKelvie, Aksan 2007a, Bratton 2015 CLOSED; Aksan 2002
+  OPEN (one figure); Bratton 2026 edn OPEN; Hoyle OPEN; Wolffe and Grummitt unchanged.

@@ -898,3 +898,70 @@ survives its members losing cases, but not the court losing the cases.
     - **Not an objection, a duplication.** The Alençon arrêt now stands in
       full in both ch11 §VII and ch12; flagged at memo Revisions 22 and at
       sources.md, and untouched, ch12 being outside this unit's ownership.
+
+## Objection 6 — Hicks: the English armed intermediaries were never subordinated; they captured the public instrument instead (**intake B, 30 December 2026**)
+
+- **Steelman (at full strength, in his words).** The standard authority on bastard
+  feudalism, Michael Hicks, *Bastard Feudalism* (1995), printed p. 212: "There was no
+  significant decline in the military manpower of the nobility before 1607, when official
+  muster returns revealed that lay peers and bishops alone could raise 20,000 armed men and
+  4,000 horses. There were only 7,513 horsemen from all sources. As J. P. Cooper remarked,
+  'over half the most expensive part of the available forces were reckoned to come from the
+  personal followings of the magnates'… In characteristically bastard feudal manner, they
+  had made the militia into a further instrument and reflection of their private influence
+  that obviated much of the need for their own private armies. Why incur military
+  expenditure yourself when it could be financed from the rates?" With p. 211: the Tudor
+  testimony to the collapse of magnate power — Raleigh's earls with their "thousand barbed
+  horses" — is "almost wholly anecdotal, nostalgic and ill-founded". **So: seventy years
+  after the Tudor turn of spine §8(i) Decision 8, in the polity the book treats as the
+  settlement's home, the armed intermediaries' capacity was undiminished; and the reason
+  they stopped keeping private armies was not that the state had priced them out but that
+  they had found a cheaper way — officering the militia and billing the ratepayer. That is
+  not subordination. It is the intermediary absorbing the state's instrument: §8(g)(3)'s
+  "absorption by alliance" running in the opposite direction, in the first run.** And the
+  chapter's §I–II evidence — Bergavenny's bond, the Chamber — is evidence about the crown's
+  instruments, not about the magnates' capacity, which Hicks measures directly.
+- **The chapter's answer (my grade: ADEQUATE on two limbs, UNANSWERED on the third;
+  marked (c) throughout).** (i) *Hicks measures manpower; the book's claim is about
+  decisive force.* Twenty thousand men with bows and bills in 1607 is not a capability
+  that could take a bastioned town or resist a royal train; the threshold the book sets
+  is the siege establishment (CLAUDE.md §2: the capital-intensification of *decisive*
+  force), not the muster roll, and Hicks's own p. 212 records the militia "upgraded at
+  public expense", handguns replacing bows — upgraded by the public purse, not the
+  magnate's. (ii) *Officering the militia is a form of dependence.* The Lord Lieutenant
+  holds his commission from the crown; the rates are raised under statute; what Hicks
+  describes is private influence exercised through public instruments — nearer the modern
+  contractor than the medieval magnate, which is ch03's disanalogy from the other end,
+  and the CLAUDE.md §2 gloss's "subordination, not suppression" is exactly this (the
+  intermediaries' *autonomous* fiscal-military capacity ended; the intermediaries not).
+  (iii) *But the honest residue is that the book has no account of the English
+  intermediaries between 1540 and 1640*, and Hicks's chapter 8 is an argument that there
+  was no terminal decline in that period at all. §II's two-stage shape (the 1530s and the
+  1690s) asserts the stages institutionally and does not yet evidence what the magnates
+  could do in between.
+- **Reach — STOPPED HERE.** CLAUDE.md §2 and its 29 September gloss (the subordination of
+  the armed intermediaries); spine §8(i) Decision 8 (England's two-stage shape); spine
+  §8(g)(3) (absorption by alliance). **Roderick's. Entered in parallel at ch03/critiques.md
+  Objection 9; not resolved in either place.**
+
+## Revisions (2026-12-30 — intake B, PENDING HUMAN REVIEW)
+
+12. **Objection 6 entered** (above). It is the intake's one item reaching rulings for this
+    chapter.
+13. **Objection 1 (the Ottoman case as counter-example) — the direction confirmed and the
+    ending re-dated.** Aksan 2007: 12, 39, 49, 55–57, 72 confirm "ran the sequence in
+    reverse and ended in devolution" at the page; **but p. 57 and p. 7 give the Ottoman
+    centre a tenfold rise in cash-paid militia 1683–1769 and the monopoly of violence by
+    1848.** The objection's strongest form — "the mechanism did not run for the Ottomans" —
+    is weaker than it was: it ran late. The chapter's answer should say so and give the
+    date, marked (c) for the reading and T2 for the figures.
+14. **Objection 2/§II (the English fisc) — a correction and a gain.** Correction: Ross is a
+    qualified Wolffeian (Ross 1974: 374, 376), not a Grummitt; §II's historiographical
+    sentence misplaces him. Gain: Decision 8's "stock, not a flow" is Ross's own diagnosis
+    of Edward IV and Henry VII alike (pp. 386, 422), so the §II "[BOOK'S ARGUMENT (c)]"
+    inference has a T2 carrier for its English half. The French contrast stays the book's.
+15. **A housekeeping item recorded here because the Sharman entries are in this chapter's
+    apparatus.** "Aksan… p. 112" in the memo's September Sharman entry and in sources.md
+    is Sharman's page reporting Aksan 2002: 256; the article is not in repo and *Ottoman
+    Wars* (2007) does not carry the figure. Corrected in sources.md; recorded, not
+    silently revised, in the memo.
