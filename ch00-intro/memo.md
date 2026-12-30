@@ -681,5 +681,39 @@ strength is entered at ch06/critiques.md Objection 10, where it belongs.
 
 **(e) Procedural.** Parker, Vale CLOSED at their master entries.
 
-STATUS: PENDING HUMAN REVIEW (this entry — intake B, 2026-12-30); earlier entries as
-recorded above.
+### (2026-12-30 — intake D: Bonney (ed.), *The Rise of the Fiscal State*; Curry & Hughes (eds), *Arms, Armies and Fortifications*; Oman vol. II; Rollo-Koster, *Avignon and Its Papacy*; Ágoston, *Guns for the Sultan*; Guéhenno, *The End of the Nation-State* — at their Introduction pins only. PENDING HUMAN REVIEW.)
+
+Assessments in research/assessments-2026-12-30-d/; pointer entries in sources.md under "Intake D
+of 30 December 2026". Nothing in draft.md is touched.
+
+**(a) CONFIRMS.** §I's Talbot death by the axe (Pollard) against Oman II p. 404's cannon-ball —
+Burne 2014: 341–342 (the 1860 exhumation) is with the Introduction. §IV's Curry concession: the
+pin is Curry 2010: 187–88 and is verified; the 1994 volume does not carry it and the Introduction
+never said it did. §II's "fiscal-military state" is Brewer's term, used once and caveated at ch10
+— the Bonney–Ormrod typology (1999: 14–15) does not require a change here.
+
+**(b) CORRECTS.** Nothing in the text. **Two doctrine touches on §II's one-sentence mechanism are
+recorded and stopped, not edited**: (i) **the scope condition** — Ágoston 2005: 59 (artillery not
+"essential for monopolizing the means of organized violence … in a country that lacked fortified
+towns") says what "subordination of intermediate authorities" presupposes: armed intermediaries
+behind walls; the Introduction's sentence does not say it (ch11/critiques.md Objection 7;
+CLAUDE.md §2). (ii) **the universalism's fisc** — Rollo-Koster 2015: 150–159 and 88: the Avignon
+papacy had a kingdom-sized fisc and no sword it could pay at campaign tempo; wherever the
+Introduction says or implies "no fisc" of the universalisms, the register is "a fisc without a
+sword" (ch02/critiques.md Objection 7; CLAUDE.md §2's third term). The fourth failure condition's
+"canon without a fisc" describes the EU and is untouched.
+
+**(c) ADDS — proposals only.** The §IV deferral's REGISTER CHANGE (intake B) gains a third author:
+Bonney–Ormrod's periodisation now sits with Parker's and Henneman's at ch10/critiques.md
+Objection 15, and the one-sentence answer the Introduction might give — the rival chronologies
+are consecutive windows and the book's is the middle one — has three names behind it.
+
+**(d) CONTRADICTS.** Nothing in the Introduction's own claims. **Nil finding on rulings at this
+chapter**; the two §2 touches are stopped at ch11 and ch02.
+
+**(e) Procedural.** Guéhenno in repo and NOT engaged (sources item 4's condition governs; one
+Appendix A sentence only); Rengger GATED, the §IV [GAP] UNCHANGED. Oman vol. II, Curry & Hughes,
+Burne, Bonney, Rollo-Koster, Ágoston CLOSED at their master entries.
+
+STATUS: PENDING HUMAN REVIEW (this entry — intake D, 2026-12-30); PENDING HUMAN REVIEW (intake
+B, 2026-12-30); earlier entries as recorded above.

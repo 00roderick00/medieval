@@ -270,3 +270,51 @@ sources above (CLAUDE.md §4). URLs in the session research record.*
   the deferral to "Chapters 6 and 10" may become an answer from Parker's own text (pp. 4,
   24, 158, 164). Direction unchanged.
 - **§I, the Talbot conjecture — UNCHANGED** (Vale p. 141; §8(e)(4)).
+
+## Intake D of 30 December 2026 — pointer entries (see research/assessments-2026-12-30-d/)
+
+- **Bonney (ed.) 1999, *The Rise of the Fiscal State in Europe*, pp. 13–15** — the Bonney–Ormrod
+  typology (tribute / domain / tax / fiscal state; the fourth credit-defined and reached by
+  Britain alone). **Register consequence for §I–II's statement of the mechanism**: the book's
+  "fiscal-military state" is Brewer's and is caveated at ch10 §II; the Introduction uses it once
+  (§II, "the fiscal-military state was the response") and nowhere says "fiscal state" of 1440–1500
+  — **no change required here**; the correction falls at ch06 §VI. Full entry at ch10/sources.md
+  intake D; the periodisation objection, consolidated with Parker and Henneman, at
+  ch10/critiques.md Objection 15.
+- **Curry & Hughes (eds) 1994** — **the Curry concession §IV carries ("could not be provided by
+  any other organisation than the state… at the level required") is NOT in this volume; it is
+  Curry 2010: 187–88 and is verified in repo. §IV's pin is unaffected.** Full entry at
+  ch06/sources.md intake D.
+- **Oman 1924, vol. II, p. 404** — Talbot "mortally wounded by a cannon-ball": the older tradition;
+  **§I's axe (Pollard ch. 1, p. 1; the 1860 exhumation at Burne 2014: 341–342) STANDS.** Full entry
+  at ch06/sources.md intake D.
+- **Rollo-Koster 2015, pp. 150–159, 88** — the Avignon fisc and its limit. **For §I–II's statement
+  of the universalisms and the fourth failure condition's "canon without a fisc" (§IV)**: the
+  medieval universalism *had* a fisc of a kingdom's size by 1350 and no sword it could pay at
+  campaign tempo; wherever the Introduction says or implies that universalisms lack a fisc, the
+  formulation is **"a fisc without a sword"** (ch02/critiques.md Objection 7). The failure
+  condition's phrase — a candidate "asserting canon without a fisc" — describes the EU and is
+  untouched. Full entry at ch02/sources.md intake D.
+- **Ágoston 2005, p. 59** — "Nor was artillery essential for monopolizing the means of organized
+  violence … in a country that lacked fortified towns": the mechanism's scope condition (armed
+  intermediaries behind walls), nowhere stated in §II's one-sentence mechanism. Reaches CLAUDE.md
+  §2 at ch11/critiques.md Objection 7; **stopped there**. Full entry at ch11/sources.md intake D.
+- **Guéhenno 1995 (*La fin de la démocratie*, 1993)** — Rengger's foil, in repo (T3); **NOT
+  engaged** (item 4's "LOW, only if the draft engages it" governs; the draft does not). One
+  Appendix A sentence (appendix-a/memo.md intake D). Rengger's own chapter remains GATED; **§IV's
+  [GAP] UNCHANGED.** The French title's thesis bears on spine §8(g) — noted, not proposed.
+
+### Flags this intake touches (marked here; NOT edited in draft.md)
+
+- **§IV, "[GAP: Rengger's chapter is gated…]" — UNCHANGED** (Guéhenno is the foil, not the
+  chapter).
+- **§I, the Talbot death (axe) — STANDS** against Oman II p. 404.
+- **§IV, Curry's concession — PIN STANDS** (Curry 2010: 187–88; not Curry & Hughes 1994).
+- **§II, the mechanism in one sentence ("between 1440 and 1500 the price of decisive violence
+  changed for identifiable, technology-specific reasons; the fiscal-military state was the
+  response") — TWO DOCTRINE TOUCHES RECORDED, NEITHER EDITED**: (i) the scope condition (walls;
+  Ágoston p. 59); (ii) the universalism's fisc (Rollo-Koster; "a fisc without a sword"). Both
+  reach CLAUDE.md §2 and are stopped at their chapters' critiques.
+- **§IV, the first objection's military-revolution clause (REGISTER CHANGE PROPOSED at intake B)
+  — the proposal now has a third author**: Bonney–Ormrod's periodisation joins Parker's and
+  Henneman's at ch10/critiques.md Objection 15 (consecutive windows). Direction unchanged.

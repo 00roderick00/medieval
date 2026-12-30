@@ -215,3 +215,26 @@ which Decision 27 does not resolve.
    sentence — the rival chronology's own author dates artillery's supremacy from 1430,
    disclaims the state question, and concedes the later-medieval dating — with the proof
    left in Part II.** Roderick's; no spine ruling reached; direction unchanged.
+
+## Intake D (2026-12-30 — Bonney, Curry & Hughes, Oman II, Rollo-Koster, Ágoston, Guéhenno, at the Introduction's pins). PENDING HUMAN REVIEW.
+
+6. **Objection 2 (fairyland) — the architectural answer gains a precondition it must state.**
+   The answer says the mechanism is assembled from the sceptics' concessions. Ágoston 2005: 59
+   (the Safavids needed no artillery to subdue rivals "in a country that lacked fortified towns")
+   is a sceptic's sentence that does not concede but *bounds*: the mechanism runs where decisive
+   force is held behind walls. The Introduction's one-sentence mechanism (§II) does not say so;
+   the chapters do. Steelman and answer at ch11/critiques.md Objection 7 (grade GOOD); reaches
+   CLAUDE.md §2 and is stopped there. **For the Introduction: whether §II's sentence should carry
+   the scope condition is Roderick's.**
+7. **Objection 2 again — the universalisms' fisc.** Rollo-Koster 2015 (pp. 150–159, 88) shows the
+   Avignon papacy with a kingdom-sized fisc that broke on one war. Any Introduction formulation
+   that the universalisms lacked a fisc is false of 1350; the exact formulation is "a fisc without
+   a sword" (ch02/critiques.md Objection 7; CLAUDE.md §2's "at campaign tempo"). The fourth failure
+   condition's "canon without a fisc" (the EU) is untouched. Stopped at ch02.
+8. **Objection 1 (declinism) and the §IV deferral — a third chronology joins the two.** Bonney–
+   Ormrod 1999: 14–15 (the fiscal state is credit and comes after 1520) sits with Parker (1520–
+   1660) and Henneman (1356) at ch10/critiques.md Objection 15, answered as consecutive windows.
+   The intake B proposal — that the deferral become one sentence — is unchanged in direction and
+   better supported.
+9. **Objection 3 (English parochialism) — nothing new**; Guéhenno (Rengger's foil) is in repo and
+   not engaged; Rengger's chapter remains gated and the §IV [GAP] stands.
