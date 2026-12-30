@@ -965,3 +965,80 @@ survives its members losing cases, but not the court losing the cases.
     is Sharman's page reporting Aksan 2002: 256; the article is not in repo and *Ottoman
     Wars* (2007) does not carry the figure. Corrected in sources.md; recorded, not
     silently revised, in the memo.
+
+## Objection 7 — Ágoston's fisc-first cases: the monopoly of organised violence was reached without the capital-intensive weapon, so the weapon is not the chain's first term (**intake D, 30 December 2026**)
+
+**Steelman, at full strength, in his words.** The Ottomanist's archival monograph puts the
+fisc first in every case it treats. "The Janissaries represented the corner-stone of the
+centralizing political technology of the Ottoman Sultans and provided the ruler with a
+permanent armed force well before similar standing armies were established in Western
+Europe … the Sultans using the Janissaries and the salaried cavalrymen of the Porte could
+claim a monopoly over organized violence, in sharp contrast to their European counterparts
+who had to rely upon and negotiate with local power-holders" (Ágoston 2005: 23) — and the
+Janissaries at Kosovo in 1389 "were all equipped with bows" (p. 23). The artillery corps came
+later, under Murad II (p. 28); the foundry later still, under Mehmed II (p. 178). Then the
+Safavid control case, in one sentence: **"Nor was artillery essential for monopolizing the
+means of organized violence and for subduing possible alternative centers of power in a
+country that lacked fortified towns where rebels could have found refuge" (p. 59).** His
+measure of military power is "aggregate firepower", a function of "efficient … administrative,
+financial and logistical systems" (p. 202), and his verdict on 1700 is that "It was not
+better guns that ultimately gave the advantage to the Europeans, but better drill, command
+and control, and bureaucratic administration" (pp. 201–202). If treasury-paid household
+infantry suffices for the fourth term of CLAUDE.md §2's chain, the first term — "weapon
+capital-intensity" — is an accelerant where it occurs and not the cause; the cause is the fisc.
+
+**Why this is harder than Hicks (Objection 6).** Hicks says the English intermediaries were
+never subordinated; Ágoston says the Ottoman and Safavid intermediaries *were*, by other
+means. Hicks is a counter-example to the outcome; Ágoston is a counter-example to the
+mechanism's necessity, from polities the chapter itself uses.
+
+**The chapter's answer (my grade: GOOD — and §IV already gives it; p. 59 makes it precise).**
+*(i) The scope condition is Ágoston's own.* He explains why the Safavids needed no artillery:
+"a country that lacked fortified towns where rebels could have found refuge" (p. 59). The
+mechanism's claim is about Latin Christendom — a castellated landscape in which armed
+intermediaries held walls, and the price of taking walls was the price of decisive force.
+Where there are no walls there is no artillery threshold, and Ágoston says so. *(ii) Two routes,
+one terminus.* §IV has always said the Ottoman case meets the mechanism's requirement "twice
+over" and in the reverse order; the mechanism claims sufficiency under the Latin conditions,
+not necessity everywhere. A second route to the same terminus is not a refutation of the
+first. *(iii) He accepts the European coupling.* The European gunners' transformation into
+salaried soldiers "took place between 1500 and 1700" and is "labeled the emergence of the
+European fiscal-military state and of the standing army" (p. 20): in Europe, on his account,
+the guns and the fisc arrive together — the book's claim at an earlier date, which is Parker's
+and Bonney's quarrel (ch10 Objection 15), not his. *(iv) The Ottoman case is the book's ally on
+capacity.* "Administrative, financial and logistical systems" (p. 202) is CLAUDE.md §2's
+"collecting capacity" in the Ottomanist's words; the chapter's "household, register and
+cash-paid core" is his sequence.
+
+**What remains, honestly.** The scope condition — *armed intermediaries behind walls* — is
+nowhere stated in CLAUDE.md §2's one-line chain or in the Introduction's statement of the
+mechanism; it is implicit in "subordination of intermediate authorities" and explicit only in
+chapter prose. Ágoston p. 59 is the sentence that forces it into the open. Whether the chain's
+first term should read "weapon capital-intensity *where decisive force is held behind walls*"
+is a doctrine question.
+
+**Reach.** **CLAUDE.md §2** (the chain's first term and its scope condition) and **§1 claim 2**
+("technology-specific reasons"). Not DEFEND-tier. The third intake item to reach §2 in these
+runs — Hicks (Objection 6, run B), Berman (ch08 Objection 6, run C), now Ágoston — and the
+one that says most exactly what the chain's first term presupposes. **Stopped here;
+Roderick's.** Cross-references: ch06/critiques.md Objection 7 (the global historians;
+Andrade–Sharman), ch10/critiques.md Objection 7; the Coda §I.
+
+## Revisions (2026-12-30 — intake D, PENDING HUMAN REVIEW)
+
+16. **Objection 6 (Hicks) — the pairing with Objection 7.** Hicks and Ágoston reach CLAUDE.md
+    §2 from opposite sides — the English intermediaries never subordinated; the Ottoman and
+    Safavid ones subordinated without the weapon — and the consolidated list at the end of the
+    intake D report states them together with Berman. No change to either entry.
+17. **§V's print disanalogy — the founders confirm it and refine it.** Febvre & Martin pp.
+    109–110: the press 9–20 livres and rentable, the type the capital; pp. 241–247: licensing
+    everywhere and holding nowhere; p. 141: the chartered Stationers as the state's instrument
+    of "surveillance and control". "Longbow-priced" should take the type/press clause. The
+    totals [GAP] closes on the F&M half (p. 248 with its assumed run of 500). No objection
+    reached; spine row (p) confirmed.
+18. **§IV's Ágoston 2014 pins — three register notes, one RE-CHECK.** The Tophane superlative
+    (2014: 101) and "military devolution" (2014: 121–3) are the article's formulations; the
+    book qualifies the first (p. 178) and carries the data for the second (p. 26; Table 2.1).
+    2014: 109 ("but one element" at Constantinople) is to be re-checked against the article;
+    the book (pp. 65–66) is less sceptical of the guns than the draft's framing of him.
+    Table 2.2 (p. 30) supplies the artillery payroll the section lacked.

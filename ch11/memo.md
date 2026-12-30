@@ -2481,7 +2481,64 @@ and its gloss, spine §8(i) Decision 8, spine §8(g)(3). Roderick's. Not resolve
 (one figure) and Bratton 2026 OPEN; Hoyle OPEN. Six flags marked in sources.md; the §VII
 re-pin CLOSABLE AT RENOVATION.
 
+### (2026-12-30 — Ágoston, *Guns for the Sultan* (2005), read at ch. 2, ch. 3 (1453), ch. 4 (saltpetre), ch. 6 (the Tophane) and the Conclusions; Febvre & Martin, *The Coming of the Book* (1976), read at chs 4, 6, 7 §§5–6, 8; with Kafadar, Loades (Handbook vol. 1) and Ormrod (Bonney 1999) at their ch11 pins; intake D. PENDING HUMAN REVIEW.)
+
+Assessments in research/assessments-2026-12-30-d/ (Agoston.md, Febvre-Martin.md, Brady-Oberman.md,
+Bonney.md); pins in sources.md under "Intake D of 30 December 2026". Nothing in draft.md is touched.
+
+**(a) CONFIRMS.** §IV's reading of the Ottoman case in Ágoston's own sequence: treasury-paid
+Janissaries from Murad I (pp. 22–23), the artillery corps "under Sultan Murad II … well before
+such artillery units became an integral part of the armies of Europe" (p. 28), the Tophane
+founded by Mehmed II after 1453 (p. 178) — "the mechanism's requirement is met twice over; the
+mechanism's sequence runs the other way" is the author's account and not an inference laid on
+him; Kafadar (Handbook p. 594) says the same of 1443. §IV's "military devolution" passage in
+data (p. 26; Table 2.1). §V's print disanalogy in the founders' words — the state "kept a close
+watch on book production, but 'undesirable' books still continued to circulate" (F&M p. 246);
+"official censorship … had proved to be ineffectual" (p. 247) — and §V's 1557 as a European
+pattern (p. 141). §II's Decision 8 reading from Ormrod 1999 p. 33 and Loades p. 410.
+
+**(b) CORRECTS.** (i) **§V's totals [GAP] closes on the F&M half**: the 20 million is "30,000–35,000
+different editions … Assuming an average print run to be no greater than 500" (p. 248; n. 343
+Loublinsky 12–20m); "the higher the older estimates" becomes Febvre & Martin's product, stated
+with its assumption. (ii) **§V's "longbow-priced"** is true of the press (9–20 livres; hire 40
+sols a year) and not of the house — "The purchase of type … was more of a burden" (p. 110); the
+clause should carry the distinction; the disanalogy is stronger for it. (iii) **Three Ágoston
+pins are the article's, not the book's**: the Tophane superlative (2014: 101; book p. 178
+qualifies "built"); "military devolution" (2014: 121–3; book carries the data, not the term);
+and **2014: 109 ("but one element") is to be RE-CHECKED** — the book is less sceptical of the
+guns at Constantinople (pp. 65–66). (iv) Variances recorded: 236 towns (F&M p. 186) v. the
+draft's 250–280; 30,000–35,000 editions v. the ISTC's 27,500.
+
+**(c) ADDS — proposals only.** (i) **Table 2.2 (Ágoston p. 30)** — the artillery payroll by
+central treasury, 1514–1699 — as §IV's "cash-paid core" in figures; Table 2.1 for the
+Janissaries. (ii) The continental licensing sequence (F&M pp. 241–247) and the Stationers'
+charters of Venice 1548 and Paris c. 1570 (p. 141) as §V's comparators — England's 1538 is early.
+(iii) Ágoston p. 104 (the saltpetre monopoly through the treasury) and pp. 201–202 ("not better
+guns … but better drill, command and control, and bureaucratic administration") for §IV's
+closing. (iv) Ágoston p. 28 on Ottoman gun carriages before the French (for ch06 §III); p. 195
+on Habsburg "military-fiscal modernization" under Ottoman pressure (for the Coda). (v) Loades
+p. 410's paired figure — Henry VII's parliaments against Francis I's thirty-three years without
+an Estates-General — for §II's two constitutional forms.
+
+**(d) CONTRADICTS — one item, stopped.** **Ágoston p. 59, of the Safavids**: "Nor was artillery
+essential for monopolizing the means of organized violence and for subduing possible alternative
+centers of power in a country that lacked fortified towns where rebels could have found refuge."
+With the Ottoman case (Janissaries "all equipped with bows" at Kosovo, p. 23) this says the
+subordination of intermediaries is reachable by treasury-paid household infantry without the
+capital-intensive weapon — the fisc first, everywhere Ágoston looks. The chapter's answer is the
+one §IV already gives, and p. 59 states its scope condition from outside: the weapon forces
+where there are *walls for armed intermediaries to hold*, which is Latin Christendom and not
+Persia. Entered at critiques.md **Objection 7**, graded GOOD. **Reaches CLAUDE.md §2 (the chain's
+first term and its unstated scope condition) and §1 claim 2 ("technology-specific reasons") —
+the third intake item to reach §2 after Hicks (run B) and Berman (run C). Stopped; Roderick's.**
+Febvre & Martin contradict nothing.
+
+**(e) Procedural.** Rows 162/629 (Ágoston) and 163 (F&M limb) CLOSED; Eisenstein English edition,
+İnalcık's book, Murphey OPEN. Flags in sources.md: one CLOSABLE AT RENOVATION (the totals GAP,
+F&M half); one CLAUSE PROPOSED ("longbow-priced"); one RE-CHECK (2014: 109); two PIN STANDS with
+cautions; two VARIANCES recorded; §IV CONFIRMED with Table 2.2 added.
+
 ---
 
-STATUS: PENDING HUMAN REVIEW (intake B, 2026-12-30); PENDING HUMAN REVIEW (December
+STATUS: PENDING HUMAN REVIEW (intake D, 2026-12-30); PENDING HUMAN REVIEW (intake B, 2026-12-30); PENDING HUMAN REVIEW (December
 intake, 2026-12-30); earlier entries as recorded above.

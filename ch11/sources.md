@@ -1667,3 +1667,163 @@ pagination) and Chastellain (OCR).*
   §8(g)(3); stopped.**
 - **RETRIEVAL**: Ross, Hicks, McKelvie, Aksan 2007a, Bratton 2015 CLOSED; Aksan 2002
   OPEN (one figure); Bratton 2026 edn OPEN; Hoyle OPEN; Wolffe and Grummitt unchanged.
+
+## Intake D of 30 December 2026 — new entries (see research/assessments-2026-12-30-d/)
+
+- **Ágoston 2005 — Gábor Ágoston, *Guns for the Sultan: Military Power and the Weapons Industry
+  in the Ottoman Empire* (CUP, 2005).** `corpus/retrieved/` (image-only PDF, OCR'd in full for
+  this intake; OCR'd copy at `text-2026-12-30-d/agoston-ocr/agoston-ocr.pdf`, sidecar
+  `text-2026-12-30-d/agoston-guns-sultan.txt`); **printed = PDF − 20 on the OCR'd copy.** **T2 —
+  the standard archival monograph; the book from which Ágoston 2014 (already in repo) is
+  condensed.** **retrieval-master row 162 Ágoston limb CLOSED (row 629 the same).** Read: Intro;
+  ch. 2 in full (pp. 15–60); ch. 3 at pp. 61–66; ch. 4 at pp. 96–110; ch. 6 at pp. 164–165, 178;
+  Conclusions in full (pp. 190–203). USED FOR **§IV** (and ch10 §II, ch06 §III, Coda §I):
+  - **The sequence in his own voice — §IV CONFIRMED**: topçus "paid in the form of military
+    fiefs (timar)" by the 1390s and "within a generation or so" in cash as "an integral part of
+    the Sultan's permanent household forces" (p. 20); the Janissaries "financed by the treasury
+    and remained under the direct command of the Sultan" (p. 22); **"The Janissaries represented
+    the corner-stone of the centralizing political technology of the Ottoman Sultans and
+    provided the ruler with a permanent armed force well before similar standing armies were
+    established in Western Europe … the Sultans using the Janissaries and the salaried
+    cavalrymen of the Porte could claim a monopoly over organized violence, in sharp contrast
+    to their European counterparts who had to rely upon and negotiate with local power-holders"
+    (p. 23)**; the artillery corps "established only later, under Sultan Murad II (r. 1421–51),
+    well before such artillery units became an integral part of the armies of Europe" (p. 28);
+    "it was Mehmed II (r. 1451–81) who, in the years following the conquest of Constantinople in
+    1453, founded the Tophane-i Amire … It is not clear, however, whether Mehmed established a
+    new military compound without antecedents or inherited a Genoese foundry" (p. 178). In
+    Europe the gunners' transformation into salaried soldiers "took place between 1500 and
+    1700" and is "labeled the emergence of the European fiscal-military state and of the
+    standing army" (p. 20).
+  - **The payrolls §IV lacked — Table 2.2, p. 30 (artillery corps, central-treasury payroll)**:
+    1514: 1,171 (348 topçu); 1527: 2,162 (695); 1567: 2,671 (1,204); 1598: 6,527 (2,827); 1609:
+    7,966; 1669: 8,014; 1698/99: 15,307 (4,604); 1514 "372 gun carriage drivers were paid by the
+    central treasury" (p. 28); Spain's 158 gunners in 1563 against four times as many Ottoman
+    topçus (p. 33). **Table 2.1, p. 25 (Janissaries)**: 1514 10,156; 1526 7,886; 1567–68 12,798;
+    1609 37,627; 1660–61 54,222. **Not in the book: the 1484 register's 7,841 (2014: 113)** —
+    that figure stands on the article alone.
+  - **PIN CORRECTIONS to the 2014 citations (register; no draft change)**: (i) **the Tophane
+    superlative "one of the first arsenals in late medieval Europe to be built, operated, and
+    financed by a central government" (2014: 101) is the article's; the book qualifies "built"
+    (p. 178, above)** — keep the pin to 2014 and add the book's caution. (ii) **"Military
+    devolution" (2014: 121–3) is the article's term; the book carries the data** — "the salary
+    burden was a source of financial distress in an empire that faced continuous treasury
+    deficits from the early 1590s" (p. 26) and Table 2.1. (iii) **2014: 109 ("but one element" at
+    Constantinople) — RE-CHECK against Agoston-2014.txt**: the book is *less* sceptical — "The
+    effectiveness of cannon during the siege of Constantinople in 1453 is usually accepted,
+    although some deny the role of cannons or have qualified their significance" (p. 66);
+    bronze pieces "proved to be decisive during the siege" (p. 65). If the article says what
+    the draft says, cite it and set p. 66 beside it.
+  - **THE SCOPE-CONDITION SENTENCE, p. 59 (Safavids)**: "Nor was artillery essential for
+    monopolizing the means of organized violence and for subduing possible alternative centers
+    of power in a country that lacked fortified towns where rebels could have found refuge."
+    **The mechanism's precondition — armed intermediaries behind walls — stated by its critic;
+    reaches CLAUDE.md §2 (critiques Objection 7); stopped.**
+  - **Saltpetre and the treasury, p. 104**: "the Ottoman government declared the production of
+    weapons and munitions a state monopoly … To ensure government monopoly over saltpeter, the
+    Porte tried to place villages with saltpeter deposits under the supervision of the
+    treasury"; the ocaklık system (pp. 105–110). **Conclusions, pp. 201–202**: "It was not better
+    guns that ultimately gave the advantage to the Europeans, but better drill, command and
+    control, and bureaucratic administration"; the Ottoman success built on "efficient Ottoman
+    administrative, financial and logistical systems through which the Porte was able to
+    mobilize its resources" (p. 202). **P. 195**: "Ottoman pressure played an important role in
+    Habsburg military-fiscal modernization" (for the Coda). **P. 203**: Russia's 450,000-man army
+    "on about one fifth of the revenue of France" — a caution on revenue as the measure.
+  - **For ch06 §III (carriages), p. 28**: gun carriages in the 1473 campaign "preceding the
+    French who were the first in Western Europe to introduce mobile land carriages for heavy
+    ordnance at the end of the century". For ch07, p. 23: the Habsburgs "possessed the first
+    permanent troops of any importance during the Thirty Years War" and a standing army "only
+    under Leopold I".
+- **Febvre & Martin 1976 — Lucien Febvre and Henri-Jean Martin, *The Coming of the Book*, trans.
+  David Gerard (NLB, 1976; from *L'Apparition du livre*, 1958/1971).** `corpus/retrieved/`
+  (sidecar `text-2026-12-30-d/febvre-martin-coming-book.txt`); **printed = PDF + 1** (the only
+  work in this intake whose offset runs the other way). **T2 — foundational; superseded in the
+  incunabula counts, not displaced as the frame.** **retrieval-master row 163 Febvre & Martin
+  limb CLOSED** (Eisenstein English edition OPEN). USED FOR **§V**:
+  - **THE TOTALS — §V's [GAP] CLOSES**: "by the close of the 15th century, about 50 years after
+    printing began, at least 35,000 editions had been produced, amounting, at the lowest
+    estimate, to 15 or 20 million copies … No fewer than 236 towns had seen printing presses
+    installed" (p. 186); the basis: "Some 30,000–35,000 different editions printed between 1450
+    and 1500 have survived, representing 10,000–15,000 different texts … Assuming an average
+    print run to be no greater than 500, then about 20 million books were printed before 1500"
+    (p. 248); n. 343 (p. 350): Loublinsky "somewhere between 12 and 20 million". **The 20 million
+    is an arithmetic product on an assumed run of 500, and the draft should say so.** The
+    sixteenth century: "150,000–200,000 editions", "150–200 million copies" (p. 262); Luther's
+    Bible "one million during the first half of the 16th century" (p. 295). **No "Clapham" in
+    Febvre & Martin** — the 8 million is Eisenstein's carrying of Clapham, as the entry above
+    already says.
+  - **THE PRESS'S PRICE — §V's "longbow-priced" QUALIFIED**: Ferrebouc's press 10 livres (1513);
+    Hopyl's five presses "24 livres (46 livres with the tympans)" against "ten founts … around
+    360 livres" and punches and dies "more than 200 livres" (1523); "the cost of printing presses
+    in Paris between 1520 and 1523 varied … from 9 livres to 20 livres, a comparatively small
+    sum … Hire of a press in 1515 cost 40 sols per year … So the press itself was relatively
+    inexpensive. The purchase of type, which had, moreover, to be frequently renewed, was more
+    of a burden" (pp. 109–110). **True of the press; not of the house. The disanalogy stands —
+    even Hopyl's 700 livres is a merchant's capital, not a prince's — but the clause should
+    carry the distinction.**
+  - **CONTROL BEFORE 1540 — the continental sequence §V lacked**: privileges from Milan 1481,
+    Venice soon after; in France and the Empire rulers "sought also to transform these
+    privileges into a means for the closer supervision of the production of the presses" (p.
+    241); ecclesiastical preventive censorship — Cologne 1475, Mainz 1486/1496, Treviso 1491,
+    Alexander VI's *Inter multiplices* 1501, Leo X at the Lateran 1515 (pp. 244–245); the
+    imperial censor Oessler (p. 245); **French royal licensing before publication only in 1563
+    under Charles IX (pp. 241, 246) — England's proclamation of 16 November 1538 is EARLY in
+    the European sequence**; the verdict: "Under cover of copyright regulations the King … kept
+    a close watch on book production, but 'undesirable' books still continued to circulate"
+    (p. 246); "official censorship as it was then understood had proved to be ineffectual"
+    (p. 247); the reason — "the traditional impotence of the administration when it came to
+    preventing the spread of new ideas" (p. 244), books "small objects and easily concealed"
+    (p. 247). **Companies of Stationers chartered "from 1548 in Venice, 1557 in London and about
+    1570 in Paris, and soon in all the great cities of Europe except perhaps in Holland",
+    because "The state, of course, was favourably disposed to this development, which led to
+    the establishment of corporations which were easier to manage politically, allowed greater
+    surveillance and control of the trade" (p. 141)** — §V's 1557 as a European pattern.
+  - **Variances to record, not to resolve**: the draft's "250 to 280 towns" v. F&M's 236 (p.
+    186; the open counts are later and higher); the ISTC's 27,500 recorded editions v. F&M's
+    30,000–35,000 surviving (different objects).
+- **Brady, Oberman & Tracy 1994 — Handbook vol. 1 (Brill).** Full entry at ch10/sources.md
+  intake D. For this chapter: **Kafadar, "The Ottomans and Europe", p. 594**: by the 1443
+  campaign "The sultan's most important military force turned out to be his standing
+  ('Janissary') army of infantry and artillery, whose star was now beginning to rise" — a second
+  Ottomanist for Ágoston's sequence; **p. 595**: Mehmed II's "imperial project" with 1453 as "its
+  hinge". **Loades, "England under the Tudors", p. 410** (§II): Henry VII's six parliaments to
+  1497 and one in 1504 against Francis I's thirty-three years without an Estates-General and
+  Henry VIII's ten parliaments; **p. 411**: statute "in 1536 to dissolve the lesser monasteries"
+  (spine row (k) at T2).
+- **Bonney 1999 — Ormrod, "England in the Middle Ages", pp. 33, 47.** Full entry at
+  ch10/sources.md intake D. For §II and Decision 8: the tax-state prototype "abandoned in
+  favour of the older domain model" after 1453 (p. 33); consent "the only effective and lasting
+  answer to the growing challenge of financing the state in early modern England" (p. 47).
+
+### Flags this intake touches (marked here; NOT edited in draft.md)
+
+- **§V, "[GAP: the Febvre & Martin volume behind the totals is on the acquisition list;
+  Eisenstein 1979 pin only, re-quote from the English edition]" — CLOSABLE AT RENOVATION on the
+  F&M half**: pp. 186, 248 and n. 343; "the higher the older estimates" → Febvre & Martin's
+  product of 30,000–35,000 editions and an assumed run of 500, stated as such. The Eisenstein
+  English-edition re-quote half stays OPEN.
+- **§V, "because the instrument was longbow-priced" — CLAUSE PROPOSED**: true of the press
+  (9–20 livres; rentable for 40 sols a year), not of the type (pp. 109–110); the disanalogy
+  stands and is stronger for the distinction. Spine row (p) confirmed with this refinement.
+- **§V, "the royal proclamation of 16 November 1538 required pre-publication licensing" and "The
+  Stationers' charter of 1557" — STRENGTHENED with the continental comparators**: France licensed
+  by the crown only in 1563; Venice chartered its Stationers in 1548, Paris c. 1570 (pp. 141,
+  241, 246).
+- **§V, "presses in roughly 250 to 280 towns by 1500" and "some 27,500 incunabula editions" —
+  VARIANCES RECORDED** (F&M 236 towns; 30,000–35,000 editions); the ranges may stand with the
+  variance noted.
+- **§IV, "the Tophane, 'one of the first arsenals … financed by a central government'" (2014:
+  101) — PIN STANDS; book's caution to be added** (p. 178).
+- **§IV, "firearms were 'but one element' at Constantinople" (2014: 109) — RE-CHECK AT
+  RENOVATION against the article; book p. 66 beside it.**
+- **§IV, "7,841 of them on the pay register of 1484" (2014: 113) — STANDS on the article alone**
+  (not in the book).
+- **§IV, the "military devolution" passage (2014: 121–3) — CONFIRMED in data; the term is the
+  article's.** Table 2.1 and p. 26 to be cited beside it.
+- **§IV, "A polity that had built household, register and cash-paid core by pre-artillery means
+  was thereby the polity able to cast and feed the guns of 1453" — CONFIRMED in the author's
+  voice** (pp. 20, 22–23, 28, 178); **Table 2.2 (p. 30) is the payroll the section lacked.**
+- **§IV, the disanalogy ("the mechanism's sequence runs the other way") — reaches CLAUDE.md §2
+  via Ágoston p. 59; critiques Objection 7; STOPPED.**
+- **RETRIEVAL**: row 162/629 Ágoston limb CLOSED; row 163 F&M limb CLOSED (Eisenstein English
+  edition OPEN); İnalcık's book and Murphey unchanged (OPEN).
