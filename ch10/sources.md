@@ -3044,3 +3044,74 @@ Nothing in draft.md is touched by this run.*
 - **RETRIEVAL**: nothing on this chapter's critical path moves — Henneman vol. ii and
   Oman vol. II stay PROMOTED and OPEN; the 1439 ordonnance text and the Public Weal
   witness stay OPEN.
+
+## Intake C of 30 December 2026 — new entries (see research/assessments-2026-12-30-c/)
+
+- **Kendall 1971 — Paul Murray Kendall, *Louis XI: "…the universal spider…"* (George Allen &
+  Unwin, 1971).** `corpus/retrieved/Kendall-Louis-XI-Universal-Spider.pdf`; Internet Archive
+  scan, **printed = PDF − 8**, verified at three points. **T3 for interpretation; usable for
+  dates where the Milanese dispatches he names carry them.** Notes discursive and
+  chapter-keyed (pp. 401–448). **RETRIEVAL LIST item 4, Kendall limb CLOSED; Favier OPEN.**
+  Read at chs. 12–14 (the Public Weal, pp. 142–159, 183–185), ch. 15 (Normandy, p. 196), ch. 22
+  (Nancy, p. 320), ch. 24 (the Angevin inheritance, pp. 351–352), the spider pages (pp. 24, 270
+  n., 385) and the Epilogue (p. 384). USED FOR **§V**:
+  - **The Public Weal's programme, pp. 143, 146**: the magnates united "on behalf of the bien
+    publique (general welfare) to remedy injustices and to sweep away taxes which were
+    driving the realm to perdition" (p. 143); "taxes abolished… It was, indeed, the Praguerie
+    all over again, with a vengeance" (p. 146); Bourbon's men "appropriating royal tax moneys
+    and seizing all royal officers" (p. 143). **Berry the nominal head, p. 146** ("'in all these
+    transactions no one is named except the Duke of Berry'"); Charolais took the Burgundian
+    government only in March 1465 (p. 147).
+  - **Montlhéry, pp. 155, 158** ("Tuesday, July 16"); **the towns loyal, p. 146** (Amiens, Rheims,
+    Rouen, Paris, Orleans, Poitiers, Montpellier; Lyons "no matter what happens"); **Conflans
+    5 October and Saint-Maur 29 October 1465, pp. 183, 185**; **the grants, pp. 183–185**: to
+    Berry (Normandy), Charolais and St Pol — Brittany its ecclesiastical jurisdiction and
+    disputed lands; Armagnac "very little except his pardon"; Nemours Roussillon and a
+    pension; Calabria "forced to settle for a sum of money"; Bourbon bought into service with
+    "the governorship of eastern France from the Loire to Lyons, almost a quarter of the
+    realm" (p. 185); the king "now able to deal with them singly" (p. 183). **Normandy retaken,
+    p. 196** (Rouen 16 January 1466). **Nancy, p. 320** (January 1477).
+  - **THE ANGEVIN INHERITANCE, pp. 351–352**: "When old King René… died in July of 1480 the
+    Duchies of Anjou and of Bar came, by agreement, to Louis XI, René leaving his independent
+    County of Provence to his nephew Charles, Count of Maine. But childless Maine had already
+    made a will in the King's favor. On his death the following year, the Counties of
+    Provence and Maine fell to the crown." **No "day before he died"; no document cited** (the
+    chapter's note 1, p. 455, concerns Margaret of Anjou's death in 1482). "By good luck and
+    management" (p. 351).
+  - **The spider, pp. 24, 270 n., 385**: Molinet's (p. 270 n.); Kendall's own gloss diplomatic —
+    "the inevitable conqueror in all negotiations" (p. 24); "'The universal spider' still
+    remains… something of a figure of controversy" (p. 385). **Chastellain is nowhere credited
+    with the phrase.**
+  - **The apparatus in the ambassadors' words, pp. 142, 145, 147, 201**: "several thousand
+    soldiers of the standing army" within hours of Poitiers (p. 145); the treasure at Thouars
+    "more than two million crowns" (p. 142); April 1465, "about thirteen thousand men under…
+    the Count of Maine" and "eleven thousand, including eight hundred crack lances of the
+    standing army", the train "stretching out more than six leagues" (p. 147); the 1466
+    enlargement to twenty companies and the Montargis artillery park (p. 201). **René bought,
+    p. 146**: "twelve thousand crowns in cash and eighteen thousand more in assignments on
+    crown revenue". **Mandrot via Kendall, p. 384**: the middle classes "preferred" royal power
+    "however heavy it was".
+  - **Chastellain t. V located, not read**: "Mont-le-Héry" at sidecar lines 7782, 15292 and
+    Conflans at 7861 n. (`text-2026-12-30/Chastellain-Oeuvres-t5-1464-1470-ocr.txt`); Commynes
+    Book I remains the T1 for Montlhéry.
+
+### Flags this intake touches (marked here; NOT edited in draft.md)
+
+- **§V, "Anjou, Maine and Provence had come to the crown by 1481 (the last count of Maine
+  naming Louis heir the day before he died — the date tradition varies and is flagged [GAP:
+  pin to a Louis XI biography on retrieval])" — SPLIT.** The two-stage sequence (Anjou and Bar,
+  July 1480, by agreement; Maine and Provence, 1481, under a will already made) is **CLOSABLE
+  AT RENOVATION at T3** on Kendall pp. 351–352; **the "day before he died" clause is not
+  Kendall's and has no other carrier — RE-SOURCE OR CUT** (Favier OPEN).
+- **§V, "the princes won on paper nearly everything" — CLOSABLE AT RENOVATION**: true of
+  Berry, Charolais and St Pol; the rest were dealt with "singly" (Kendall pp. 183–185). Say so.
+- **§V, "Charolais of Burgundy at their head" — ACCEPTABLE as a judgement of weight** (Berry
+  the nominal head, p. 146; Charolais in power from March 1465, p. 147); no change required.
+- **§V, the spider [NOTE: the reading is the book's own…] — CONFIRMED AS NECESSARY**: Kendall's
+  gloss is diplomatic too (p. 24); the fiscal reading stays marked as the book's.
+- **§V, "the near-tripled levy, the standing companies, the enlarged train" — CORROBORATED at
+  T3** (pp. 145, 147, 201); the Milanese dispatches Kendall names are the T1 to pin.
+- **Péronne (October 1468, Kendall pp. 210–216)** — not in the draft; nothing verified.
+- **RETRIEVAL**: item 4 Kendall limb CLOSED; Favier OPEN; **nothing on the critical path moves**
+  — Henneman vol. ii and Oman vol. II stay PROMOTED and OPEN; the 1439 ordonnance text and the
+  Public Weal witness stay OPEN (Kendall is corroboration, not the witness).

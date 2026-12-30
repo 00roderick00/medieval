@@ -4174,3 +4174,51 @@ STATUS: Revisions 50 PENDING HUMAN REVIEW; Revisions 49 PENDING HUMAN REVIEW;
 Revisions 48 PENDING HUMAN REVIEW; Revisions 47 PENDING HUMAN REVIEW; Revisions 46
 PENDING HUMAN REVIEW; Revisions 45 PENDING HUMAN REVIEW; Revisions 42–44 PENDING HUMAN
 REVIEW; Revisions 31–41 PENDING HUMAN REVIEW; Revisions 1–30 as before.
+
+51. **(2026-12-30 — Kendall, *Louis XI: the universal spider* (1971), read at the Public Weal,
+    Normandy, Nancy, the Angevin inheritance and the spider pages; intake C. PENDING HUMAN
+    REVIEW.)** Assessment in research/assessments-2026-12-30-c/Kendall.md; pins in sources.md
+    under "Intake C of 30 December 2026". **T3 for interpretation.** Nothing in draft.md is
+    touched.
+    - **CONFIRMS (T3; dates anchored in the Milanese dispatches he names).** §V's Public Weal —
+      "the reform of the realm as its stated programme and the dismantling of the fiscal
+      machine as its evident one" — in Kendall's words: "to sweep away taxes which were
+      driving the realm to perdition" (p. 143), "the Praguerie all over again, with a vengeance"
+      (p. 146); Montlhéry Tuesday 16 July 1465 (pp. 155, 158); the towns loyal (p. 146); Conflans
+      5 October and Saint-Maur 29 October (pp. 183, 185); Normandy retaken by January 1466 (p.
+      196); Nancy January 1477 (p. 320); the spider Molinet's (p. 270 n.), Chastellain nowhere
+      credited; and §V's [NOTE] that the fiscal reading is the book's own is confirmed as
+      necessary — Kendall's gloss is diplomatic (p. 24).
+    - **CORRECTS.** (i) **The Angevin [GAP]**: Anjou and Bar came "by agreement" on René's death
+      in July 1480; Maine and Provence on Charles of Maine's death "the following year" under
+      a will "already made" (pp. 351–352). **The draft's "day before he died" is not Kendall's,
+      and he cites no document** — RE-SOURCE OR CUT that clause; the two-stage sequence is
+      CLOSABLE at T3. (ii) **"Nearly everything"** is true of Berry, Charolais and St Pol; the
+      others were dealt with singly — Armagnac "very little except his pardon", Calabria "a sum
+      of money", Bourbon bought with a governorship (pp. 183–185). (iii) **"Charolais at their
+      head"** — Berry was the nominal head (p. 146); acceptable as weight.
+    - **ADDS — proposals only.** (i) **§V's "standing companies, the enlarged train" in the
+      ambassadors' numbers** (pp. 145, 147, 201): eight hundred lances of the standing army in
+      April 1465, a train of six leagues, twenty companies and the Montargis park in 1466 — the
+      dispatches are the T1 to pin at renovation. (ii) **René bought for 30,000 crowns** (p.
+      146) — the pension as instrument, for "pension and outlive". (iii) **Mandrot's middle
+      classes preferring royal power "however heavy"** (p. 384) — the one place Kendall touches
+      the mechanism, at second hand.
+    - **CONTRADICTS — at T3, and under an existing objection.** "By good luck and management"
+      (p. 351) is the dynastic-accident reading of the Angevin and Burgundian windfalls, set
+      against §V's "not by battle but by the patient application of superior permanence". The
+      draft already marks its reading as inference. **Recorded at critiques.md Revisions 28
+      under Objection 14 (Anderson), not as a new objection; it does not independently reach
+      the ruling Anderson reaches** — §7's tense governs the present-day prediction, and ch10's
+      Louis XI is the mechanism's historical case, argued rather than assumed. **Nil finding on
+      rulings.**
+    - **Procedural.** RETRIEVAL item 4 Kendall limb CLOSED; Favier OPEN. Flags: one SPLIT
+      (sequence CLOSABLE at T3; "day before" RE-SOURCE OR CUT); one CLOSABLE AT RENOVATION
+      ("nearly everything"); the critical path unmoved.
+
+---
+
+STATUS: Revisions 51 PENDING HUMAN REVIEW; Revisions 50 PENDING HUMAN REVIEW; Revisions 49
+PENDING HUMAN REVIEW; Revisions 48 PENDING HUMAN REVIEW; Revisions 47 PENDING HUMAN REVIEW;
+Revisions 46 PENDING HUMAN REVIEW; Revisions 45 PENDING HUMAN REVIEW; Revisions 42–44 PENDING
+HUMAN REVIEW; Revisions 31–41 PENDING HUMAN REVIEW; Revisions 1–30 as before.

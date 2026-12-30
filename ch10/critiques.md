@@ -2007,3 +2007,17 @@ recommended.
     convincing"; the chapter's dating sits inside a framework the author of the rival
     chronology has endorsed. The Bean concession (§VII) is unaffected and stays at full
     strength.
+
+## Revisions (2026-12-30 — intake C, PENDING HUMAN REVIEW)
+
+28. **Objection 14 (Anderson) — the dynastic-accident reading arrives in its polite form, at
+    T3.** Kendall 1971: 351 — "By good luck and management" — on the Angevin and Burgundian
+    windfalls of 1477–81, against §V's "patient application of superior permanence". Recorded
+    here because it is the same line as Anderson's (the centralisation happened by dynastic
+    accident and marriage, not by the mechanism), not a new one; Kendall is a biographer, not
+    a theorist, and theorises nothing. The chapter's answer is unchanged: the windfalls fell
+    to a crown that could hold them because it could pay for the sword, and §V already marks
+    its reading as inference. **Does not independently reach the ruling Anderson reaches; the
+    ruling stands as recorded.** One correction travels with it: the Angevin sentence's "day
+    before he died" is no one's and is flagged RE-SOURCE OR CUT; the two-stage sequence
+    (1480; 1481) is Kendall's (pp. 351–352).
