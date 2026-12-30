@@ -2193,3 +2193,75 @@ five more; it moved nothing at the top of the critical path, which is unchanged 
     Wolfe; Kantorowicz; Strayer & Munro p. 115; the 1439 ordonnance text; the Public Weal
     witness; the Veritas 2020 Scott repagination** — ALL OPEN AND UNCHANGED by intake C
     (Kendall is corroboration for the Public Weal, not the witness).
+
+## Arrivals of 30 December 2026 (D) — fourth intake run of the day, STEP 0
+
+*Executed against research/claude-code-instruction-source-intake-2026-12-30-d.md, after
+run C's report was committed (27ae56e, 09:13 UTC). The instruction expects TEN files;
+Roderick's message says TWELVE. Twelve were found with modification times after 27ae56e:
+the ten the instruction names (17:11–17:15 UTC; 12:11–12:15 local) and two more at
+17:18–17:19 UTC — Oman vol. II and la Marche's Mémoires t. IV — which are critical-path
+items 2 and 4 of every report of the day. Nothing missing; two unexpected, both on the
+ledger, both taken into the run as items 11 and 12 (a third STEP 1 session).*
+
+### The twelve files, classed (0.1)
+
+| # | File | What it is (from its own title page) | Class | Row |
+|---|---|---|---|---|
+| 1 | `bonney-fiscal-state.pdf` | Bonney (ed.), *The Rise of the Fiscal State in Europe, c. 1200–1815* (OUP, 1999) — Introduction Bonney; ch. 1 Ormrod (England, Middle Ages); ch. 2 O'Brien & Hunt; ch. 3 **Henneman** (France, Middle Ages); ch. 4 Bonney (France 1494–1815); ch. 5 Ladero Quesada (Castile); ch. 6 Gelabert; further national chapters | (a) on ledger, arrived | row 106 Bonney limb → **IN REPO 2026-12-30 (D)**; *Economic Systems* and Ormrod et al. OPEN |
+| 2 | `agoston-guns-sultan.pdf` | Ágoston, *Guns for the Sultan: Military Power and the Weapons Industry in the Ottoman Empire* (CUP, 2005) — **image-only; OCR'd IN FULL this run** (tesseract eng; diacritics mangled, roman text good) | (a) | row 162 Ágoston limb → **IN REPO (D)**; İnalcık book, Murphey OPEN |
+| 3 | `Curry-Hughes-Arms-Armies-Fortifications-Hundred-Years-War-1994.epub` | Curry & Hughes (eds.), *Arms, Armies and Fortifications in the Hundred Years War* (Boydell, 1994) — twelve chapters (Bennett, Ayton, **Curry**, Vale, Ormrod, M. Jones, Hughes, Kenyon, **R. D. Smith on artillery**, Hardy, Friel, Kemp); page-per-file EPUB, **printed page numbers carried by the filenames** | (c) **unlisted — ROW CREATED below** | **NEW ROW → IN REPO (D)** |
+| 4 | `burne-agincourt-war.epub` | Burne, *The Agincourt War* (1956) — **the 2014 Frontline paperback with Anne Curry's Foreword; printed-page anchors present, 2014 pagination** | (a) | row 204 Burne limb → **IN REPO (D), pins to the 2014 edn**; Nicolle, Barker-at-scholarly-level OPEN |
+| 5 | `febvre-martin-coming-book.pdf` | Febvre & Martin, *The Coming of the Book*, **trans. David Gerard, NLB 1976 (first English edition)**; from *L'Apparition du Livre* (1958) | (a) | row 163 Febvre & Martin limb → **IN REPO (D)**; Eisenstein 1979 (English) and Johns monograph still OPEN |
+| 6 | `guehenno-end-nation-state.pdf` | Guéhenno, *The End of the Nation-State*, trans. Elliott (Minnesota, 1995); from *La fin de la démocratie* (1993) | (a) | row 193 → **IN REPO (D)** |
+| 7 | `Rollo-Koster-Avignon-Papacy.pdf` | Rollo-Koster, *Avignon and Its Papacy, 1309–1417* (**Rowman & Littlefield, 2015** — not Brill) | (a) | row 54 → **IN REPO (D)** |
+| 8 | `Lubkin-Renaissance-Court-Milan.pdf` | Lubkin, *A Renaissance Court: Milan under Galeazzo Maria Sforza* (California, 1994) | (a) | row 76 → **IN REPO (D)** |
+| 9 | `Wickham-Sleepwalking-New-World.pdf` | Wickham, *Sleepwalking into a New World: The Emergence of Italian City Communes in the Twelfth Century* (Princeton, 2015) | (a) | row 51 Wickham limb → **IN REPO (D)**; Jones, *The Italian City-State* OPEN |
+| 10 | `brady-oberman-handbook-vol1.pdf` | Brady, Oberman & Tracy (eds.), *Handbook of European History 1400–1600*, **vol. 1 only: Structures and Assertions** (Brill, 1994) — text layer present, no OCR needed; chapters by Chevalier (France), Loades (England), Press (Empire), Kamen (Iberia), de Schepper (Netherlands), **Mallett (Art of War), Tracy (Taxation and State Debt), Kafadar (Ottomans)**, Munro, Van Engen, Marino, Rowan and others. **No Blickle chapter — his is in vol. 2, NOT in repo** | (a) | row 78 → **IN REPO (D), vol. 1 only** |
+| 11 | `Oman-ArtOfWar-vol2-1924.pdf` | Oman, *A History of the Art of War in the Middle Ages*, **2nd edn, vol. II: 1278–1485 (Methuen, 1924)** — IA scan | (a) **unlisted in the instruction**; critical-path item 2 | the "Oman vol. II" row (recorded at the run-A STEP 1 note, line c. 1474) → **IN REPO (D)** |
+| 12 | `OlivierDeLaMarche-Memoires-vol4-Beaune-dArbaumont.pdf` | *Mémoires d'Olivier de la Marche*, ed. Beaune & d'Arbaumont, **t. IV (SHF, Paris 1888)** — the *Estat de la maison du duc Charles* tome; IA-style OCR, French | (a) **unlisted in the instruction**; critical-path item 4, la Marche limb | the NEW ROW of run B (ch10, beside Vaughan *Philip the Good*) → **IN REPO (D)** |
+
+### 0.2 — Extraction, offsets and findings that change what the run can do
+
+Sidecars in `corpus/retrieved/source-library/text-2026-12-30-d/` (gitignored), each
+headed with identification, edition, offset rule and text-quality notes. Offsets
+(printed = PDF −): Bonney 11; Brady–Oberman 26; Febvre & Martin **+1**; Guéhenno 15;
+Lubkin 25 before the plates (PDF c. 236–251) and 41 after; Rollo-Koster 16; Wickham 12;
+Oman II 26; la Marche t. IV 172 for the arabic text (roman front matter to c. clxx);
+Ágoston 20. Burne and Curry & Hughes are EPUBs with printed-page anchors (Burne's are the
+**2014** pagination; Curry & Hughes's are the 1994 Boydell pages, carried by the filenames,
+with "110-N" for the plate section).
+
+1. **Ágoston was image-only and was OCR'd in full** (the instruction's "in full"); roman
+   text is good, Turkish diacritics are not — every Ottoman term is to be checked against
+   the page image before it is quoted. **Brady–Oberman has a text layer and needed no OCR.**
+2. **The Introduction's Curry quotation is not in the 1994 volume.** "could not be provided
+   by any other organisation than the state… at the level required" — grep over the whole
+   Curry & Hughes text returns nothing. The drafts source it to **Curry 2010, "Guns and
+   Goddams", JMMH 8, p. 188** (in repo at `source-library/open-access/`), and that is where
+   it is. Curry's 1994 chapter is "English Armies in the Fifteenth Century", pp. 39–68.
+3. **The Handbook is vol. 1 only and has no Blickle chapter**: the ch07 comparative frame
+   must come from Press (Empire), Rowan (urban communities) and Robisheaux (village)
+   instead; Blickle's "Communal Reformation" chapter is in vol. 2, which stays OPEN.
+4. **Burne's pins are to the 2014 Frontline edition**, not to the 1956 original; recorded
+   on every pin.
+5. **Rollo-Koster is the 2015 Rowman & Littlefield edition**, not Brill as the instruction
+   guessed.
+6. **La Marche t. IV is the *Estat de la maison* tome** (November 1474), which is exactly
+   what run B's new row asked for; it also carries the Beaune–d'Arbaumont *Notice
+   biographique* with the 1465 Montlhéry/Conflans service. The "300 carts" quotation ch10
+   §VI carries via DeVries is to be looked for here and in t. III (not in repo).
+7. **Oman vol. II (1924) is the volume every Oman dependency of the project points to**:
+   Bean's Normandy figure "at Oman II p. 226", Bean's compagnies payroll "at II p. 432",
+   Howard's n. 6 "ii. 384", the gunpowder book, the Swiss book, Formigny and Castillon.
+
+**STEP 1 follows in the instructed order, five works per session: session 1 — Bonney,
+Ágoston, Curry & Hughes, Burne, Febvre & Martin; session 2 — Rollo-Koster, Lubkin,
+Wickham, Brady–Oberman, Guéhenno; session 3 — Oman II, la Marche t. IV (the two
+unlisted arrivals; questions taken from their ledger rows).** Assessments into
+`research/assessments-2026-12-30-d/`. Manuscript confirmed unchanged before STEP 1:
+123,801 words, 295 endnotes, 156 flags (assemble run this session, 74d218d).
+
+### NEW ROW (0.1, class (c))
+
+| Curry & Hughes (eds.), *Arms, Armies and Fortifications in the Hundred Years War* (Boydell, 1994) | ch06, ch10 (R. D. Smith on artillery myth; Curry on the fifteenth-century English establishment; Kenyon on coastal artillery fortification; Ormrod on the domestic fiscal response); the Introduction's Curry concession is NOT here (Curry 2010: 188) | T2 | **IN REPO 2026-12-30 (D)** — `Curry-Hughes-…-1994.epub`; sidecar `text-2026-12-30-d/Curry-Hughes-1994.txt` |
