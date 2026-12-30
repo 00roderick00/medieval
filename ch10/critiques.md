@@ -2021,3 +2021,118 @@ recommended.
     ruling stands as recorded.** One correction travels with it: the Angevin sentence's "day
     before he died" is no one's and is flagged RE-SOURCE OR CUT; the two-stage sequence
     (1480; 1481) is Kendall's (pp. 351–352).
+
+## Objection 15 — The fiscal historians' periodisation, stated together: Bonney–Ormrod, Parker and Henneman — the fifteenth-century settlement is a tax state's prologue, not a fiscal state's birth (**intake D, 30 December 2026**)
+
+**Why one entry.** Three authorities in three runs have made what is, at bottom, one
+objection from three directions, and the instruction for this intake asks that they be
+stated together. **Henneman 1971** (Objection 13, run A) dates the constitutive fiscal
+turn to 1356 and the escape from the necessity test to the king's captivity — *too early*
+for the mechanism. **Parker 1996** (ch06/critiques.md Objection 10, run B) dates the
+step-change in capital-intensity and administration to 1520–1660 — *too late*. **Bonney
+and Ormrod 1999** (this intake) supply the typology inside which both sit, and in that
+typology the French settlement of 1439–51 is a precocious *tax state* that did not
+"move the system on"; the fourth and system-changing stage, the "fiscal state", is a
+credit achievement reached by Britain alone, and only by 1815.
+
+**Steelman, at full strength, in their words.** The Bonney–Ormrod model "depicts changes
+in European history in terms of the operation of four prevailing types of fiscal system,
+called 'tribute', 'domain', 'tax' and 'fiscal' state"; it "rests on the view (1) that
+crises occur within fiscal systems but do not change their essential nature; (2) that
+revolutions move a fiscal system on (that is, from one system to another)" (Bonney 1999:
+14). "Only one state, Britain, had reached the more advanced stage of a 'fiscal state',
+within the Bonney–Ormrod definition … That combination of sophisticated credit structures
+and a capacity for sustaining fiscal increases over time both in political and in economic
+terms was at the time unique" (p. 15); "perhaps this book should have been entitled *The
+Rise of a Fiscal State in Europe*" (p. 15). Ormrod on the type the French achieved: "a
+strong tendency for precocious and successful tax systems to become ossified and
+increasingly to serve the interests not of the state but of its more powerful subjects"
+(p. 47). Bonney on France: "The two most decisive structural changes to the royal finances
+in the period after 1520 were the development of venality of office and a permanent debt
+in the form of annuities" (p. 150). Add Parker's "Over a century elapsed before the
+European states had expanded their administrative apparatus sufficiently" (1996: 156) and
+Henneman's "Following the capture of the king at Poitiers in 1356, a new fiscal era began"
+(1971: vii), and the objection is complete: **the book has placed the decisive repricing in
+a window the fiscal historians regard as neither the beginning nor the end of the story.**
+
+**The chapter's answer (my grade: GOOD — and it is one answer to the three).**
+*(i) The explanandum.* The book does not claim the fiscal state in Bonney's sense for
+Charles VII; it has never claimed credit, and Decision 12 and the Coda state the
+settlement as a tax settlement. Its explanandum is "the irreversibility of a fiscal
+settlement and the closure of the sub-state path to decisive force inside a polity that
+survives" (§VII) — which Bonney's typology, a typology of revenue systems, does not
+address, and Parker disclaims (1996: 4). *(ii) The figures are theirs.* Henneman 1999 p.
+118: 1.8 million lt by 1460, of which the taille 1.055 million and the domain 50,000 —
+the domain state was gone in France by 1460 and "could never again 'live of its own'"
+(Bonney p. 133), whatever the type that replaced it is called. That is the end of the
+small sovereign in the fiscal historians' own numbers. *(iii) The counter-case is theirs
+too.* Ormrod p. 33: the English tax-state prototype was "abandoned in favour of the older
+domain model" when the war ended in 1453 — the book's "monopoly without the fisc" from
+the authority. *(iv) Consecutive, not rival.* Parker's facet one is the fifteenth-century
+artillery (ch06 Objection 10); Bonney's fourth stage is what the tax state became when it
+learned to borrow; Henneman's 1356 is the first making that 1418 undid (Henneman 1999 p.
+117). The three windows are a sequence, and the book's is the middle one, where the
+weapon forced the second making to stick.
+
+**What remains, honestly.** Two things. *First, register:* the book must stop saying
+"fiscal state" of a polity its own fiscal authority calls a tax state (ch06 §VI; see
+ch06/critiques.md Revisions intake D), and should name the Bonney–Ormrod typology once in
+§VII so the reader knows which vocabulary is being declined. *Second, and the harder one
+— the date:* **Henneman 1999 p. 118, written after Major and citing him (n. 61), still
+dates continuous collection of the taille from 1440: "the crown continued to collect the
+taille henceforth without consulting the Estates further."** Decision 12 moved the hinge
+to 1451 on Major's dismantling of the 1439 tradition. The chapter's answer — the 1451
+ordinance as the first taille des gens de guerre levied by royal command, Major's archival
+demolition — stands, but the chapter must now state 1451 as the revisionist's date against
+the standard account's 1440, not as the consensus. (b), sides named: Major 1960 and
+Decision 12 against Henneman 1999 p. 118 and Henneman 1999 p. 117 ("the decade after 1435
+marked its permanent establishment").
+
+**Reach.** The periodisation objection reaches **CLAUDE.md §1 claim 2** at the level of the
+window, exactly as Parker's did (ch06 Objection 10, "consecutive windows"), and **spine
+§8(i) Decision 12** on register ("tax settlement"). The 1440/1451 (b) reaches **Decision 12
+directly.** Neither is DEFEND-tier; both are **stopped here; Roderick's.** Cross-references:
+ch06/critiques.md Objection 10 (Parker); this file Objection 13 (Henneman); Coda §I.
+
+## Revisions (2026-12-30 — intake D, PENDING HUMAN REVIEW)
+
+29. **Objection 13 (Henneman) — limb (iii)'s missing half is supplied at T2.** The chapter's
+    answer said Charles V's permanence and its undoing were "volume ii and not in repo".
+    Henneman 1999 pp. 112–117 now carries it in his own summary: the 1360s "the true birth of
+    state finance"; under Charles VI the princes "pocketed virtually all sums collected for the
+    crown in their own extensive lands"; "the competing French factions cancelled the aides in
+    1418" (p. 117). The limb is no longer half-sourced; vol. ii stays wanted for the detail.
+30. **Objection 6 (Bean) — the Oman dependency is verified and the "sentence and figure" are
+    exactly that.** Oman II p. 226 ("sixty successful siege-operations in a year and four
+    days") and p. 432 (the twenty compagnies, "the first real standing army") read at the
+    running head. §VII's characterisation stands; the RE-SOURCE OR CUT on it closes
+    (CLOSABLE AT RENOVATION). Bean's "misdated militia" is Bean's own, not Oman's.
+31. **Objection 2 (Curry) — the pre-concession Curry and the 1994 Ormrod.** Curry & Hughes
+    1994 does not carry the concession (it is Curry 2010: 187–88, verified in repo); its
+    Curry chapter has the 1449–50 collapse as "private fortifications … unable to offer any
+    resistance" and places "betrayed by disgruntled natives on watch duty" (p. 60). Ormrod
+    1994 p. 94 — "a reduction in the willingness, rather than the sheer ability, of the
+    political community to pay" — is the England counter-case five years before Ormrod 1999
+    p. 33 said it in the typology's terms. Both strengthen the chapter's answer; nothing
+    changes.
+32. **§II's "first permanent, regularly paid royal army in Latin Christendom" — the Italian
+    limb recorded, under no new objection.** Mallett (Handbook pp. 539–541): the Italian
+    states' "permanent military institutions", "some 50,000 men were kept under arms"
+    1424–54; Lubkin p. 19: Sforza Milan "had the most credible standing army in Europe at the
+    time"; Oman p. 432 and Chevalier p. 382 give the superlative to France with "real" and
+    "of its type". The word "royal" does the work and was chosen to; the chapter should say
+    in a clause that it excludes the Italian ducal and republican forces on purpose.
+33. **Objection 14 (Anderson) — a register caution from Tracy.** "No taxation without
+    negotiation" (Handbook p. 563); collection through estates and local elites everywhere
+    (p. 565). Tracy exempts France of the pays d'élection — "notorious for its relatively
+    dense network of fiscal officials" (p. 572) — which is Decision 14's collecting capacity;
+    and he says the French estates' consent was not required for taxation (p. 564). The
+    caution is that "collecting capacity" must not be allowed to sound like a Weberian
+    bureaucracy, which Objection 14's answer already forbids. No ruling reached.
+34. **§V's La Marche sentence — wrong at source through DeVries, and better than the draft
+    knew.** La Marche, *Estat de la maison*, iv. 90: more than two thousand carts for the
+    artillery alone; three hundred *pieces* serviceable in battle; hacquebuts and culverins
+    "sans nombre"; and at iv. 89–90 the artillery as a fiscal establishment at more than
+    60,000 livres a year. RE-SOURCE, not cut; the chapter gains its one T1 for Burgundy.
+    The Neuss "thicker than rain" half of the NOTE is not in t. IV and stays on the P43-h
+    watchlist.

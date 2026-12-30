@@ -4216,9 +4216,80 @@ REVIEW; Revisions 31–41 PENDING HUMAN REVIEW; Revisions 1–30 as before.
       (sequence CLOSABLE at T3; "day before" RE-SOURCE OR CUT); one CLOSABLE AT RENOVATION
       ("nearly everything"); the critical path unmoved.
 
+52. **(2026-12-30 — Bonney (ed.), *The Rise of the Fiscal State in Europe*; Brady, Oberman &
+    Tracy (eds), *Handbook of European History*, vol. 1; Oman, *Art of War*, vol. II; la Marche,
+    *Mémoires*, t. IV (the *Estat de la maison*); with Ágoston, Curry & Hughes, Rollo-Koster and
+    Lubkin at their ch10 pins — read in full at the chapters named; intake D. PENDING HUMAN
+    REVIEW.)** Assessments in research/assessments-2026-12-30-d/ (Bonney.md, Brady-Oberman.md,
+    Oman-II.md, LaMarche-t4.md, Agoston.md, Curry-Hughes.md, Rollo-Koster.md, Lubkin.md); pins in
+    sources.md under "Intake D of 30 December 2026". Nothing in draft.md is touched.
+    - **(a) CONFIRMS.** §III's "tax settlement and not a credit one" at T2 from the fiscal
+      historians themselves — Henneman 1999 p. 120 ("Borrowing also was abandoned when regular
+      taxes met royal needs … confiscating the assets of their principal creditors"), Bonney p.
+      150 (venality and the rentes "after 1520"), Tracy pp. 566–567 — beside Stasavage; the
+      settlement's sequence and figures (Henneman pp. 117–120: 1439 grant, 1440 Praguerie,
+      1445 companies, 1.8m lt by 1460 of which 1.055m taille and 50,000 domain, 1483 cut to
+      1.5m); §VII's double monopoly in Chevalier's sentence (Handbook p. 382: "the double
+      monopoly of armed force and taxation … without checks", consent "once and for all");
+      Decision 10's ratchet in his "arms race ruinous to the princes" (p. 383); Decision 12's
+      "no working Estates General" in Tracy's "formal consent of the estates was deemed
+      necessary for some things — such as treaties — but not for taxation" (p. 564); Decision
+      14 in Tracy's pays d'élection (p. 572); Decision 15 in Ladero p. 190 and Tracy p. 565;
+      §V (5b) England from Ormrod 1999 p. 33, Ormrod 1994 p. 94, Loades p. 409 and Mallett p.
+      538; §II's janissary caveat in Ágoston's words (p. 23 n. 29); and **the two Oman pins
+      the chapter has carried on trust — Bean's "sixty successful siege-operations in a year
+      and four days" (Oman II p. 226) and the compagnies page (p. 432) — VERIFIED at the
+      running head; §VII's "a sentence and a figure taken from Oman" is exact.**
+    - **(b) CORRECTS.** (i) **§V's La Marche sentence is wrong at source through DeVries**:
+      la Marche's *Estat* (iv. 90) gives "plus de deux mille chariotz" for the artillery alone
+      and "trois cens bouches d'artillerie … sans les hacquebuttes et couleuvrines dont il a
+      sans nombre" — three hundred *pieces*, not carts. RE-SOURCE at renovation to the T1,
+      DeVries dropped; the Neuss half of the NOTE stays on the watchlist. (ii) **Register —
+      "fiscal state"**: in the Bonney–Ormrod typology the term is credit-defined and Britain
+      alone reaches it by 1815 (pp. 14–15); 1440–1500 France is a *tax state*. The chapter's
+      own term is Brewer's "fiscal-military state" with its caveat (§II) and is untouched; the
+      gloss belongs where "fiscal state" is used of Charles VII (ch06 §VI; see ch06 memo).
+      (iii) **§III's "taille of 4,400,000" and Henneman's "3.9 million in 1481"** (p. 119 n.
+      71) are different quantities; keep them apart. (iv) **The Handbook's "Castillon (27 July
+      1453)" (Chevalier p. 373) is a misprint**; ch06's 17 July stands.
+    - **(c) ADDS — proposals only.** (i) The comparative revenue figures item 8 asked for, in
+      six currencies with Blockmans's silver equivalents the only common measure (sources.md);
+      the chapter decides at renovation whether a table is wanted. (ii) **La Marche iv. 87–91
+      as §V's one T1 for the Burgundian establishment**: >20,000 combatants, the artillery's
+      >60,000 livres a year through the master's receiver, a gentleman per bombard, the
+      provost, the 400 carts of tents, winter campaigning. (iii) Chevalier p. 382 by name in
+      §VII's descent. (iv) The moral limit of the taille (Chevalier pp. 382–383) for §III and
+      for §8(g)'s legitimacy question. (v) Henneman 1999 pp. 112–117 as Objection 13 limb
+      (iii)'s missing half (Charles V's permanence and its undoing under Charles VI, 1418).
+      (vi) Ormrod p. 47 on precocious tax systems ossifying "to serve the interests … of its
+      more powerful subjects" — the English failure mode generalised.
+    - **(d) CONTRADICTS — two items, both stopped.** (i) **Bonney–Ormrod's periodisation**:
+      the fifteenth-century French settlement does not "move the system on" in their model;
+      the fourth stage is credit and comes in the sixteenth century and after (pp. 14–15, 150;
+      Ormrod p. 47). Stated at full strength at critiques.md **Objection 15**, consolidated with
+      Parker (ch06 Objection 10) and Henneman (Objection 13) as the instruction requires;
+      answered GOOD (the book's explanandum is the closure of the sub-state path to decisive
+      force, not the fiscal state in Bonney's sense; Henneman's own figures show the domain
+      state gone by 1460; Ormrod's England is the counter-case stated by the authority).
+      **Reaches CLAUDE.md §1 claim 2's window as Parker did — consecutive windows — and spine
+      §8(i) Decision 12 on register ("tax settlement"). Stopped.** (ii) **Henneman 1999 p. 118
+      still dates continuous collection of the taille from 1440**, "without consulting the
+      Estates further", after Major and citing him (n. 61). **Decision 12's 1451 is the
+      revisionist's date; the chapter must state it as such. Reaches Decision 12 directly.
+      Stopped; Roderick's.** A third item is recorded under an existing objection, not as a
+      new one: Tracy's "No taxation without negotiation" (p. 563) against any reading of
+      "collecting capacity" as a centralised bureaucracy — Objection 14's register, at
+      critiques Revisions.
+    - **(e) Procedural.** RETRIEVAL item 8 Bonney limb CLOSED; **Oman vol. II CLOSED (critical
+      path item 2 falls)**; la Marche t. IV CLOSED, I–III OPEN; Handbook vol. 1 CLOSED. Flags:
+      one RE-SOURCE (La Marche, CLOSABLE with the corrected reading); one RE-SOURCE OR CUT
+      closes (the Oman sentence and figure, CLOSABLE AT RENOVATION); one REGISTER (4.4m/3.9m);
+      one STANDS with a limb recorded (§II "royal"); §V Burgundy STRENGTHENED to T1; §III
+      and §V (5b) CORROBORATED. Oman II's STEP 0 offset was wrong; anchors in sources.md.
+
 ---
 
-STATUS: Revisions 51 PENDING HUMAN REVIEW; Revisions 50 PENDING HUMAN REVIEW; Revisions 49
+STATUS: Revisions 52 PENDING HUMAN REVIEW; Revisions 51 PENDING HUMAN REVIEW; Revisions 50 PENDING HUMAN REVIEW; Revisions 49
 PENDING HUMAN REVIEW; Revisions 48 PENDING HUMAN REVIEW; Revisions 47 PENDING HUMAN REVIEW;
 Revisions 46 PENDING HUMAN REVIEW; Revisions 45 PENDING HUMAN REVIEW; Revisions 42–44 PENDING
 HUMAN REVIEW; Revisions 31–41 PENDING HUMAN REVIEW; Revisions 1–30 as before.

@@ -3115,3 +3115,233 @@ Nothing in draft.md is touched by this run.*
 - **RETRIEVAL**: item 4 Kendall limb CLOSED; Favier OPEN; **nothing on the critical path moves**
   — Henneman vol. ii and Oman vol. II stay PROMOTED and OPEN; the 1439 ordonnance text and the
   Public Weal witness stay OPEN (Kendall is corroboration, not the witness).
+
+## Intake D of 30 December 2026 — new entries (see research/assessments-2026-12-30-d/)
+
+- **Bonney 1999 — Richard Bonney (ed.), *The Rise of the Fiscal State in Europe, c. 1200–1815*
+  (OUP, 1999).** `corpus/retrieved/` (sidecar `text-2026-12-30-d/bonney-fiscal-state.txt`);
+  **printed = PDF − 11**, verified at the running heads. **T2 (ESF national-case volume); chapters
+  cited by author.** **RETRIEVAL LIST item 8, Bonney limb CLOSED** (*Economic Systems* and
+  Ormrod et al. OPEN). Read: Bonney, Introduction (pp. 1–17); Ormrod, "England in the Middle
+  Ages" (pp. 19–52); Henneman, "France in the Middle Ages" (pp. 101–122); Bonney, "France,
+  1494–1815" (pp. 123–176); Ladero (Castile), Isenmann (Empire), Blockmans (Low Countries),
+  Partner (Papacy), Hocquet (Venice) at the pages below. USED FOR **§§II–III, V, VII**:
+  - **The typology, pp. 13–15 — a REGISTER FACT the chapter must carry**: four types, "'tribute',
+    'domain', 'tax' and 'fiscal' state" (p. 14); the fourth defined by credit — "Only one state,
+    Britain, had reached the more advanced stage of a 'fiscal state', within the Bonney–Ormrod
+    definition … That combination of sophisticated credit structures and a capacity for
+    sustaining fiscal increases over time" (p. 15); "perhaps this book should have been entitled
+    *The Rise of a Fiscal State*" (p. 15). **In this vocabulary 1440–1500 France is a TAX
+    STATE.** The chapter's "fiscal-military state" (Brewer's, §II, already caveated at draft
+    line 396) is untouched; where any chapter says "fiscal state" of Charles VII's France the
+    term is to be glossed or replaced — see ch06/sources.md intake D.
+  - **Henneman, pp. 117–120 — the settlement in the standard account**: "If the 1360s had marked
+    the true birth of state finance in France, the decade after 1435 marked its permanent
+    establishment" (p. 117); "In 1439, the Estates of Languedoïl granted a taille for one year
+    and supported a royal plan to establish companies of regularly paid troops … disrupted by a
+    revolt of the princes in 1440, but the crown continued to collect the taille henceforth
+    without consulting the Estates further" (p. 118); the companies "(1445)", "drawing heavily
+    on the assets of his financier, Jacques Coeur" (p. 118); **"By 1460, the restored fiscal
+    system was producing revenues of about 1.8 million livres tournois, most of which (1.055
+    million) came from the taille, while only 50,000 livres came from the ordinary revenues of
+    the depleted royal domain" (p. 118)**; the taille "quadrupled under Louis XI" (p. 119);
+    **Louis XI's revenues "3.9 million in 1481" (p. 119 n. 71, from Petit-Dutaillis)**; the 1483
+    regents "cut the taille back to 1.5 million livres tournois" (p. 120); **"Borrowing also was
+    abandoned when regular taxes met royal needs. Rather than establishing permanent
+    institutions of credit, kings usually ended up confiscating the assets of their principal
+    creditors — Jews, Templars, Italians and financiers such as Jacques Coeur" (p. 120)**.
+  - **Henneman, pp. 112–117 — the 1360s and their undoing**: Charles V's permanence; under
+    Charles VI "the diversion of large sums to the great royal princes, who pocketed virtually
+    all sums collected for the crown in their own extensive lands"; "the competing French
+    factions cancelled the aides in 1418" (p. 117). **This is Objection 13 limb (iii)'s missing
+    half, at T2, from Henneman's own summary** (vol. ii still OPEN for the detail).
+  - **Bonney, p. 133**: "The transition from a 'domain state' to a 'tax state' in France antedated
+    the period of the Italian wars"; the crown "could never again 'live of its own'"; **p. 150**:
+    "The two most decisive structural changes to the royal finances in the period after 1520
+    were the development of venality of office and a permanent debt in the form of annuities
+    (rentes sur l'hôtel de ville)" — **§III's "tax settlement and not a credit one" at T2 from
+    the fiscal historians, beside Stasavage.**
+  - **Ormrod, p. 33 — the England counter-case (§V, 5b; Decision 8)**: "had Henry V lived
+    longer, the monarchy might have been able to introduce permanent, direct taxation along
+    the lines of the contemporary French kings and thus create a genuine 'tax state'. In the
+    event, the ending of the Hundred Years' War in 1453 exposed the constitutional restrictions
+    on the crown's rights to taxation and forced the Yorkist and early Tudor kings to return to
+    a domain-based financial system"; **p. 38**: royal debts "£168,000 reported to Parliament in
+    1433, and the debts and current charges of £372,000 announced in 1450"; **p. 47**: "a strong
+    tendency for precocious and successful tax systems to become ossified and increasingly to
+    serve the interests not of the state but of its more powerful subjects"; consent "the only
+    effective and lasting answer" in early modern England.
+  - **Comparative revenues c. 1450–1500 (the item 8 question), in six units — DO NOT CONVERT**:
+    France 1460 c. 1.8m lt (Henneman p. 118); France 1481 3.9m (p. 119 n. 71); **Burgundy 1445
+    "about 512,000 pounds of 40 groats or nearly 16.7 metric tonnes of fine silver", 1465 "some
+    18 metric tonnes … compared favourably with the revenues of Edward IV of England in the
+    same period, as well as with the equivalent of 10 metric tonnes in silver granted as
+    servicios by the Cortes of Castile" (Blockmans p. 295)**; Castile 1455–6 servicio 87m
+    maravedís, a third raised by nobles directly (Ladero p. 190); Venice "exceeded 1 million
+    ducats" 1432, c. 1.15m in the second half of the century (Hocquet p. 386); Papacy 1426
+    170,000 fl., 1462 471,694, 1480 315,979, 1525 475,989 (Partner p. 364 n. 4); England's debts
+    as above (Ormrod p. 38). Blockmans's silver equivalents are the only common measure.
+  - **Ladero, p. 190 — Decision 15 at T2**: the Catholic Monarchs "were obliged to allow some of
+    the great nobles to continue to receive revenues from the royal alcabala in their lordships".
+  - **Isenmann, pp. 265–268 — the Empire for the Coda**: the Hussite contribution of 1422 "the
+    first extraordinary repartition tax … assessed not in money but in small military units of
+    lances" (p. 265); the Common Penny of 1495 "principally linked to war … intended to
+    subsidize the reformed supreme court and to support the military forces used against those
+    who broke the public peace" (p. 266).
+- **Brady, Oberman & Tracy 1994 — *Handbook of European History 1400–1600*, vol. 1 (Brill,
+  1994).** `corpus/retrieved/` (sidecar `text-2026-12-30-d/brady-oberman-handbook-vol1.txt`);
+  **printed = PDF − 26**. **T2 synthesis — never the carrier of a figure a monograph gives;
+  cited for a specialist's one-sentence judgement.** **retrieval-master row 78 CLOSED (vol. 1);
+  vol. 2 OPEN, not critical-path. No Blickle chapter.** USED FOR **§§II, III, V, VII**:
+  - **Chevalier, "France from Charles VII to Henry IV", p. 382 — THE SENTENCE §VII HAS BEEN
+    PARAPHRASING**: "The centuries-old royal fiscal system was reorganized in 1436, and nine
+    years later came the creation of a standing army that was supported by the new fiscal
+    regime. This modern standing army, the first of its type in Europe … those subjects who were
+    required to contribute gave the king their consent once and for all. The king in this manner
+    secured for himself not only the double monopoly of armed force and taxation, but also the
+    power to exercise this monopoly without checks." **P. 383 — the ratchet (Decision 10)**: "In
+    order to promote an arms race ruinous to the princes, Louis XI maintained a standing army of
+    40,000 men … He thereby doubled the army's size"; 1483 "reduced the standing army to the
+    level of 1460"; after 1483 "forced constantly to resort to a line of credit"; the Paris
+    rentes and the Lyons grand parti of 1555. **Pp. 382–383 — the moral limit of the taille**:
+    "explicitly tied to the maintenance of a highly disciplined professional army … All other
+    uses … were considered evidence of tyranny." **P. 374**: the Praguerie (1440) and the princes'
+    1442 programme, "control of the royal council, and consultation with the Estates General".
+    **P. 373: "Castillon (27 July 1453)" is a MISPRINT** for 17 July — recorded so no one
+    "corrects" ch06 from it.
+  - **Mallett, "The Art of War", p. 536**: "What is a standing army? Is continuous employment and
+    organisation of troops in peace and war a sufficient criterion?"; "earlier rather than
+    later dates are important"; **p. 538**: ordonnances "initiated in 1439"; "recruiting without
+    the royal licence was forbidden"; "unlike France, England did not emerge from the wars
+    committed to" standing forces; **pp. 539–541**: the Italian states' "permanent military
+    institutions", "some 50,000 men were kept under arms" 1424–54 — **the Italian limb against
+    §II's "first permanent, regularly paid royal army"; the word "royal" does the work.**
+  - **Tracy, "Taxation and State Debt", p. 564**: "'Extraordinary' taxes had a way of becoming
+    'ordinary,' and by the fifteenth century most of a prince's revenue came from taxes
+    introduced after about 1300"; in France "formal consent of the estates was deemed necessary
+    for some things — such as treaties — but not for taxation" (**Decision 12's "no working
+    Estates General" as a constitutional fact**); **p. 565**: Castile's great nobles "received
+    royal permission to continue collecting in their domains the royal taxes expropriated by
+    their ancestors" (Decision 15); **p. 572**: France of the pays d'élection "notorious for its
+    relatively dense network of fiscal officials" (Decision 14's collecting capacity);
+    **p. 563: "No taxation without negotiation"** — the caution against letting "collecting
+    capacity" sound like a bureaucracy (critiques Revisions below).
+  - **Loades, "England under the Tudors", p. 409**: "The machinery of English government was the
+    most centralised and the longest established in Western Europe, rivalled only by that of
+    the Venetian republic. On the other hand the king of England could not raise taxation mero
+    motu suo"; **p. 410**: Henry VII six parliaments to 1497 and one in 1504; Francis I no
+    Estates-General in thirty-three years; Henry VIII ten parliaments in twenty-six sessions.
+  - **Press, "The Holy Roman Empire", p. 447**: the Common Penny "the Empire's first direct
+    imposition on the subjects of the territorial princes, soon proved too antithetical to the
+    Empire's territorial structure", replaced by the Matrikularsteuer in 1521.
+- **Oman 1924, vol. II — Sir Charles Oman, *A History of the Art of War in the Middle Ages*, 2nd
+  edn, vol. II, *1278–1485* (Methuen, 1924).** `corpus/retrieved/Oman-ArtOfWar-vol2-1924.pdf`
+  (sidecar `text-2026-12-30-d/Oman-ArtOfWar-vol2-1924.txt`). **OFFSET WARNING: not constant
+  (plates); read the running head. Anchors: p. 226 = PDF 268; p. 265 = PDF 309; p. 384 = PDF
+  432; p. 400 = PDF 448; p. 432 = PDF 482.** **T3 for interpretation, T2 as period baseline**
+  (ch06/sources.md grading). **Oman row CLOSED (both volumes in repo); the ch06/sources.md
+  "VOLUME I ONLY" governing fact is lifted.** USED FOR **§§II, V, VII**:
+  - **P. 432 — Bean's compagnies page, VERIFIED**: "The first real standing army, as opposed to
+    the personal guard of the king, was undoubtedly that composed of the twenty Compagnies
+    d'Ordonnance — fifteen for Langue d'Oil and five for Languedoc — which Charles VII. of
+    France organised and kept permanently on foot, after he had concluded his long truce with
+    the English in 1444 … the king nominated all officers, paid the men individually, and
+    dismissed old and recruited new gendarmes at his pleasure. Moreover, he had a staff of
+    inspectors" (citing Beaucourt iv. 387–400). **No payroll sum on the page**; the francs-
+    archers are not dated here (Bean's "misdated militia" is Bean's).
+  - **P. 226 — Bean's Normandy figure, VERIFIED**: "In the re-conquest of Normandy in 1449–50,
+    the French conducted sixty successful siege-operations in a year and four days" (= Bean's
+    "60 fortified places being reduced in 369 days"; Oman's "siege-operations" is the softer
+    noun). **§VII's "a sentence and a figure taken from Oman" is exact.**
+  - **Pp. 265–267 — Charles the Bold's army (§V)**: "from every warlike nation of Europe …
+    many English archers enlisted from the army which Edward IV. had disbanded after the
+    treaty of Picquigny" (p. 265); at Granson "the whole of his artillery and the riches of his
+    camp fell into the hands of the enemy" (p. 267); Swiss 18,113 by muster-roll, Burgundians
+    "perhaps fifteen thousand", "the Duke had field artillery and horse in great strength —
+    the Swiss practically none" (p. 267 n. 1).
+- **La Marche, *Mémoires*, t. IV — ed. Henri Beaune and J. d'Arbaumont (SHF, 1888): the *Estat
+  de la maison du duc Charles de Bourgoingne* (November 1474).**
+  `corpus/retrieved/OlivierDeLaMarche-Memoires-vol4-Beaune-dArbaumont.pdf` (sidecar
+  `text-2026-12-30-d/OlivierDeLaMarche-Memoires-vol4-Beaune-dArbaumont.txt`); **arabic printed
+  = PDF − 172; roman front matter = PDF − 12.** **T1.** **retrieval-master la Marche row: t. IV
+  CLOSED; tomes I–III OPEN** (Montlhéry, Conflans, Neuss, Nancy are in them). USED FOR **§V**:
+  - **iv. 90 — THE DEPENDENCY, VERIFIED AND CORRECTED**: "et devez sçavoir que en la pluspart
+    des armées du duc il meine avec luy, pour le fait de l'artillerie seullement, plus de deux
+    mille chariotz, les mieulx enharneciez et les plus puissans que l'on puist trouver en
+    Flandres ne en Brabant; et certes le duc peut avoir trois cens bouches d'artillerie, dont il
+    se peut ayder en bataille, sans les hacquebuttes et couleuvrines dont il a sans nombre."
+    **DeVries 1998: 138's "more than 300 carts of guns" MISREADS this: 300 is the count of
+    pieces, more than 2,000 the carts.** The draft's §V sentence is RE-SOURCED at renovation,
+    DeVries dropped as carrier (flag below). **DeVries 1998 USE-NOTE amended accordingly.**
+  - **iv. 89–90 — the artillery as a fiscal establishment**: "une merveilleuse despense, et
+    moult grande … le maistre de l'artillerie, lequel a telle auctorité, qu'il doit estre obey
+    en son estat comme le prince; il a soubz luy le receveur qui paye les officiers, et les
+    pouldres, les canons, les forges, les pionniers, les charetons … la despence qui passe par
+    ses mains monte par une fois l'an plus de soixante mille livres"; the contrerolleur (p. 90);
+    "pour chascune bombarde ung gentilhomme de son hostel" (p. 90); the provost with high and
+    low justice (p. 91); tents "plus de quatre cens chariotz … soubz la despence de
+    l'artillerie", "plus de trente mille frans" (p. 91); **"le duc fait communément durer la
+    guerre en temps d'yver aussi bien qu'en temps d'esté" (p. 91).**
+  - **iv. 87–88 — the ordonnance**: companies of a hundred lances, three mounted archers to a
+    lance; foot in companies of three hundred, "communément … gardes de l'artillerie et du
+    charroy"; "plus de vingt mille combattans"; "douze escadres d'archiers d'Angleterre …
+    conduites par douze Anglois hommes d'armes" (p. 88).
+- **Ágoston 2005 — *Guns for the Sultan* (CUP, 2005), p. 23 n. 29**, for §II's janissary caveat
+  in the Ottomanist's words: Charles V and Charles VII "both established standing armies.
+  However, these attempts brought only limited and temporary success. Based on the provincial
+  nobility, the loyalty of these armies was often questionable: they frequently lapsed after
+  the death of the king". Full entry at ch11/sources.md intake D.
+- **Curry & Hughes 1994 — Ormrod, "The Domestic Response to the Hundred Years War", p. 94**
+  (§V, 5b): the fall in taxation under Henry VI "represented a reduction in the willingness,
+  rather than the sheer ability, of the political community to pay … an expression not of
+  destitution but, quite simply, of the loss of political will"; the 1422 parliament's 23 per
+  cent cut to the wool subsidy, "throwing the fiscal burden onto the king's new dominions".
+  **Ayton, p. 23** (§II): English royal armies "wholly paid" by the mid-1330s — paid a century
+  before France and never made permanent. Full entry at ch06/sources.md intake D.
+- **Rollo-Koster 2015, p. 155** (comparative table): papal income by pontificate, John XXII
+  228,000 fl. a year to Gregory XI 481,000; **p. 88**: Innocent VI's Italian wars 1,549,000 fl.
+  against a reign's income of 1,811,622 — a polity with a fisc and no train. Full entry at
+  ch02/sources.md intake D.
+- **Lubkin 1994, p. 19**: Sforza Milan "had the most credible standing army in Europe at the
+  time" (n. 41) — the Italian limb with Mallett (above). Full entry at ch04/sources.md intake D.
+
+### Flags this intake touches (marked here; NOT edited in draft.md)
+
+- **§V, "La Marche counts 'more than 300 carts of guns, not counting his culverins or
+  "haquebusses" which were "without number"' … (both at DeVries 1998: 138) [NOTE: … to be
+  re-verified at source or cut before press]" — RE-SOURCE, NOT CUT; CLOSABLE AT RENOVATION with
+  the corrected reading**: La Marche, *Estat de la maison*, iv. 90 — more than two thousand
+  carts for the artillery alone and three hundred pieces serviceable in battle, "sans les
+  hacquebuttes et couleuvrines dont il a sans nombre". DeVries dropped as carrier. **The Neuss
+  "thicker than rain" half of the NOTE STAYS on the P43-h watchlist** (not in t. IV).
+- **§VII, "Bean's fifteenth-century France is a sentence and a figure taken from Oman and a
+  misdated militia" — the Oman half VERIFIED; RE-SOURCE OR CUT CLOSES → CLOSABLE AT
+  RENOVATION**: the sentence is Oman II p. 432, the figure Oman II p. 226 (Bean 1973: 207).
+  The ch06/sources.md "STAYS PENDING … if Oman vol. II has not arrived" condition is met.
+- **§III, "against a taille of 4,400,000 in Louis XI's last year" — REGISTER**: Henneman gives
+  total revenue "3.9 million in 1481" (p. 119 n. 71); different quantities (taille 1483 v.
+  revenue 1481) — do not set them side by side as if the same.
+- **§III, "a tax settlement and not a credit one" — CONFIRMED at T2** (Henneman p. 120; Bonney
+  p. 150; Tracy pp. 566–567); carriers to add beside Stasavage.
+- **§II, "the compagnies d'ordonnance were the first permanent, regularly paid royal army in
+  Latin Christendom" — STANDS on "royal"; the Italian limb RECORDED** (Mallett, Handbook pp.
+  539–541; Lubkin p. 19; Oman p. 432 "first real standing army" as the baseline superlative;
+  Chevalier p. 382 "the first of its type in Europe").
+- **§V, Burgundy "built the apparatus" — STRENGTHENED to T1**: La Marche iv. 87–91 (the
+  establishment, >60,000 livres a year on the artillery); Blockmans p. 295 (18 tonnes of silver,
+  "a true competitor with the main kingdoms"); Oman pp. 265–267 (the train lost at Granson).
+- **§VII, the descent to Bean/Finer/Tilly — ADD Chevalier p. 382 by name** as the specialist's
+  statement of the double monopoly "without checks", and the Bonney–Ormrod typology (pp.
+  14–15) as the fiscal historians' periodisation the chapter is arguing inside.
+- **§V (5b), England — CORROBORATED at T2 from three authors**: Ormrod 1999 p. 33 (the
+  tax-state prototype "abandoned" in 1453); Ormrod 1994 p. 94 ("loss of political will");
+  Loades p. 409; Mallett p. 538.
+- **Decision 12 — (b) RECORDED, reaches the ruling, STOPPED**: Henneman 1999 p. 118 dates
+  continuous collection of the taille from 1440 ("without consulting the Estates further"),
+  after Major and citing him; Decision 12's 1451 is the revisionist's date and the chapter
+  should say so (critiques Objection 15).
+- **RETRIEVAL**: item 8 Bonney limb CLOSED; **Oman vol. II CLOSED — the critical path's item 2
+  falls**; la Marche t. IV CLOSED (I–III OPEN) — **critical path item 4's Burgundian T1 is in
+  for the *Estat*, not for the narrative**; Handbook vol. 1 (row 78) CLOSED; Henneman vol. ii
+  stays OPEN but Objection 13 limb (iii) is now supplied at T2 from Henneman 1999; the 1439
+  ordonnance text and the Public Weal witness stay OPEN.
