@@ -2278,3 +2278,16 @@ Findings that STEP 2 must carry, in one line each:
 - **Febvre & Martin** — the 20 million is 30–35k editions × assumed run of 500 (p. 248; n. 343); ch11 §V GAP **CLOSABLE AT RENOVATION**; press 9–20 livres, type the capital (p. 110); continental licensing 1475–1563 (pp. 241–247); Stationers' charters p. 141. No contradiction; spine row (p) confirmed with the type/press refinement.
 
 Session 2 next: Rollo-Koster, Lubkin, Wickham, Brady–Oberman vol. 1, Guéhenno. Session 3: Oman II, la Marche t. IV.
+
+### Intake D — STEP 1, session 2 complete (30 December 2026)
+
+Five further assessments committed in `research/assessments-2026-12-30-d/`: **Rollo-Koster.md**, **Lubkin.md**, **Wickham.md**, **Brady-Oberman.md**, **Guehenno.md**. Offsets: Rollo-Koster −16; Lubkin −25 before the plates / −41 after; Wickham −12; Handbook −26; Guéhenno −15.
+
+Findings that STEP 2 must carry:
+- **Rollo-Koster** — the "Babylonian Captivity" is Petrarch's propaganda hardened into consensus (pp. 2, 23, 44); ch02 §II's "polemic, perception not fact" CONFIRMED and ch02/sources item 3 answered. The Avignon papacy **had a fisc** — John XXII the architect (p. 154), revenue series 228,000 → 481,000 fl. a year (p. 155), the collectorate (p. 159), a surplus that "freed the pontiffs from borrowing"; its limit Innocent VI's Italian wars, 1,549,000 fl. against a reign's income of 1,811,622 (p. 88). "Universalisms have reach but no fisc" must become "a fisc without a sword" — **reaches CLAUDE.md §2's third term ("at campaign tempo") — stopped**. Pairs with Partner (Bonney).
+- **Lubkin** — ch04 §III CONFIRMED (two roots of ducal authority, p. 74; Frederick III's refusal, pp. 23, 187; forged donation; 200,000-ducat bids). Accession **22 March 1450** (p. 19) v. draft 25 March — (b), RE-CHECK AT PRESS (Ianziti/Ilardi). "Most credible standing army in Europe" (p. 19) → limb of ch10's Mallett objection. T2 light; no ruling.
+- **Wickham** — scope 1050–1150; **does not close** ch01 §II's Interregnum GAP (Jones still OPEN); anchors the communes as an unintended order (pp. 20, 203–205); pairs with ch10 §I's Louppy sentence (consciousness ≠ compulsion); Mafia figure [ANALOGY-ONLY] for Roderick. No ruling.
+- **Brady–Oberman vol. 1** — no Blickle chapter (Robisheaux pp. 99–100 carries him). Chevalier p. 382 the T2 sentence for ch10 §VII (double monopoly "without checks"; consent "once and for all"); p. 383 "arms race ruinous to the princes" (Decision 10); Tracy p. 564 consent "not for taxation" (Decision 12), p. 565 Castile (Decision 15), p. 572 *pays d'élection* (Decision 14); Mallett p. 536 "What is a standing army?", p. 538 England uncommitted; Loades pp. 409–411; Press p. 447; Kafadar pp. 594–595. Castillon "27 July" (p. 373) a misprint — recorded. T2 synthesis; no ruling.
+- **Guéhenno** — not engaged; one Appendix A sentence; French title *La fin de la démocratie* bears on §8(g) — noted, not proposed. T3. Row 193 closes.
+
+Session 3 next: Oman II, la Marche t. IV.
