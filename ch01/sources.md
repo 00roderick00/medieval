@@ -1093,3 +1093,53 @@ ch02/sources.md this date; the full annotated entry is in appendix-a/memo.md's
   characteristics** (pp. 26–29); the book's first diagnostic claim (platforms as institutional
   universalisms, not market actors) before the book made it. For the memo and Appendix A §I.
 - **RETRIEVAL**: item 4 CLOSED.
+
+## Intake D of 30 December 2026 — new entries (see research/assessments-2026-12-30-d/)
+
+- **Wickham 2015 — Chris Wickham, *Sleepwalking into a New World: The Emergence of the Italian
+  City Communes in the Twelfth Century* (Princeton, 2015).** `corpus/retrieved/` (sidecar
+  `text-2026-12-30-d/wickham-sleepwalking.txt`); **printed = PDF − 12**, verified at the running
+  heads. **T2 — the standard account of the communes' origin, 1050–1150.** **RETRIEVAL LIST item 8,
+  Wickham limb CLOSED; the Jones limb OPEN — the §II Interregnum [GAP] is NOT closed by this
+  book, whose scope ends a century before 1254.** Read: ch. 1 (pp. 1–20); ch. 5 (pp. 196–205).
+  USED FOR **§II** (and ch10 §I):
+  - **The thesis, p. 20**: the Italian cities were "sleepwalking into a new and often radically
+    different régime", their leaders "not aware that they were creating new political forms";
+    **p. 203**: "These people did not know what they were doing … they did not have a clear idea
+    that the 'commune' was a new sort of political entity"; **pp. 204–205**: "When they woke up
+    from their sleepwalking … the new world was already formed around them." **§II's premise — a
+    plural order that "had never depended on" the universal authority's occupancy — has its T2
+    anchor for the communes' *origin*; the Interregnum sentence itself still waits on Jones.**
+  - **Pp. 204–205, the Mafia image** — the communal elites compared to a Mafia family running a
+    city without acknowledging that it does — **[ANALOGY-ONLY]; for Roderick's decision, not for
+    draft use** (CLAUDE.md §2).
+  - **Pairing for ch10 §I**: the 1445 ordonnance's makers "did not know" they were making the
+    first standing army (Wickham's register) is a different claim from the book's "could not
+    avoid" (the mechanism's); keep the two apart (ch10 sources intake D does not carry Wickham;
+    recorded here and at the ch10 memo's next pass).
+- **Guéhenno 1995 — Jean-Marie Guéhenno, *The End of the Nation-State*, trans. Victoria Elliott
+  (Minnesota, 1995; *La fin de la démocratie*, 1993).** `corpus/retrieved/` (sidecar
+  `text-2026-12-30-d/guehenno-end-nation-state.txt`); **printed = PDF − 15.** **T3.** **retrieval-
+  master row 193 CLOSED.** **NOT engaged in this chapter or the Introduction** (the draft nowhere
+  names him; the Introduction's sources list him LOW "only if the draft engages it"); **one
+  Appendix A lineage sentence only**, drafted at appendix-a/memo.md intake D. For the record:
+  "a new empire … not governed by an emperor" (p. 47); "the High Middle Ages … perhaps closer to
+  this model" (p. 55); "An imperial age, then" (p. 56); "new feudal powers" (p. 65); Bull is never
+  cited. The French title bears on spine §8(g) — noted, not proposed.
+- **Brady, Oberman & Tracy 1994 — Loades p. 409; Tracy p. 563.** Full entry at ch10/sources.md
+  intake D. For §V's capacity test: English government "the most centralised and the longest
+  established in Western Europe, rivalled only by that of the Venetian republic. On the other
+  hand the king of England could not raise taxation mero motu suo" (Loades p. 409) — the
+  centralised-but-consent-bound form, at T2 synthesis.
+
+### Flags this intake touches (marked here; NOT edited in draft.md)
+
+- **§II, "[GAP: the scholarly anchor awaits Jones, *The Italian City-State*, on the acquisition
+  list]" — UNCHANGED; OPEN.** Wickham ends c. 1150 and does not treat the Interregnum; he anchors
+  the communes' origin (pp. 20, 203–205), which is the sentence before, not this one.
+- **§II, "nothing collapsed, because the working order had never depended on its occupancy" —
+  STRENGTHENED at T2 for the premise**: Wickham pp. 203–205 (an order formed before anyone knew
+  it was one).
+- **The Mafia image (Wickham pp. 204–205) — [ANALOGY-ONLY]; not for draft.**
+- **RETRIEVAL**: item 8 Wickham limb CLOSED, Jones limb OPEN (the GAP's carrier); Guéhenno (row
+  193) CLOSED without engagement.

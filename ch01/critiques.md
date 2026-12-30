@@ -515,3 +515,18 @@ no ruling. Cross-referenced to the Introduction's failure conditions and Appendi
 2. **§VI's "episode" sentence — a register correction, not a substantive one.** Wight's bounded
    phase is the states-system, not the state (pp. 27, 43–44); the chapter's claim about the
    territorial state is its own extension and should be stated as such. CLOSABLE AT RENOVATION.
+
+## Revisions (2026-12-30 — intake D, PENDING HUMAN REVIEW)
+
+1. **§II's Interregnum [GAP] — not closed, and said so.** Wickham, *Sleepwalking* (2015), anchors
+   the communes' twelfth-century origin as an order made unawares (pp. 20, 203–205), which is the
+   premise of §II's sentence and not the sentence; the 1254–73 anchor is still Jones (OPEN). The
+   Mafia image (pp. 204–205) is [ANALOGY-ONLY] and goes to Roderick, not to the draft. No
+   objection reached.
+2. **Objection 9 (Goldsmith and Wu; Farrell and Newman) — a register pairing from Loades.**
+   Handbook p. 409: the most centralised machinery in Europe and a king who "could not raise
+   taxation mero motu suo" — the form in which a state can re-assert jurisdiction cheaply and
+   still lack the fisc. Recorded for the chapter's answer; nothing changes.
+3. **Guéhenno — not entered here.** Rengger's foil is in repo (T3) and is confined to one
+   Appendix A sentence per the instruction; the Introduction's fairyland answer does not need
+   him, and Objection 2 there is unaffected.

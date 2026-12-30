@@ -1193,5 +1193,39 @@ the book's inference.
 
 ---
 
-STATUS: PENDING HUMAN REVIEW (intake C, 2026-12-30); PENDING HUMAN REVIEW (December intake,
-2026-12-30); earlier entries as recorded above.
+### (2026-12-30 — Wickham, *Sleepwalking into a New World* (2015), read at ch. 1 and ch. 5; Guéhenno, *The End of the Nation-State* (1995), read at the Introduction and ch. 4; with Loades and Tracy (Handbook vol. 1) at their ch01 pins; intake D. PENDING HUMAN REVIEW.)
+
+Assessments in research/assessments-2026-12-30-d/Wickham.md and Guehenno.md (Brady-Oberman.md for
+the pins); pins in sources.md under "Intake D of 30 December 2026". Nothing in draft.md is touched.
+
+**(a) CONFIRMS.** §II's premise — a working order in northern Italy that "had never depended on"
+the universal authority's occupancy — at its origin: the communes were made by men who "did not
+know what they were doing" and who woke "when … the new world was already formed around them"
+(Wickham pp. 20, 203–205). The chapter's first diagnostic claim (plurality as an order, not a
+vacancy) has its medievalist's warrant for the twelfth century. §V's capacity test in Loades's
+pairing (Handbook p. 409): the most centralised machinery in Europe and no power to tax *mero
+motu*.
+
+**(b) CORRECTS.** Nothing. **The §II Interregnum [GAP] is NOT closed**: Wickham's scope ends a
+century before 1254; the anchor is still Jones (OPEN). Recorded so the ledger does not show the
+GAP as closed by the Wickham arrival.
+
+**(c) ADDS — proposals only.** (i) Wickham pp. 203–205 as a footnote to §II's premise. (ii) The
+Wickham/book distinction for ch10 §I — "did not know" (his) against "could not avoid" (the
+mechanism's) — recorded here for the ch10 memo's next pass. (iii) The Mafia image (pp. 204–205)
+is [ANALOGY-ONLY] and is offered to Roderick, not to the draft. (iv) **Guéhenno is NOT engaged**:
+the draft nowhere names him, the Introduction's sources grade him LOW "only if the draft engages
+it", and the instruction limits him to an Appendix A lineage sentence (appendix-a/memo.md intake
+D). His one medieval gesture (p. 55) and his "new empire … not governed by an emperor" (p. 47)
+are recorded in sources.md; his French title's thesis — that the nation-state's end is the end of
+democracy — bears on spine §8(g) and is noted, not proposed.
+
+**(d) CONTRADICTS.** Nothing. **Nil finding on rulings.**
+
+**(e) Procedural.** RETRIEVAL item 8 Wickham limb CLOSED, Jones limb OPEN; row 193 (Guéhenno)
+CLOSED without engagement. Flags: the Interregnum [GAP] UNCHANGED; one STRENGTHENED (the premise);
+one [ANALOGY-ONLY] recorded.
+
+STATUS: PENDING HUMAN REVIEW (intake D, 2026-12-30); PENDING HUMAN REVIEW (intake C,
+2026-12-30); PENDING HUMAN REVIEW (December intake, 2026-12-30); earlier entries as recorded
+above.
