@@ -2003,3 +2003,31 @@ Berman, Johnson, Brunner, Blickle; session 2 — Najemy, Caferro, Jansen, Mallet
 (index), Kendall; session 3 — Castor, Wight.** Assessments into
 `research/assessments-2026-12-30-c/`. Manuscript confirmed unchanged before STEP 1:
 123,801 words, 295 endnotes, 156 flags (assemble run this session).
+
+### Intake C — STEP 1, session 1 complete (Ullmann, Berman, Johnson, Brunner, Blickle)
+
+Assessments in `research/assessments-2026-12-30-c/` (commits 723aca0, c02e189, 8079ff2,
+fcf43f0, 6e1bca6). Findings that STEP 2 must carry: **Ullmann** — the draft's "monarchic
+sovereignty" label is Ullmann's frame, not his *Dictatus* sentence (p. 288 n. 6: "hierocratic
+ideology in the garb of the law"); Morris 653 is the *Medieval Papalism* note, *Growth* is at
+Morris 585 and 568; "truce" at Worms is Ullmann's own word (p. 408); 1111 regalia list; the
+advocatus passage (p. 448). **Berman** — vol. I; marker = page footer (calibrated); p. 10
+pluralism origin; law-merchant thesis confirmed with his own hedges (pp. 343, 347, 356); no
+engagement with Baker; **rival religious-legal mechanism for the absorption of jurisdiction
+(pp. 24–25, 44–45, 553) touches CLAUDE.md §2 — recorded and stopped; first intake-C item for
+the consolidated list.** **Johnson** — proof pagination, re-parsed to cover pp. 1–324; **the
+draft's "thousand law-courts" quotation is the 2021 blog post, not the book — RE-SOURCE OR
+CUT**; "law in common" is a corrective to the plural-order frame; inventory pins pp. 3, 62,
+86; p. 272 applies D14 and row (b). **Brunner** — right-to-feud doctrine pp. 30, 44–45, 53,
+65, 93; feud as constitution pp. 90–93; *Land* pp. 192–195; Zmora p. 8 hedge half-right
+(Brunner documents the condemnation himself, pp. 91, 93); 1930s caution sentence written;
+ch03 tempo clause to be qualified. **Blickle** — Brady & Midelfort from the 2nd German edn;
+Bundschuh dates confirmed, Fritz/Untergrombach at the translators' p. xiii; fiscal triggers
+pp. 43–44, 78–79; **1525's outcome contradicted (pp. 181–182, 190: Landschaft, no restoration
+of the nobility, state seizure of the Reformation) — two ch07 sentences RE-SOURCE OR CUT**;
+no urban 1460s–70s wave (rural 1462 Salzburg and 1474 Tyrol at pp. 84–85 instead).
+Sidecar fixes this session: Berman false single-letter markers removed and footer convention
+recorded; Johnson chapter 8 and the Conclusion's opening pages captured.
+
+**Session 2 next: Najemy, Caferro, Jansen, Mallett & Hale (index), Kendall. Session 3: Castor,
+Wight.**
