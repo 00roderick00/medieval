@@ -513,3 +513,115 @@ HUMAN REVIEW; Revisions 1–2 as before.
     administration and the power of taxation", the nobles' lordships having "lost their
     former value as elements of state-building". With the hedge at p. 8 on Brunner's
     legality claim, which §III's "legal institution" must carry.
+
+## Objection 6 — Berman's rival mechanism: the plural order was ended by a religious-legal revolution, not by the price of force (**intake C, 30 December 2026**)
+
+- **Steelman (at the assessment's strength).** The standard history of the Western legal
+  tradition holds that legal pluralism "originated in the differentiation of the
+  ecclesiastical polity from secular polities" (Berman 1983: 10) and ended the same way it
+  began — by revolution. The state "swallowed up" the jurisdiction of church and corporation
+  "through the great revolutions of Western history" (p. 44), the first of them Luther's; the
+  secular state's constitution was modelled on the papal church's (p. 115); the national
+  revolutions beginning in 1517 transferred canon law and its courts to the prince (pp.
+  24–25, 553); and the absolute monarchies arose "after the Lutheran Revolution had subsided"
+  (p. 24). Law, on this account, is "an independent factor, one of the causes" (p. 44). **So:
+  the subordination of plural jurisdictions in the sixteenth century — the event ch08 §§VI–VII
+  and ch11 claim for the fiscal-military state — was a religious-legal revolution prepared by
+  the dialectic of the two swords since 1075 and executed by the Reformation; England's Acts of
+  1533–34 are a Reformation event, not an artillery event; and Berman's chronology makes the
+  fiscal-military state the consequence of the legal revolution rather than its condition.
+  Nowhere in his Introduction, his second chapter or his Conclusion does the cost of decisive
+  force, the permanence of taxation or the capacity to collect appear as a cause.**
+- **The chapter's answer (my grade: PARTIAL; marked (c) throughout).** (i) *Berman has no
+  timing.* His own periodisation leaves four centuries between the making of the plural order
+  (1075–1122) and its absorption (1517 onward) and offers nothing but "revolution" to explain
+  why the absorption came when it did; the book's mechanism is an account of the timing. (ii)
+  *The Empire is the counter-case.* The Reformation happened there, and the plural order was
+  not subordinated: the Perpetual Peace of 1495 did not take (§III; Brunner 1992: 90, "To have
+  actually eliminated the feud… would have transformed the very structure of the medieval
+  polity"), feuds ran to the 1560s (Zmora 1997: 8), and the German armed intermediaries were
+  subordinated territory by territory as the territorial fisc arrived (Zmora p. 142; Blickle
+  1981: 181–182 on the assemblies that collected the taxes). Religious-legal change without
+  the fiscal substrate did not do the work. (iii) *Berman supplies the form, the book the
+  condition.* Canon law was transferred, not abolished — which is rulings row (b),
+  subordination not suppression — and the book's claim is about what made the transfer
+  enforceable against intermediaries who had armed men. (iv) *The honest residue.* England's
+  1533–34 statutes were occasioned by a marriage and a schism, and the chapter has no fiscal
+  reading of their occasion, only of their enforceability; and Berman's thesis that law is an
+  independent cause is not refuted by showing it is not the only one. The chapter cannot
+  close the objection from its own materials.
+- **Reach.** **CLAUDE.md §2 — the causal chain itself (weapon capital-intensity → permanent
+  finance → administrative capacity → subordination of intermediate authorities), to which
+  Berman proposes a rival chain for the same subordination. Stopped here; Roderick's.** Goes
+  to the consolidated cross-run list (research/intake-report-2026-12-30-c.md). Cross-referenced
+  to Objection 7 (the same shape in Brunner's German key) and to ch11 (the Acts of 1533–34).
+
+## Objection 7 — Brunner's dating: the feud ended with absolutism and the Enlightenment, not with the fisc (**intake C, 30 December 2026**)
+
+- **Steelman.** The historian of the feud as a legal order holds that the end of self-help was
+  a change of values, not of capacity: "When the looser polity based on self-help gave way to
+  the absolutist state, this brought with it a profound transformation of all values"
+  (Heusler, quoted with approval, Brunner 1992: 93); "it was the advent of absolutism and the
+  Enlightenment that made the feud seem to be nothing but 'the law of the fist'" (p. 92). On
+  his dating the German armed intermediary is subordinated in the seventeenth century, not
+  three generations after 1495; and the "monopoly of legitimate power" the book reads back is a
+  modern idea the medieval polity neither had nor wanted. **The book, on this view, imports a
+  Weberian monopoly into a world of self-help and then explains its arrival by the price of
+  guns.**
+- **The chapter's answer (my grade: ADEQUATE, with a concession on tempo; marked (c)).** The
+  book's claim is narrower than Brunner's target: not that the *idea* of monopoly arrived with
+  artillery, but that the armed intermediary's *capacity* to feud ended when the centre could
+  pay for the sword and the intermediary could not — Decision 14's gloss (collecting capacity,
+  armed intermediaries; subordination, not Weberian rationalisation). The Empire is the book's
+  control case precisely because the legal idea (1495) ran ahead of the fiscal fact, which is
+  what Brunner's own p. 90 predicts; his late dating is therefore evidence *for* the control
+  case. The concession: §III's and ch03's tempo should read "three generations in Franconia
+  (Zmora), longer in the Habsburg lands and in principle (Brunner pp. 92–93)" — (b) contested
+  dating, sides named.
+- **Reach.** None. Decision 14 and spine §7 (reassertion compelled, not accomplished) are
+  applied, not touched. Cross-referenced to Objection 6.
+
+## Objection 8 — Johnson's law in common: the plural order was the state's infrastructure, so its subordination is a misdescription of England (**intake C, 30 December 2026**)
+
+- **Steelman.** The monograph the chapter cites for its frame does not argue for the frame; it
+  argues past it. The thousands of law-courts "may have conceived of themselves as
+  jurisdictional islands, but they clearly operated in archipelagos" (Johnson 2020: 6); what
+  was "produced in common" across them (p. 8) is the thesis, and the plural order was both
+  "infrastructure for the more expansive aims of late-medieval government" and what "disrupted
+  the flow of governmental power" (p. 272). **If law in late-medieval England was made in
+  common from below and the plural courts were how government reached the localities, then
+  ch08's story — a plural order subordinated when the fisc could pay for the public sword —
+  misdescribes England, where government grew through the plural courts rather than over them,
+  and §III's control-case logic does not transfer to a polity whose plurality was never the
+  problem.**
+- **The chapter's answer (my grade: ANSWERED by a ruling already made; marked (c)).** The
+  book's intermediaries are the armed ones (Decision 14; CLAUDE.md §2 gloss). Sanctuary,
+  benefit of clergy and the feud are jurisdictions that shielded force or withdrew bodies from
+  the king's justice, and those are what ch08 says were ended or absorbed; Johnson's leets and
+  pie-powder courts are the infrastructure the book expects to survive subordination — and p.
+  272 describes exactly that survival, which is row (b). The objection sharpens §V's selection
+  rule: keep in the inventory only the plural jurisdictions that touched force or the body —
+  which is also the cut the 28 December review asked for.
+- **Reach.** None; Decision 14 and row (b) applied.
+
+## Revisions (2026-12-30 — intake C, PENDING HUMAN REVIEW)
+
+15. **Objection 1/Payling — the Paston file's own leak is a royal letter, not a pardon.** The
+    chapter adopts Payling's correction at the outset ("royal justice was evenhanded in its
+    negligence"; "It was the king's pardon"). Castor's Walsingham (ch. FOUR) shows the Gresham
+    case failing by instruction: the sheriff "has writing from the King that he shall make
+    such a panel to acquit the Lord Moleyns", and Moleyns acquitted on his oath. Payling's
+    mechanism is general and stands; §I's clause should not make the Paston file its example.
+    The "self-regulating county" steelman is unaffected. No spine ruling reached.
+16. **Objection 2 (the chapter's own medievalism is a myth — the Kadens problem) — a case in
+    point and a hedge.** §V's one Johnson quotation belongs to a 2021 blog post, not to *Law in
+    Common* (RE-SOURCE OR CUT); and the Berman the draft lists with the economists hedges the
+    universal law merchant himself (1983: 343, 356) and never answers Baker. The chapter's
+    guard against romanticising the plural order should begin with its own apparatus; both
+    are one-clause fixes.
+17. **Objection 5 (partisan sources, English weighting) — the Italian limb now has a
+    monograph and the English limb a synthesis.** Jansen 2018 pins §IV (pp. 4, 15–16, 90, 105,
+    132–133, 217–218) and qualifies its tense sentence — the pax "perdured" in Florence; Castor
+    confirms §§I–II's sequence at T3 without supplying any citation of record. The German limb's
+    Brunner is in (pp. 44, 65, 90–93); Algazi and Zmora 2011 remain out. The signorie–vendetta
+    claim (sources.md item 5) is not carried by Jansen and stays OPEN on Dean and Muir.

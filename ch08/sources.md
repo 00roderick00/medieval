@@ -977,3 +977,204 @@ uses and where.*
   NOT FOUND stay RE-SOURCE OR CUT).
 - **RETRIEVAL**: Zmora 1997 CLOSED; Zmora 2011, Brunner, Algazi OPEN; Davis I–II
   unchanged.
+
+## Intake C of 30 December 2026 — new entries (see research/assessments-2026-12-30-c/)
+
+- **Berman 1983 — Harold J. Berman, *Law and Revolution: The Formation of the Western
+  Legal Tradition* (Harvard, 1983), volume I.** `corpus/retrieved/Berman-Law-and-Revolution.pdf`;
+  reflowed text with inline `[PRINTED p. N]` markers at page FEET (a passage's page is the
+  marker that FOLLOWS it). **T2 — RETRIEVAL LIST row 6, Berman limb CLOSED** (Baker 1979
+  already in). Read at the Introduction, ch. 2, ch. 11 (the law merchant) and the Conclusion.
+  - **§V's origin statement, p. 10**: "Legal pluralism originated in the differentiation of
+    the ecclesiastical polity from secular polities"; with **pp. 114–115** (the Papal
+    Revolution "did lay the foundation for the subsequent emergence of the modern secular
+    state by withdrawing from emperors and kings the spiritual competence"; "the state in the
+    full modern sense… had not yet come into being").
+  - **The law merchant as the traditional account, pp. 334, 341, 347** — "a general body of
+    European law, the law merchant" (p. 334); "objectivity, universality, reciprocity,
+    participatory adjudication, integration, and growth" (p. 341); merchant courts "ruled by
+    equity" (p. 347). **AND THE HEDGE THE DRAFT'S LIST FLATTENS, pp. 343, 347, 356**: "In
+    time, the universal law merchant came to be safeguarded also by the increasingly powerful
+    central political authorities… Magna Carta (1215)" (p. 343); the Statute of the Staple
+    1353 conferring the rule by *statute* (p. 347); and the chapter's close, "There was an
+    illusion, at least, not only of the basic unity of the body of law which the merchants
+    made…" (p. 356). **Berman nowhere cites Baker 1979**: the dispute the draft stages was
+    one-directional in its first round.
+  - **The Pistor anchor, p. 45**: the Western legal tradition "dependent, even in the heyday
+    of the national state, on belief in the existence of a body of law beyond the law of the
+    highest political authority… autonomous legal systems of communities within the nation…
+    as well as communities crossing national boundaries (international mercantile and banking
+    associations, international agencies, churches)". For §§VI–VII.
+  - **THE RIVAL MECHANISM, pp. 24–25, 44–45, 115, 553** (entered at critiques.md Objection 6
+    and STOPPED — touches CLAUDE.md §2): the state "swallowed up" church and corporate
+    jurisdiction "through the great revolutions of Western history" (p. 44), the first of
+    them Luther's; absolute monarchies "after the Lutheran Revolution had subsided" (p. 24);
+    law "an independent factor, one of the causes" (p. 44). No fiscal or military cause named
+    anywhere in the Introduction, ch. 2 or the Conclusion.
+  - **p. 533** (the peasants "began to absorb the manors") — a note beside Johnson p. 20;
+    **p. 42** (nineteenth-century ideologies "conspired to… conceal the break") — for ch01 at
+    low weight.
+- **Johnson 2020 — Tom Johnson, *Law in Common: Legal Cultures in Late-Medieval England*
+  (OUP, 2020).** `corpus/retrieved/Johnson-Law-in-Common.epub` — an EPUB made from OUP's
+  corrected final proofs (27/11/2019); **page markers are the PROOF pagination and must be
+  re-checked against the printed book before press**. **T2 — RETRIEVAL LIST row 13 CLOSED**,
+  with the caveat.
+  - **THE QUOTATION IS NOT IN THE BOOK.** §V's closing "Late-medieval England was a world of a
+    thousand law-courts… a society of dense legal pluralism, with thousands of overlapping and
+    occasionally conflicting institutions" occurs nowhere in *Law in Common*; it is the
+    sentence of Johnson's **Legal History Blog guest post (2021)**, entered above at the
+    open-web tier, which the draft attributed to the monograph when the monograph was gated.
+    **Attribution error, not fabrication; RE-SOURCE OR CUT.** The book's own sentences for the
+    same work: **p. 3** (the court-list ending "a dizzying complex of institutional forms");
+    **p. 6** ("The thousands of law-courts may have conceived of themselves as jurisdictional
+    islands, but they clearly operated in archipelagos").
+  - **The plurality at monograph depth, pp. 3–4**, with the §V inventory's items: "the
+    international Roman-law tradition of lex mercatoria… granted some official status by
+    statute but not strictly defined" (p. 3); pie-powder courts "according to customary law
+    merchant" (**p. 62**); the sea-laws as emblem not code — "bore only some relation to" the
+    Laws of Oléron (p. 3), "marginal to the legal operations of maritime communities" (**p.
+    86**). **Nothing on sanctuary or benefit of clergy; 13 Ric. II c. 5 not mentioned.**
+  - **His thesis is the corrective, not the plurality: pp. 8, 269** ("produced in common";
+    "made in common"). §V's "it can stand for the whole section" overstates; one register
+    clause.
+  - **p. 272** — the plural order as "infrastructure for the more expansive aims of
+    late-medieval government" and what "disrupted the flow of governmental power": the
+    English instance of rulings row (b), subordination not suppression. For §VII.
+  - **p. 20** ("the notion of 'decline' is a poor fit") — beside Berman p. 533.
+- **Brunner 1992 — Otto Brunner, *Land and Lordship: Structures of Governance in Medieval
+  Austria*, trans. Howard Kaminsky and James Van Horn Melton from the 4th revised edn
+  (Pennsylvania, 1992).** `corpus/retrieved/Brunner-Land-and-Lordship.pdf`; **printed = PDF
+  − 65** (roman front matter PDF − 1). **T2 — RETRIEVAL LIST row 4, Brunner limb CLOSED**;
+  Zmora 2011 and Algazi OPEN. Master entry with the 1930s caution at ch03/sources.md (intake
+  C). USED FOR **§III**:
+  - **The right-to-feud doctrine in his words, pp. 30, 44, 53, 65**: "only those fully
+    entitled to bear arms had a full right to feud… the mounted knight, while the feuds of
+    burghers and peasants were limited to blood feuds avenging murder. There was no right to
+    feud at all for unarmed persons like the clergy, children, women, and Jews" (p. 44); a
+    challenge by those without the right "was treated as an unforgivable crime, equivalent to
+    murder" (p. 65); rulers "developed a 'law of the feud' in the narrow sense" (p. 30).
+  - **The sentence §III's Brunner clause needs, p. 92**: the feud as "the vehicle for all
+    political action that involved armed force".
+  - **The control case's premise, p. 90**: "To have actually eliminated the feud, as opposed
+    merely to issuing ineffective prohibitions against it, would have transformed the very
+    structure of the medieval polity" — the Perpetual Peace of 1495 as such a prohibition.
+  - **Zmora's hedge (1997: 8) adjudicated, pp. 91, 93**: Brunner himself documents the
+    contemporaries' condemnation (Atto of Vercelli; the Austrian Estates of 1440; Aeneas
+    Silvius's *vestigia rapinarum*, p. 91) and states the objection (p. 93); legality is not
+    approval ("No universal right to feud existed, since there were no universal rights at
+    all but only privileges", p. 44). Row (qqqqq)'s hedge stands, with the addition that
+    Brunner supplies it.
+  - **His own mechanism for the feud's end, pp. 92–93** — absolutism and the Enlightenment
+    (Heusler quoted with approval) — entered at critiques.md Objection 7.
+  - **Publication, pp. xiii–xv, xx–xxi** (translators): 1939, reprinted 1942 and 1943, revised
+    1959; the draft's "under assumptions his critics have not let rest" is the translators'
+    judgement.
+- **Jansen 2018 — Katherine Ludwig Jansen, *Peace and Penance in Late Medieval Italy*
+  (Princeton, 2018).** `corpus/retrieved/Jansen-Peace-and-Penance-Late-Medieval-Italy.pdf`;
+  **printed = PDF − 23**, verified at three points. **T2 — RETRIEVAL LIST row 5, Jansen limb
+  CLOSED**; the signorie–vendetta question is **NOT carried by Jansen** and stays OPEN on Dean
+  2007 (pp. 124–30, already in) or Muir. USED FOR **§IV**:
+  - **THE 526, p. 105 and n. 59**: Jansen's SAMPLE, "gathered" from "the work of ninety
+    notaries" — 494 archival items plus 32 published or diplomatic (8 Masi, 11 Boccadibue, 13
+    Casucci); the registers hold more ("found in abundance", **p. 90**; "frequently, if not on
+    a daily basis", p. 90). First extant pax 1257; first imbreviatura 8 December 1237 (p. 105
+    n. 60); terminus 1343.
+  - **The instrument and its standing, pp. 4, 15–16, 90, 218**: the *instrumentum pacis*
+    "enshrined in Florentine statute law" (p. 4); not private — infra-judicial, "the imprimatur
+    of statute" (pp. 15–16); Sbriccoli's *pax publica* (p. 218).
+  - **The vendetta under statute, pp. 132–133**: codified 1295; the 1325 Statuti, Podestà, Bk
+    3, XLV (vol. 2, pp. 189–93) — vendetta to the fourth degree; barred where a pax exists
+    (p. 133 nn. 7–8).
+  - **THE TENSE QUALIFICATION, pp. 217–218**: the pax "perdured" through the consolidation of
+    the Otto di Guardia (1378); Pitti's pax with Ricasoli, 1422 (p. 141 n. 38); Bernardino at
+    Santa Croce, Lent 1424, in a city where vendetta "was still practiced, though highly
+    regulated" (p. 131). Dean's *pax non prosit* (2007: 125) is local to the cities he draws
+    it from; §IV's sentence should localise him.
+  - **Typology, pp. 106–107, 141**: 57 per cent assault, 76 per cent of those unarmed; "Of the
+    thirty-four cases in which peace was made to end or forestall vendetta and feud, a
+    homicide had occurred in almost 30 percent" (p. 141).
+  - **The commune's ideology of peace, pp. 204, 208–209** (Remigio dei Girolami; Lorenzetti's
+    Concord with the plane); **Brescia 1298, p. 166** (Berardo Maggi's pacification; his
+    brother "perpetual Lord") — a pointer for the signorie question, not a carrier.
+- **Castor 2004 — Helen Castor, *Blood and Roses: The Paston Family in the Fifteenth
+  Century* (Faber, 2004).** `corpus/retrieved/Castor-Blood-and-Roses.epub`; **NO PRINTED PAGE
+  ANCHORS — pins by chapter** (Prologue; chs. ONE–THIRTEEN; Epilogue); every pin to be re-made
+  at a printed copy before press. **T3 — narrative synthesis; NOT a citation of record for any
+  letter** (Gairdner/Davis remain the record). **RETRIEVAL LIST row 2 CLOSED (by chapter).**
+  Read at chs. THREE, FOUR, FIVE, SEVEN, TEN. USED FOR **§§I–II** (verification only):
+  - **ch. THREE**: "In the early morning of Tuesday, 28 January 1449, a small army arrived…
+    Margaret, at home with a household of twelve"; John's "thousand strong" discounted "even
+    allowing for the margin of exaggeration which every petitioner to parliament permitted
+    himself"; Margaret's crossbows letter placed before 5 November 1448; Suffolk impeached 7
+    Feb, sailed 30 April, taken by the *Nicholas of the Tower*.
+  - **ch. FOUR**: the oyer and terminer at Norwich from 17 Sept 1450; Lynn 13 Jan 1451, respited;
+    Walsingham, "the most partial place of all the shire" (Howes); **"The sheriff informed us
+    that he has writing from the King that he shall make such a panel to acquit the Lord
+    Moleyns"**; Moleyns "acquitted on the charge of commanding his servants to enter Gresham
+    illegally" on his oath — "'should not have been acquitted of his commandment had he not
+    sworn on a book'"; **Sheriff Jermyn to Osbern, 27 May 1451**: "'said he would do for you
+    that he may… except for the acquittal of the Lord Moleyns's men, in so much as the King has
+    written to him for to show favour to the Lord Moleyns and his men. And, as he says, the
+    indictment belongs to the King and not to you, and the Lord Moleyns a great lord'"; John
+    still weighing re-entry to Gresham in January 1451.
+  - **ch. SEVEN**: Fastolf d. Saturday 3 November 1459; the new will "allegedly dictated" that
+    weekend, Worcester absent.
+  - **ch. TEN and n. 1**: garrison "under the command of John III, numbered about thirty men",
+    "twenty guns of various sizes"; St Bartholomew (24 Aug) "three days after the army first
+    arrived", "'a cruel day… with guns fired at the castle'" (Worcester); Daubeney "killed by a
+    crossbow bolt, probably on Saturday 9 September"; two besiegers "killed by gunshots from
+    the castle"; terms 26 September 1469, "almost five weeks into the siege"; **the 3,000 is
+    WORCESTER'S** (*Itineraries*, p. 187), "used to give an impression of imposing scale rather
+    than an accurate headcount… a total of two or three hundred is not implausible".
+  - **chs. FOUR–FIVE, colour at T3**: Fastolf arming, summer 1450 ("purvey me at the least
+    five dozen longbows… and let no language be had of ordinances making"); Ipswich county
+    court, 12 Feb 1452, no valid election "because of menaces and threats".
+- **Wight 1977 — *Systems of States*** (master entry at ch01/sources.md, intake C; printed =
+  PDF − 10; **T2**). Cross-reference for **§III**: **p. 150** — the Landfrieden after the
+  Interregnum as leagues whose members undertook "not to wage war on any other… and to assist,
+  whether by money or by men, in chastising disloyal members or troublesome outsiders"; the
+  1495 Ewige Landfriede "a public peace without limitation of time, in which private war was
+  forbidden to the states of the Empire under pain of imperial ban… This enactment deserves
+  its place in a history of collective security." The feud's abolition read from the
+  states-system side, beside Brunner p. 90.
+
+### Flags this intake touches (marked here; NOT edited in draft.md)
+
+- **§I, "The leak was not the sheriff's fear. It was the king's pardon." — CLOSABLE AT
+  RENOVATION.** In the Gresham file itself the leak was a royal LETTER to the sheriff to pack
+  the panel (Castor ch. FOUR), not a pardon; Payling's pardon is general. The clause wants
+  reconciling with §II's own "enlisted" sentence, which already says this. (T3 carrier; the
+  letter's text is Gairdner's.)
+- **§II, "Recovery of the manor… followed a political event — the fall and murder of the
+  Duke of Suffolk in 1450… though the reading is an inference" — HEDGE STANDS; CLOSABLE AT
+  RENOVATION** with "eventually": John was still weighing re-entry in January 1451 and the
+  Walsingham acquittal came after (Castor ch. FOUR).
+- **§II, "Moleyns himself probably acquitted" — CLOSABLE AT RENOVATION**: acquitted on his
+  oath at Walsingham, spring 1451 (Castor ch. FOUR, T3; firm at Gairdner/Davis before press).
+- **§II, "the duke's three thousand being, again, a Paston number" — CLOSABLE AT
+  RENOVATION**: Worcester's number (Castor ch. TEN n. 1); one word.
+- **§III, [GAP: Brunner, Algazi and both Zmora monographs are on the acquisition list…] —
+  FURTHER HALF-CLOSED**: Brunner now in and pinned (pp. 30, 44, 65, 90–93); Zmora 1997 in
+  (intake B); **Algazi and Zmora 2011 OPEN**; the quoted Zmora clause stays RE-SOURCE OR MARK
+  AS PARAPHRASE (intake B).
+- **§III, "private war as a *legal institution*" — the hedge of row (qqqqq) STANDS, now with
+  Brunner's own pages (91, 93) as its carrier.**
+- **§IV, "the Florentine notarial registers alone preserve five hundred and twenty-six…
+  [GAP: Jansen's dataset at page level]" — CLOSABLE AT RENOVATION, REWORDED**: "Jansen's
+  sample of five hundred and twenty-six, drawn from the registers of ninety Florentine
+  notaries between 1257 and 1343" (Jansen 2018: 105 and n. 59).
+- **§IV, "from early in the fourteenth century the vocabulary turned… pax non prosit (Dean
+  2007: 125)" — CLOSABLE AT RENOVATION, ONE CLAUSE**: localise Dean; in Florence the pax
+  "perdured" through 1378 and beyond (Jansen pp. 131, 141 n. 38, 217–218).
+- **§V, "The period synthesis is Johnson's… (Johnson, *Law in Common*)" — RE-SOURCE OR
+  CUT**: the words are the 2021 blog post's, not the book's; the book offers pp. 3 and 6.
+- **§V, "it can stand for the whole section" — CLOSABLE AT RENOVATION** (register: Johnson's
+  thesis is the commonality, pp. 8, 269; the plurality is his premise).
+- **§V, "(Berman; Benson; Trakman…)" — CLOSABLE AT RENOVATION, ONE CLAUSE**: Berman's own
+  hedge (pp. 343, 356) to travel with his name.
+- **§V's inventory (the 28 December review's cut to a page)** — Johnson carries pp. 3, 62, 86
+  and nothing on sanctuary or clergy; the selection rule Objection 8 proposes (keep the
+  jurisdictions that touched force or the body) is the review's cut.
+- **RETRIEVAL**: rows 2, 13 CLOSED; row 4 Brunner limb CLOSED (Zmora 2011, Algazi OPEN); row
+  5 Jansen limb CLOSED (signorie–vendetta OPEN on Dean/Muir); row 6 Berman limb CLOSED;
+  Davis I–II unchanged; the Johnson blog post stays as the carrier of the quoted words.

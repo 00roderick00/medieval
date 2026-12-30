@@ -1476,3 +1476,109 @@ entries as recorded above.
 STATUS: Revisions 17 PENDING HUMAN REVIEW (intake B, 2026-12-30); Revisions 16 PENDING
 HUMAN REVIEW (December intake, 2026-12-30); Revisions 15 PENDING HUMAN REVIEW (Phase 6
 renovation, 2026-09-29); earlier entries as recorded above.
+
+18. **(2026-12-30 — Berman, *Law and Revolution*; Johnson, *Law in Common*; Brunner,
+    *Land and Lordship*; Jansen, *Peace and Penance in Late Medieval Italy*; Castor, *Blood
+    and Roses*; Wight, *Systems of States* (cross-reference) read in full; intake C. PENDING
+    HUMAN REVIEW.)** Assessments in research/assessments-2026-12-30-c/; pins in sources.md
+    under "Intake C of 30 December 2026". Nothing in draft.md is touched.
+    - **CONFIRMS.** (i) **§§I–II's Paston sequence stands in every checked particular at T3**
+      (Castor chs. THREE, FOUR, SEVEN, TEN): 28 January 1449 and the household of twelve; the
+      thousand as a petitioner's figure; the crossbows letter before the eviction; Osbern's
+      report of 27 May 1451, the sheriff now named (John Jermyn); Fastolf d. 3 November 1459;
+      Caister — about thirty men, twenty guns, artillery on both sides, Daubeney killed c. 9
+      September, terms 26 September, "almost five weeks" — and the historians' discount on the
+      3,000 is Castor's own (two or three hundred). "Moleyns himself probably acquitted" can
+      firm: acquitted at Walsingham on his oath. (ii) **§III's Brunner clause is accurate and
+      now pinned** — the feud "the vehicle for all political action that involved armed force"
+      (Brunner 1992: 92); the right graded by arms and lordship (pp. 44, 53, 65); published
+      1939, revised 1959 (pp. xiii–xiv); and **the control case has its Brunnerian premise**:
+      eliminating the feud "as opposed merely to issuing ineffective prohibitions against it,
+      would have transformed the very structure of the medieval polity" (p. 90) — Wight 1977:
+      150 reads the same 1495 enactment from the states-system side. (iii) **§IV's thesis is
+      Jansen's in the chapter's words** — enmity managed, priced, notarised under statute
+      (Jansen 2018: 4, 15–16, 90, 132–133); 1257–1343 confirmed (p. 105). (iv) **§V's origin
+      statement has its T2 carrier**: "Legal pluralism originated in the differentiation of
+      the ecclesiastical polity from secular polities" (Berman 1983: 10; with pp. 114–115), and
+      the law merchant as Berman tells it is the account §V says it is (pp. 334, 341, 347).
+      (v) **The plurality at monograph depth** (Johnson 2020: 3–4), with the inventory's law
+      merchant (pp. 3, 62) and sea-law (pp. 3, 86) items — the sea-laws as emblem not code,
+      Johnson's maritime parallel to the Baker–Kadens correction.
+    - **CORRECTS.** (i) **§V's Johnson quotation is not in the book.** "A world of a thousand
+      law-courts… dense legal pluralism… overlapping and occasionally conflicting
+      institutions" is the 2021 Legal History Blog post's sentence, attributed to the
+      monograph while the monograph was gated; **RE-SOURCE OR CUT** — re-attribute to the post
+      (T3, no page) or replace with the book's p. 3 or p. 6 ("jurisdictional islands… operated
+      in archipelagos"). (ii) **"It can stand for the whole section" misstates Johnson's
+      thesis**, which is the commonality made from below (pp. 8, 269), the plurality being his
+      premise; one register clause. (iii) **§V's list "(Berman; Benson; Trakman…)" flattens
+      Berman into the economists**: he concedes royal safeguarding from Magna Carta (p. 343),
+      statutory conferral by the Staple of 1353 (p. 347), and closes on "an illusion, at least"
+      (p. 356); and he never cites Baker — the dispute's first round was one-directional. One
+      clause. (iv) **§IV's 526 is Jansen's sample, not the registers' holding** — ninety
+      notaries, 494 archival plus 32 published items (p. 105 n. 59); the registers hold more
+      (p. 90). Reword. (v) **§IV's tense sentence generalises Dean**: in Florence the pax
+      "perdured" through the Otto di Guardia (pp. 217–218), Pitti made one in 1422 (p. 141
+      n. 38), and Bernardino preached to a city where vendetta "was still practiced, though
+      highly regulated" (p. 131). Localise Dean; the chapter's larger claim — punishment
+      claimed a century before it could be paid for — survives, with apparatus replacing
+      association and the pax surviving inside it (p. 217). (vi) **§I's "It was the king's
+      pardon" is not what the Gresham file shows**: the sheriff "has writing from the King
+      that he shall make such a panel to acquit the Lord Moleyns" (Castor ch. FOUR) — royal
+      instruction to pack the jury, which §II's "enlisted" sentence already describes; Payling's
+      pardon is the general mechanism, not this file's. One clause. (vii) **§II's recovery
+      sentence**: the hedge is right and should stay; John was still weighing re-entry in
+      January 1451 (ch. FOUR). (viii) **The 3,000 is Worcester's** (ch. TEN n. 1), not strictly
+      "a Paston number".
+    - **ADDS — proposals only.** (i) **The 1450–51 commission as the hinge between Suffolk's
+      fall and the sheriff's capitulation** (Castor ch. FOUR): oyer and terminer at Norwich
+      from 17 September 1450; Heydon and Tuddenham rumoured to have earmarked £1,000 "to secure
+      a sympathetic sheriff"; Lynn 13 January 1451 respited; Walsingham "the most partial place
+      of all the shire", with "four hundred horse and more" on the other side. The plural
+      order's machinery between §I's eviction and §II's sentence, at T3. (ii) **The Pistor
+      pairing's Berman anchor, p. 45** — autonomous legal systems "crossing national
+      boundaries (international mercantile and banking associations, international agencies,
+      churches)" as the tradition's permanent condition; Pistor's code of capital as its
+      twentieth-century instance. For §§VI–VII. (iii) **Johnson p. 272 for §VII** — the plural
+      order as "infrastructure for the more expansive aims of late-medieval government" and
+      what "disrupted the flow of governmental power": the English instance of rulings row (b),
+      subordination not suppression; it applies Decision 14 (the intermediaries the book means
+      are the ARMED ones; Johnson's courts were neither armed nor suppressed). (iv) **The 1325
+      Statuti as §IV's T1** (Podestà, Bk 3, XLV; Jansen p. 133 nn. 7–8) and the typology — the
+      feud a small minority of the pax's work (34 cases of 526; pp. 106–107, 141). (v) **Brunner
+      pp. 91, 93 as the carrier of row (qqqqq)'s hedge**: he documents the contemporaries'
+      condemnation himself. (vi) **Fastolf arming in 1450 and the Ipswich election of 1452**
+      (Castor chs. FOUR–FIVE), colour at T3 for §II's county.
+    - **CONTRADICTS — three items, one of them reaching doctrine; recorded and stopped.**
+      (i) **Berman 1983: 24–25, 44–45, 115, 553 — the subordination of plural jurisdiction was a
+      religious-legal revolution, not a fiscal-military event.** The state "swallowed up"
+      church and corporate jurisdiction "through the great revolutions of Western history" (p.
+      44), the first of them Luther's; the secular state's constitution modelled on the papal
+      church's (p. 115); absolute monarchies "after the Lutheran Revolution had subsided" (p.
+      24); law "an independent factor, one of the causes" (p. 44). No cost of force, permanence
+      of taxation or collecting capacity is named anywhere. **At full strength this is a rival
+      causal chain for the same sixteenth-century subordination, and it TOUCHES CLAUDE.md §2
+      (weapon capital-intensity → permanent finance → administrative capacity → subordination
+      of intermediate authorities). Steelmanned with the chapter's partial answer at
+      critiques.md Objection 6; stopped there; Roderick's.** (ii) **Brunner 1992: 92–93 — the
+      feud ended with absolutism and the Enlightenment**, "a profound transformation of all
+      values" (Heusler, quoted with approval): the same shape in a German key. Answered at
+      Objection 7 through Decision 14's gloss (capacity, not idea; the control case is the
+      case where the legal idea of 1495 ran ahead of the fiscal fact, which p. 90 predicts); the
+      concession is on tempo and belongs to ch03. No ruling reached. (iii) **Johnson 2020: 8,
+      269, 272 — law in England was made in common from below and the plural order was the
+      state's infrastructure**, so the plural order was never the problem. Answered at
+      Objection 8 through Decision 14 and row (b); it sharpens §V's selection rule. No ruling
+      reached.
+    - **Procedural.** RETRIEVAL rows 2, 13 CLOSED; row 4 Brunner limb CLOSED (Zmora 2011,
+      Algazi OPEN); row 5 Jansen limb CLOSED (signorie–vendetta OPEN on Dean/Muir); row 6
+      Berman limb CLOSED; Davis I–II unchanged. Flags marked in sources.md: one RE-SOURCE OR
+      CUT (the Johnson quotation); eight CLOSABLE AT RENOVATION; the §III GAP further
+      half-closed. Castor's pins are by chapter only (EPUB) and are verification, not citation.
+
+---
+
+STATUS: Revisions 18 PENDING HUMAN REVIEW (intake C, 2026-12-30); Revisions 17 PENDING HUMAN
+REVIEW (intake B, 2026-12-30); Revisions 16 PENDING HUMAN REVIEW (December intake,
+2026-12-30); Revisions 15 PENDING HUMAN REVIEW (Phase 6 renovation, 2026-09-29); earlier
+entries as recorded above.
