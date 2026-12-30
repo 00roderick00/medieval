@@ -884,3 +884,106 @@ ch02/sources.md this date; the full annotated entry is in appendix-a/memo.md's
   presently in this book only through Cerny's note on *zones grises*; Robert
   Gilpin, *Global Political Economy* (2001), p. 379; Zoltán Kelemen's
   neomedievalism pieces (2019, 2020, the EU as *regimen mixtum*).
+
+---
+
+## Intake of 30 December 2026 — new entries (see research/assessments-2026-12-30/)
+
+- **Anderson 1974 — Perry Anderson, *Lineages of the Absolutist State* (NLB,
+  1974).** `corpus/retrieved/Anderson - Lineages of the Absolutist State
+  (1974).pdf`; **printed = PDF, offset ZERO**, verified at printed 37 ("The
+  Absolutist State in the West | 37"), 100 and 400. **T2.** OCR artefacts:
+  word-spaces lost after italics ("apparatus offeudal"), footnote numerals
+  occasionally merged into the text. USED FOR §II:
+  - **THE §II [PENDING VERIFICATION] IS SETTLED. The phrases are Anderson's own,
+    at printed pp. 37–38, and he is NOT quoting Strayer and Munro there.** The
+    sentence, crossing the page break: "Mediaeval Europe had never been composed of
+    a clearly demarcated set of homogeneous political units — an international State
+    system. **Its political map was an inextricably superimposed and tangled one, in
+    which different juridical instances were geographically interwoven and
+    stratified, and plural allegiances, asymmetrical suzerainties** [p. 38] **and
+    anomalous enclaves abounded.**" **The sentence carries his footnote 38, and that
+    note is to ENGELS, not to Strayer and Munro**: "Engels liked to cite the example
+    of Burgundy: 'Charles the Bold, for example, was the feoffee of the Emperor for a
+    part of his lands, and the feoffee of the French king for another part of them;
+    on the other hand, the King of France, his feoffor, was at the same time the
+    feoffee of Charles the Bold, his own vassal, for certain regions'". **There is no
+    quotation and no citation of Strayer and Munro at this point. The draft's
+    cautious split is vindicated exactly as written, the in-text flag can be struck,
+    and the Strayer & Munro row of 16 September stands unchanged.**
+  - **The clause the IR literature has never carried, and which does §II's work
+    better than either of the two it quotes: "in which different juridical instances
+    were geographically interwoven and stratified"** — a two-axis description,
+    horizontal overlap and vertical layering.
+  - **The context, which bears on how the passage is used, printed p. 38** —
+    Anderson's subject there is why no diplomatic system could emerge: "Within this
+    intricate maze, there was no possibility of a formal diplomatic system emerging,
+    because there was no uniformity or parity of partners." **And the sentence after
+    it, which is the strongest warrant in corpus for CLAUDE.md §1's
+    institutional-universalism claim: "The concept of Latin Christendom of which all
+    men were members provided a universalist ideological matrix for conflicts and
+    decisions, which was the necessary obverse of the extreme particularist
+    heterogeneity of the political units themselves."** **A structural claim, not a
+    resemblance.** Also offered to ch02 §I.
+
+- **Dollinger 1970 — Philippe Dollinger, *The German Hansa* (Macmillan, 1970).**
+  `corpus/retrieved/Dollinger - The German Hansa (1970).pdf`; **image-only,
+  `pdffonts` returning no font rows at all; OCR'd 2026-12-30 `-l eng+deu`
+  page-at-a-time.** **Printed = PDF − 20, verified at six pages and independently
+  against the book's own index** (which puts the Bergen "games" at pp. 183–4, where
+  the OCR has them). **OCR caution: ü reads as "ii" ("Liibeck", "Riigen") and ö as
+  "é"; no German or Scandinavian proper name is quotable from the sidecar
+  uncorrected.** **T2** — the standard single-volume history in English. USED FOR
+  §II, and **every clause of the sixty-word dating parenthesis is now pinned**:
+  - **"around 1200 it is nascent"** — German merchants at Bergen "towards the end
+    of the twelfth century" (p. 38), the king of Norway then complaining "of the
+    inordinate quantities of wine which Germans were unloading at the port of Bergen"
+    (p. 6); the Hamburg–Lübeck association "initiated in 1230" (p. 46).
+  - **"crystallised as a named confederation across the thirteenth and fourteenth
+    centuries"** — the word "hansa" first "applied to groups of merchants from north
+    Germany" in two thirteenth-century English privileges (p. 40); the three competing
+    associations reconciled by Westphalian mediation in 1281 (p. 40); "Wendish towns"
+    first encountered 1280 (p. 46); **the first full diet in 1356 (p. 63)**; the
+    Hansetag "the controlling organ" from 1356 (p. 92); and the apogee now placed by
+    scholarship "in the last third of the fourteenth century, immediately after the
+    formation of the Hansa of the towns and the victorious Peace of Stralsund"
+    (p. xvii).
+  - **The merchants'-Hansa / towns'-Hansa distinction the parenthesis draws is
+    Dollinger's own part title**, so §II has been using his periodisation without
+    citing him.
+  - **THE POSITIVE STATEMENT the parenthesis could make instead of only dating
+    carefully, printed p. 71** — the Peace of Stralsund of 24 May 1370 conveyed to
+    the Confederation "for a period of fifteen years… the four fortresses which
+    guarded the Sound — Hälsingborg, Malmö, Skanör and Falsterbo — as well as
+    two-thirds of the revenues derived from them", and "**Finally the Danish state
+    council promised that when Valdemar IV died, they would not elect a successor
+    without the consent of the confederated towns**" — a clause **invoked in 1375 and
+    won**, the council deciding for Olaf against the Mecklenburg candidate (p. 71).
+  - **The character of the thing, printed p. 71** — "The Peace of Stralsund marks
+    the emergence in northern Europe of a new power, which here replaced the lapsed
+    imperial authority. **It was not a sovereign power, since the towns which composed
+    it remained legally subject to many different territorial rulers. Its only basis
+    lay in the will to defend its commercial interests, if need be by force of arms.
+    It was a strange phenomenon, unique in the Europe of those days.**" **The
+    overlapping-jurisdiction claim of Part I in the standard authority's own words,
+    and better than a theorist's formulation because it is a description.**
+  - **And the limit, which must travel with it, printed p. 92** — "the Hansa had no
+    administrative apparatus of its own".
+
+- **Muir 1993 — *Mad Blood Stirring*** (Johns Hopkins, 1993); printed = PDF − 28.
+  **T2.** USED FOR §II, one reference: **printed p. 2**, a map whose legend
+  distinguishes six categories of overlapping authority in a single province —
+  imperial territories, separate territories, the Dogado, territory of the
+  communes, jurisdictions of the Savorgnan, and "privileged" jurisdictions. **A
+  worked example of overlapping jurisdiction, drawn by a modern historian from the
+  sources; also offered to appendix-b.**
+
+### Flags this intake touches (marked here; NOT edited in draft.md)
+
+- **§II, [PENDING VERIFICATION: Anderson's page 37 is not in this book's corpus…]
+  — SETTLED AND CLOSABLE AT RENOVATION.** The phrases are his; he is not quoting
+  Strayer and Munro; the page span 37–38 is right.
+- **§II, the Hansa dating parenthesis — CONFIRMED IN EVERY CLAUSE and CLOSABLE AT
+  RENOVATION as a note**, on Dollinger pp. xvii, 6, 38, 40, 46, 63, 92.
+- **NIL FINDING recorded: §I has no use of "legibility" (confirmed at Phase 6) and
+  nothing in this intake changes it.**

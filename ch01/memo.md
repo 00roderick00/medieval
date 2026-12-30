@@ -1046,3 +1046,78 @@ finger on online sellers" (Goldsmith and Wu 2006: 68, 76–77, both pins
 already verified in this chapter's sources.md entry of 16 September), with
 no new revenue raised; over the decisive layer nothing of the kind has been
 accomplished, and the claim there is a requirement rather than a record.
+
+---
+
+### (2026-12-30 — Anderson, *Lineages of the Absolutist State*; Dollinger, *The German Hansa*; Muir, *Mad Blood Stirring*. Read; intake. PENDING HUMAN REVIEW.)
+
+Assessments in research/assessments-2026-12-30/; pins and OCR cautions in
+sources.md under "Intake of 30 December 2026". Nothing in draft.md is touched.
+
+**(a) CONFIRMS — and two long-standing hedges can come down.**
+- **§II's Anderson attribution, settled in the chapter's favour.** The phrases
+  "inextricably superimposed and tangled" and "plural allegiances, asymmetrical
+  suzerainties and anomalous enclaves abounded" **are Anderson's own at printed
+  pp. 37–38, and he is not quoting Strayer and Munro there** — the sentence's
+  footnote 38 is to Engels on Charles the Bold's double feoffment. **The possibility
+  the draft held open is closed; the in-text [PENDING VERIFICATION] can be struck;
+  and the composite the chapter takes apart — Strayer and Munro's "patchwork" by
+  Ruggie's n. 55, Anderson's phrases by his own page, Ruggie's 1983 canonisation —
+  stands in every particular.**
+- **§II's Hansa dating parenthesis, confirmed clause by clause** against Dollinger
+  pp. xvii, 6, 38, 40, 46, 63 and 92. **The parenthesis was written to avoid an
+  error it could not then source; every element of it is now pinned to the standard
+  authority, and the merchants'-Hansa / towns'-Hansa distinction it draws turns out
+  to be Dollinger's own part title.**
+
+**(b) CORRECTS.** Nothing. **Recorded as a nil finding — unusual for this intake
+and worth stating.** Two refinements are nevertheless available: see (c).
+
+**(c) ADDS — proposals only, no draft text.**
+- **§II should quote the whole of Anderson's clause.** The chapter quotes the two
+  phrases the IR literature carries and omits the one between them that does its
+  work: "**in which different juridical instances were geographically interwoven and
+  stratified**". Horizontal overlap and vertical layering in six words.
+- **§II or ch02 §I: the universalist obverse, and it is the strongest warrant in
+  corpus for CLAUDE.md §1's diagnostic claim.** Anderson printed p. 38: "**The
+  concept of Latin Christendom of which all men were members provided a universalist
+  ideological matrix for conflicts and decisions, which was the necessary obverse of
+  the extreme particularist heterogeneity of the political units themselves.**"
+  **The book's first error-claim is that the neomedieval literature treated
+  platforms as market actors rather than institutional universalisms; Anderson here
+  states the universalism and the particularism as *necessary obverses*, which is a
+  structural claim and not a resemblance. One sentence, by name.** Note also the
+  context: his subject on that page is why no diplomatic system could emerge from
+  the maze, "because there was no uniformity or parity of partners".
+- **§II: the parenthesis could state the Hansa's power positively instead of only
+  dating it carefully.** Dollinger printed p. 71 — the Danish state council
+  promising that on Valdemar IV's death "they would not elect a successor without
+  the consent of the confederated towns", a clause invoked in 1375 and won; with the
+  four Sound fortresses for fifteen years and two-thirds of their revenues. **A
+  league of merchant towns holding a treaty veto over a kingdom's succession,
+  exercising it, and getting the king it wanted. For a section arguing that
+  authority was "real, dense, law-governed — and nowhere exclusive", that is the
+  strongest single datum in the December arrivals.**
+- **§II: the characterisation, in the standard authority's own words.** Dollinger
+  printed p. 71: "It was not a sovereign power, since the towns which composed it
+  remained legally subject to many different territorial rulers. Its only basis lay
+  in the will to defend its commercial interests, if need be by force of arms. It
+  was a strange phenomenon, unique in the Europe of those days." **With the limit
+  that must travel with it, p. 92: "the Hansa had no administrative apparatus of its
+  own." Reach without apparatus is the condition Part II explains the ending of.**
+- **§II: a worked picture of overlapping jurisdiction.** Muir printed p. 2, six
+  categories of authority in one province. **Also offered to appendix-b.**
+
+**(d) CONTRADICTS.** Nothing in the chapter and nothing in the spine. **A nil
+finding, recorded as such.** One caution for the comparative register rather than
+for this chapter: **the Hansa was never subordinated — it declined over three
+centuries against Dutch and south German competition that Dollinger already sees in
+1370 ("an omen of the rise to power of the most redoubtable of the future rivals of
+the Hansa, the Dutch and the south Germans", p. 67), and the Bergen games outlived
+the last Hansetag by two years (p. 184). That is a different failure mode from
+Liège's or Castile's and appendix-b should say so.**
+
+---
+
+STATUS: PENDING HUMAN REVIEW (December intake, 2026-12-30); earlier entries as
+recorded above.
