@@ -386,3 +386,19 @@ this chapter (memo Revisions 11–14).*
    objection is live and is carried forward to ch10, which owns the
    evidence. Status: NOT YET ANSWERED IN THIS CHAPTER — answered, if
    anywhere, at ch10 §§III–IV.
+
+## Revisions (2026-12-30 — intake C, PENDING HUMAN REVIEW)
+
+4. **Objection 5 (building on last week's newspapers) has a medieval mirror, and the
+   intake supplies it.** The Hawkwood paragraph carried seven details from the tertiary
+   tradition — the tanner's son, Villani's numbers, the longbow, "from 1377", a "lifetime
+   condotta", "11 March", "four decades" — and the archival biography corrects every one
+   (Caferro 2006: 1, 17, 20, 33, 46, 192, 220, 262). None is structural; the trajectory the
+   section needs is Caferro's own (pp. 312–318). The lesson is the chapter's own rule applied
+   to its medieval half: colour at T3 is colour until a T2 carrier is in the file. No spine
+   ruling reached.
+5. **Objection 4's Venetian limb (the domestication apparatus) remains on Lane alone.** The
+   Mallett & Hale excerpt is the index only; it locates the apparatus (collaterals 103–111,
+   *mostre* 117–123, *lanze spezzate* 65–69, Carmagnola 36–39 and 181–182, Colleoni 182–183 and
+   193–194) and verifies nothing. Caferro p. 15 offers a Florentine control device at T2 in the
+   meantime. Status unchanged: the Venetian sentences stand on Lane 1973 until the text is in.

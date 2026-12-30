@@ -782,3 +782,122 @@ leone (all sidecars searched).
   funds, Mueller's net receipts on the original one. **The section must read
   "cheaply, on each successive fund" or leave the reader with a Venice that
   borrowed cheaply for ever.**
+
+## Intake C of 30 December 2026 — new entries (see research/assessments-2026-12-30-c/)
+
+- **Caferro 2006 — William Caferro, *John Hawkwood: An English Mercenary in
+  Fourteenth-Century Italy* (Johns Hopkins, 2006).** `corpus/retrieved/Caferro-John-Hawkwood.pdf`;
+  **printed = PDF − 21**, verified at three points. **T2 — the archival biography; RETRIEVAL
+  LIST item 3 / retrieval-master row 69 CLOSED.** Read at the Introduction, chs. 1–2, 7–9, 11–12
+  and the Epilogue. USED FOR **§§I–II**:
+  - **The fresco, p. 318**: Uccello hired "in May 1436", finished 28 June, ordered on 7 July to
+    redo it, "finished the new design on 31 August, for which he was paid 15 florins"; "terra
+    verde to simulate an equestrian bronze statue"; "atop a fictive cenotaph" in "the third bay
+    of the northern wall". **Its history, pp. 317–318**: the 1393 plan "revived on 2 December
+    1395"; Gaddi and Pesello's fresco 1395–96; the marble tomb "revived thirty-seven years later,
+    in May 1433, by the Albizzi government", lapsed, "taken up again by the Medici regime in
+    1436" — a Medici act over an Albizzi plan over a 1393 vote (cf. Mallett p. 55, "Medici
+    inspired propaganda", run A).
+  - **The vote and the funeral, pp. 313–314**: "On 20 August 1393 the city council voted to erect
+    a marble statue 'adorned with figures'"; death 17 March 1394, "less than a week after the
+    final rendering of his accounts"; "Hawkwood's funeral was held on 20 March, three days after
+    his death", the bier "dressed in vermilion velvets and golden brocades", shops "by communal
+    decree, closed". **He was leaving**: property in Florence liquidated in summer 1393 (p.
+    312); letters of 8 November 1392 and 20 February 1393 for safe-conduct home "via the port of
+    Calais" (p. 312); the vote came "As Hawkwood prepared to leave" (p. 313).
+  - **Origins, p. 33**: Gilbert Hawkwood, "supposedly a tanner, was a landowner of considerable
+    wealth"; John "grew up in reasonable comfort, on ample estates". **"Tanner's son" is the
+    legend he dismantles.**
+  - **The company's size, p. 46**: 3,500/2,000 is Matteo Villani's and "Villani's calculation is
+    not trustworthy… it bears uncomfortable resemblance to the estimate he gave for the German
+    Great Company just pages earlier"; Azario "put the number of horsemen at only 2,000";
+    Caferro's own estimate from the 1361 and 1365 contracts, "2,839 horsemen".
+  - **Brétigny and the crossing, pp. 43, 45–46, 1**: "the treaty of Brétigny on 8 May 1360… encouraged
+    the formation of the so-called free companies" (p. 43); "arrived in Piedmont in May 1361" (p.
+    45) under Albert Sterz, Hawkwood a corporal "among the first mentioned" (p. 46); "a
+    full-fledged captain in 1363" (p. 1).
+  - **The tactic, pp. 19–20, 48, 263**: dismounting confirmed ("Both sides descended from their
+    horses to fight on foot", p. 263); **the longbow "did not figure prominently in Hawkwood's
+    success in Italy"**, archers "too small for them to play more than a subsidiary role" (p. 20).
+  - **The contracts, pp. 16–17, 25, 192, 220**: 1375 — "a pension of 1,200 florins yearly for the
+    rest of his life, whether or not he served the city" (p. 17), "the product of bribery" (p. 25);
+    1377 — the league's contract "effective 1 May 1377", with Milan "and the rest of the allies",
+    "800 lances and 500 archers", Bernabò paying a third, "double pay" for two months (p. 192);
+    **14 April 1380 — "took the baton… from our lords as captain general of war", "his first
+    independent service to Florence"** (p. 220), 200 lances at 1,000 florins a month (p. 17); 1381
+    renewal 333⅓ florins a month, "the city's highest-paid official, with a yearly salary of
+    4,000 florins… granted tax free" against Salutati's 100 (p. 16). **NO LIFETIME CONDOTTA OF
+    1380.** Variance recorded: Mallett pp. 55–56 (run A) gives the life pension as 2,000 florins;
+    Caferro p. 17 gives 1,200 from 1375.
+  - **Donnina, pp. 193–194** (June 1377, "probably at Gazzuolo"); **Cesena, pp. 189, 191** ("February
+    1377"; "Hawkwood participated in the massacre"; "the moral low point of Hawkwood's career").
+  - **CASTAGNARO, pp. 259–265**: "The two armies drew up for battle on 11 May 1387" (**p. 262 —
+    against the draft's and the convention's 11 March; variance recorded, not adjudicated**);
+    the retreat to Castelbaldo and the poisoned wells (p. 261); the flanking blow "where the
+    drainage ditch and the canal met" (p. 265); Oman's figures "from the Paduan chronicle…
+    accepted… on the curious ground that they were reported 'with great detail'… no
+    independent verification" (p. 262).
+  - **The employer's discipline, p. 15**: at the 1389 inspection Florentine officials "kept an
+    official with him at all times to make sure that he did not parade his army… more than
+    once"; the city "repeatedly scolded Hawkwood… for not engaging the enemy, for trying to
+    augment his band, for unilaterally negotiating with the enemy" — the *mostra* as control
+    device, Florentine form of the Venetian apparatus.
+  - **The seller's market, pp. 189, 192**: 700 lances and 300 archers hired away at 22–24 florins
+    a lance — "Never were we accustomed to such pay" (Stefani, p. 189); Hawkwood's personal
+    share 3,200 florins a month, "extraordinary, even in a seller's market" (p. 192). **The
+    English clause, p. 25**: contracts "barring service against opponents who were allied to the
+    king of England" — for the PMSC disanalogy. **The structural reading, p. 7** (Clark): war in
+    Italy "as its own institution, with a 'regular and settled mode of action'". **Career
+    length, p. 1**: "more than thirty years" (1361–94 is thirty-three; the draft's "four decades"
+    overstates).
+- **Mallett & Hale 1984 — M. E. Mallett and J. R. Hale, *The Military Organization of a
+  Renaissance State: Venice c. 1400 to 1617* (Cambridge, 1984).**
+  `corpus/retrieved/Mallett-Hale-Military-Organization-16pp-EXCERPT.pdf` — **SIXTEEN PAGES, ALL
+  OF THEM THE INDEX; no running text. PARTIAL. Verifies nothing; RETRIEVAL LIST item 2 /
+  retrieval-master row 70 stays OPEN for the text.** The index locates what §II's Venetian
+  apparatus needs: army administration **101–51** and 248–83; collaterals 103, 106–11; *mostre*
+  105–6, 108, 109–10, **117–23**; paymasters 102, 104, 112, 123; condotte 17–18, 22–5, 29, 31–2,
+  114–16; *lanze spezzate* **65–9**, 109, 116–25 (the draft's "broken lances" line); Carmagnola's
+  arrest and execution **36–7, 39, 114, 181–2**; Colleoni's ambitions **55**, infidelities 67, 106,
+  146, **182–3**, death and sequestration **193–4**, rewards 187–99; war finance 128–31, 461–83;
+  Council of Ten 36–7, 86, 94, 105, 141; artillery 81–7, 395–408. **The §II Carmagnola and
+  Colleoni sentences rest entirely on Lane 1973 and cite Mallett & Hale nowhere; nothing in the
+  draft changes.**
+- **Najemy 2006 — *A History of Florence 1200–1575*** (master entry at ch07/sources.md, intake
+  C; printed = PDF − 14; **T2**). Cross-reference for **§II, Florence as buyer**: **pp. 151–152** —
+  in spring 1375 Florence "bought off Hawkwood, paying him the immense sum of 130,000 florins,
+  and then appointed a committee of eight, later dubbed the 'Eight Saints,' to pay for
+  Hawkwood's bribe with a forced loan on the local clergy"; "Hawkwood honored his agreement
+  not to make war on Florence… and in 1377 abandoned Gregory and joined the antipapal league"
+  (Najemy does not name him at Cesena; Caferro p. 189 does). **p. 188**, war 1390–1454; **p. 265**,
+  war balìe raising cash to pay mercenaries; **pp. 190–192**, Sacchetti's novella 181 and "our
+  hired soldiers" doing more damage than the enemy. A second carrier beside Caferro for the
+  1375 pension's origin.
+
+### Flags this intake touches (marked here; NOT edited in draft.md)
+
+- **§II, [GAP: the 1380 lifetime condotta is Caferro's reconstruction, gated] — CLOSABLE AT
+  RENOVATION, REWORDED.** Neither Caferro nor Mallett carries a lifetime condotta of 1380.
+  Caferro: a 1375 life pension of 1,200 florins (p. 17) and a 1380 captaincy of war at 200 lances
+  (pp. 17, 220). Mallett (run A): a life pension of 2,000 florins (pp. 55–56). **The GAP closes on
+  the pension, not on a contract; the two sums travel together until Roderick chooses a
+  carrier.** Run A's "REWORD, do not close" is now "reword and close".
+- **§II, "Castagnaro (11 March 1387)" — RE-SOURCE OR CUT the date, or carry both with the
+  variance noted.** Caferro p. 262 has 11 May 1387; the draft's day-month has no carrier in this
+  file.
+- **§II, "roughly three and a half thousand cavalry and two thousand infantry" — CLOSABLE AT
+  RENOVATION**: attribute to Villani with Caferro's hedge (p. 46), or replace with 2,839 horse.
+- **§I, "an Essex tanner's son" — CLOSABLE AT RENOVATION**: Caferro p. 33 ("supposedly a tanner,
+  was a landowner of considerable wealth"); keep only with his hedge.
+- **§II, "longbowmen on the flanks — an import Italian warfare had not met" — CLOSABLE AT
+  RENOVATION**: the dismounting is the import; the longbow "did not figure prominently" (p. 20).
+- **§II, "whose de facto commander-in-chief he was from 1377" — CLOSABLE AT RENOVATION**: 1380
+  (p. 220), or "the league's" for 1377 (p. 192).
+- **§II, "four decades in the market" — CLOSABLE AT RENOVATION**: thirty-three years; Caferro
+  "more than thirty years" (p. 1).
+- **§I–II, the fresco/funeral/monument sentences — CONFIRMED** (pp. 313–314, 318); the ADDS at pp.
+  312–313 (he was leaving) sharpen "the contractor absorbed, celebrated, and framed" without
+  contradicting it.
+- **§II, [GAP: Mallett; Mallett & Hale] — UNCHANGED from run A**: Mallett half CLOSABLE (pp.
+  82–86); Mallett & Hale half OPEN, now with a page map (above) for the text when it arrives.
+- **RETRIEVAL**: item 3 CLOSED; item 2 PARTIAL (index only), OPEN for the text.

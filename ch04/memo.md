@@ -1224,3 +1224,60 @@ recommended; lettering continues the sheet's):**
 STATUS: Revisions 18 PENDING HUMAN REVIEW (December intake, 2026-12-30); Revisions 17 PENDING HUMAN REVIEW (Phase 6 renovation, 2026-09-29);
 earlier Revisions entries PENDING as before; the memo body REVIEWED
 (Roderick, 2026-07-22).
+
+19. **(2026-12-30 — Caferro, *John Hawkwood*, read in full at the relevant chapters; Mallett &
+    Hale, *The Military Organization of a Renaissance State*, index excerpt only (PARTIAL);
+    Najemy, *A History of Florence*, cross-referenced; intake C. PENDING HUMAN REVIEW.)**
+    Assessments in research/assessments-2026-12-30-c/; pins in sources.md under "Intake C of
+    30 December 2026". Nothing in draft.md is touched.
+    - **CONFIRMS (T2).** **§I's trajectory is Caferro's own**: the 20 August 1393 vote for a
+      marble monument (p. 313), death 17 March and funeral 20 March 1394 with shops closed by
+      decree (pp. 313–314), Uccello's terra verde of May–August 1436 for 15 florins (p. 318); and
+      the monument's history — 1393 vote, 1395 revival, 1433 Albizzi revival, 1436 Medici fresco
+      (pp. 317–318) — is what Mallett's "Medici inspired propaganda" (run A, p. 55) means. **§II's
+      Brétigny–crossing–captaincy sequence** (8 May 1360, p. 43; May 1361, p. 45; captain 1363,
+      p. 1); **the dismounted tactic** (pp. 19–20, 48, 263); **Donnina, June 1377** (p. 193); **Cesena,
+      February 1377, with Hawkwood participating** (pp. 189, 191); **"the terminus not a
+      usurpation but a pension, a funeral, and a fresco"** — sharpened: he had liquidated his
+      Florentine property and arranged safe-conducts home when the city voted him the monument
+      (pp. 312–313). The fresco is Florence's appropriation of a man who was going, which
+      strengthens "absorbed, celebrated, and framed".
+    - **CORRECTS.** Seven details, none structural. (i) **"An Essex tanner's son"** — the legend
+      Caferro dismantles (p. 33). (ii) **"Three and a half thousand cavalry and two thousand
+      infantry"** — Villani's, "not trustworthy"; Caferro's estimate 2,839 horse (p. 46). (iii)
+      **"Longbowmen on the flanks — an import Italian warfare had not met"** — the longbow "did not
+      figure prominently" (p. 20); the import is the dismounting. (iv) **"From 1377"** — the league's
+      contract (p. 192); Florentine command proper 14 April 1380 (p. 220). (v) **The [GAP]'s "1380
+      lifetime condotta" does not exist in Caferro either**: 1375 life pension of 1,200 florins
+      (p. 17), 1380 captaincy at 200 lances (pp. 17, 220); Mallett's 2,000 (pp. 55–56) is a
+      variance to record. **The GAP closes on the pension, reworded; the two sums travel
+      together.** (vi) **Castagnaro "11 March 1387"** — Caferro writes "11 May 1387" (p. 262), in a
+      chapter whose neighbouring dates are consistent; the convention is 11 March; **the draft's
+      date has no carrier in the chapter's apparatus — RE-SOURCE OR CUT, or carry both.** Oman's
+      numbers for the battle are doubted (p. 262); "belongs to the tactical histories" is the right
+      disposition. (vii) **"Four decades"** — thirty-three years (p. 1).
+    - **ADDS — proposals only.** (i) **The *mostra* as a control device in Florentine form** (p.
+      15): an official kept at Hawkwood's side in 1389 "to make sure that he did not parade his
+      army… more than once" — the chapter's Venetian apparatus has a Florentine counterpart and
+      a T2 carrier for it while Mallett & Hale remains out. (ii) **The seller's market priced**
+      (pp. 189, 192): 22–24 florins a lance, "Never were we accustomed to such pay"; Hawkwood's
+      3,200 a month. (iii) **The Eight Saints as the pension's origin** (Najemy pp. 151–152): 130,000
+      florins paid for by a forced loan on the clergy — Florence buying immunity from the man it
+      later honoured; a second carrier beside Caferro p. 25 ("the product of bribery"). (iv) **The
+      English clause** (p. 25): contracts barring service against England's allies — the
+      condottiere as a state's instrument abroad, for the PMSC disanalogy. (v) **Clark's
+      "institution" reading** (p. 7) for §II's "system". (vi) **Mallett & Hale's page map** (sources
+      entry) — what the Venetian half of the [GAP] needs when the text arrives: pp. 65–69, 101–151,
+      181–183, 193–194.
+    - **CONTRADICTS.** Nothing structural. **Nil finding on rulings.**
+    - **Procedural.** RETRIEVAL item 3 CLOSED; item 2 PARTIAL, text OPEN. Flags marked in
+      sources.md: one RE-SOURCE OR CUT (the Castagnaro date); six CLOSABLE AT RENOVATION (the
+      1380 GAP reworded on the pension; tanner; Villani's figure; longbow; 1377; four decades);
+      the Mallett & Hale half of the [GAP] unchanged.
+
+---
+
+STATUS: Revisions 19 PENDING HUMAN REVIEW (intake C, 2026-12-30); Revisions 18 PENDING HUMAN
+REVIEW (December intake, 2026-12-30); Revisions 17 PENDING HUMAN REVIEW (Phase 6 renovation,
+2026-09-29); earlier Revisions entries PENDING as before; the memo body REVIEWED (Roderick,
+2026-07-22).
