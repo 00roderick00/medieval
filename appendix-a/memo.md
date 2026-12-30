@@ -176,3 +176,62 @@ None of the works entered above stood on this memo's Pending integration list; t
 ---
 
 STATUS: REVIEWED (Roderick, 2026-09-02 — review pack) — with the Bull correction above outstanding; Revisions of 2026-09-16 (catch-up run STEP 3) PENDING HUMAN REVIEW
+
+---
+
+### (2026-12-30 — lineage entries from the December intake. PENDING HUMAN REVIEW.)
+
+Assessments in research/assessments-2026-12-30/. Three entries proposed for the
+annotated bibliography, and one refusal.
+
+**(a) Crouch, *Post-Democracy* (Polity, 2004) — the entry can now give the real
+edition.** The 16 September assessment read the Fabian Society's web PDF of the
+*Coping with Post-Democracy* typescript; **the complete Polity book is now in
+repo, printed = PDF − 13.** The entry should carry: the chapter structure (printed
+p. v — 1 Why Post-Democracy?, p. 1; 2 The Global Firm: The Key Institution of the
+Post-Democratic World, p. 31; 3 Social Class in Post-Democracy, p. 53; 4 The
+Political Party under Post-Democracy, p. 70; 5 Post-Democracy and the
+Commercialization of Citizenship, p. 78; 6 Conclusions, p. 104); the defining
+sentence at printed p. 6; **the parabola at printed p. 5**, with his own disclaimer
+that it is not "a return full circle to conditions of the early twentieth century,
+because, as well as moving in the opposite direction, we are located at a different
+point in historical time and carry the inheritance of our recent past with us";
+and his mechanism, the firm's exit option, at printed p. 32. **The pamphlet is
+marked superseded for citation; both files are kept.**
+
+**(b) Stasavage, *States of Credit* (Princeton, 2011) — a short entry is
+justified, and the justification should be stated rather than assumed.** He is not
+a neomedievalist and does not belong to the dispersal literature. He is the
+standing authority behind the book's fiscal claims (the funded-debt chronology at
+printed p. 31; the three states whose assemblies "directly administered debt" at
+p. 59) **and the supplier of the ornamental-democracy portrait and its mechanism
+(printed pp. 147–48, 160, 161).** The annotation should say that he is engaged as
+evidence and as a rival on one point — his p. 158 holds that cheap credit let small
+sovereigns survive the rise in military costs, which cuts at the ratchet as spine
+§8(i) Decision 10 states it, and ch10/critiques.md records the disagreement with
+Anderson p. 159 on the other side.
+
+**(c) Pistor, *The Code of Capital* (Princeton, 2019) — an entry is defensible,
+with a caution attached.** Not as a neomedievalist, but as a specialist in whose
+hands **the feudal comparison arises independently**: printed p. 205 — "Under
+feudalism, the nobility enjoyed greater prerogatives than peasants; foreign
+merchants were able to negotiate trading privileges with the authorities of cities
+where they convened for trade fairs, which were often overseen if not controlled by
+local merchants". **That is worth something against the fairyland objection, since
+it shows the comparison occurring to a legal scholar with no stake in it. THE
+CAUTION, which the annotation must carry: it is a resemblance claim offered without
+a mechanism, which is exactly what CLAUDE.md §2 forbids the book to do. Citable as
+a witness; never as support.**
+
+**(d) A refusal, recorded so it is not revisited.** **Anderson, *Lineages of the
+Absolutist State*, does NOT belong in this appendix.** He is one of the
+neomedievalism literature's quoted *sources* — Ruggie's n. 56 — which is a different
+thing from a member of it, and his place in the book is already fixed at ch01 §II
+(the attribution, now settled) and at ch10/critiques.md Objection 14 (the standing
+objection). **Likewise Oman, Dollinger, Mueller, Mallett, Muir, Henneman, Vaughan,
+Davis and Chastellain: none is lineage and none is proposed here.**
+
+---
+
+STATUS: PENDING HUMAN REVIEW (December intake, 2026-12-30); earlier entries as
+recorded above.
