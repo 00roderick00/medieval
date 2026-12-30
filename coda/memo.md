@@ -1275,3 +1275,72 @@ closure of Liège's refuge; the mechanism-equipped reading of Schmitt's
 third branch.
 
 STATUS: PENDING HUMAN REVIEW.
+
+---
+
+### (2026-12-30 — Stasavage, *States of Credit* (paginated); Crouch, *Post-Democracy* (the complete Polity text). Read; intake. PENDING HUMAN REVIEW.)
+
+Assessments in research/assessments-2026-12-30/; pins in sources.md under "Intake
+of 30 December 2026". Nothing in draft.md is touched.
+
+**(a) CONFIRMS.** §V's Castilian portrait is verified at the page in every element
+the draft asserts — consent, administration and audit won; the loss of control over
+the representatives; prerogatives kept without their purpose; abolition in 1665
+(Stasavage pp. 147–48). §V's liberal/democratic distinction is Crouch's, printed
+p. 16, and §III's "by a municipal route" for France's first long-term debt is
+Stasavage's, printed p. 133.
+
+**(b) CORRECTS — one substantive error and two attributions.**
+- **§III: "the monarchy established no long-term debt until 1522, two generations
+  later and by a municipal route, and **before 1500 no territorial state in Europe
+  had a funded debt at all** (Stasavage 2011: ch. 2)" is WRONG by Stasavage's own
+  table.** Table 2.1, printed p. 31, dates **Castile to 1489** — eleven years before
+  1500. His own text is careful in the same way (printed p. 10): "among larger
+  territorial states, Castile did not begin to issue long-term debt until the very
+  end of the fifteenth century, and the French monarchy did not establish a
+  long-term debt until 1522." **Chapter 10 states the same fact correctly — "no
+  territorial state in Europe had created a long-term funded debt before Castile in
+  1489" — so the Coda has over-reached a date the book elsewhere gets right.
+  PROPOSED: the clause becomes "and before Castile in 1489 no territorial state in
+  Europe had a funded debt at all", which costs the sentence nothing and makes it
+  true. The tertiary carrier is none: this is the book's own
+  over-generalisation.**
+- **§V: the "weakest of the Habsburg kings" is I.A.A. Thompson's (1982)**, reported
+  by Stasavage at printed p. 148. The draft attributes it to Stasavage. **Name the
+  carrier — the same class of error as the Anderson/Strayer & Munro attribution
+  corrected on 16 September.**
+- **§V: the Crouch citations are to the Fabian pamphlet and can now be re-pinned to
+  the book** — the liberal-society distinction from "Crouch 2000, PDF pp. 5–6" to
+  printed p. 16; the defining sentence to printed p. 6.
+
+**(c) ADDS — proposals only, no draft text.**
+- **§V: the Cortes never had spending control to lose, which makes the portrait
+  sharper.** Stasavage printed p. 148 — "There is less evidence that the Cortes ever
+  succeeded in exerting control over spending despite efforts to the contrary." **On
+  his own variable — an assembly that can monitor and modify expenditures — the
+  Castilian Cortes never qualified. The forms of control were there from the start
+  without the one that mattered, which is a better ornamental case than a decline
+  narrative. And the cities, not the crown, triggered the end (Thompson via
+  Stasavage, p. 148).**
+- **§V: Crouch's calibration, printed p. 21**, which should travel with the
+  quotation §V borrows: "**One cannot call this kind of politics non- or
+  anti-democratic**, because so much of it results from politicians' anxieties about
+  their relations with citizens. At the same time it is difficult to dignify it as
+  democracy itself…". **That first sentence is the calibration spine §8(g)(2)
+  demands, in the predecessor's own voice.**
+- **§V: Crouch's evidence that the condition is not partisan, printed p. 110** —
+  the policy-making machinery, "**even of left-of-centre parties**", having "become
+  endogenous to the problem of the power of the corporate elite". **§8(g)(2)
+  requires "ornamental" not to be a synonym for a government one dislikes; this is
+  the predecessor saying so.**
+
+**(d) CONTRADICTS.** Nothing in the spine. **Nil finding.** The one item worth
+recording is a disagreement between two authorities the Coda cites side by side and
+is entered at ch04 rather than here, because that is where both are quoted:
+Stasavage on Venice borrowing cheaply into the eighteenth century against Mueller's
+three centuries of arrears on the same fund.
+
+---
+
+STATUS: PENDING HUMAN REVIEW (December intake, 2026-12-30); earlier entries as
+recorded above.

@@ -274,3 +274,54 @@ corpus/retrieved/source-library/text-2026-09-14/ unless stated.*
    pages.
 4. **Stasavage, *States of Credit*** — the EPUB's ch. 2 and ch. 7–8 pins
    need re-pinning to printed pages before press.
+
+---
+
+## Intake of 30 December 2026 — new entries (see research/assessments-2026-12-30/)
+
+- **Stasavage 2011 — *States of Credit* (Princeton, 2011), THE PAGINATED COPY.**
+  **Printed = PDF − 15.** **T2.** **The copy of record from this date; the EPUB is
+  superseded for citation.** USED FOR §§III and V:
+  - **The Cortes portrait, printed pp. 147–48** — the *millones* first voted 1590,
+    the cities retaining "the sole authority to administer the tax as they saw fit",
+    the *comisión de millones* of four *procuradores* with "substantial powers in
+    terms of auditing"; "despite establishing a significant degree of formal control
+    over royal finances, in practice after the first few decades of the seventeenth
+    century it grew noticeably more pliant in the face of royal demands"; and "after
+    1665 the monarchy did away with the institution entirely". **With the
+    qualification that strengthens the portrait: "There is less evidence that the
+    Cortes ever succeeded in exerting control over spending despite efforts to the
+    contrary" — on Stasavage's own variable the Castilian Cortes never qualified,
+    so the forms of control were there from the start without the one that
+    mattered.**
+  - **ATTRIBUTION: the "weakest of the Habsburg kings" is I.A.A. Thompson's
+    (1982)**, reported by Stasavage at printed p. 148 — "as argued by I.A.A.
+    Thompson (1982)… the final demise of the Cortes, Thompson argues, was instead
+    triggered by the cities of Castile, which grew increasingly dissatisfied with the
+    functioning of the institution". **The carrier must be named.**
+  - **The generalisation, printed p. 160**, and the mechanism beneath it — see
+    ch12/sources.md and appendix-c.
+  - **The funded-debt dates, printed p. 31 (Table 2.1)** — autonomous cities from
+    Arras 1241; territorial states **Castile (1489–1598)**, France (1522–1793). **See
+    the correction at memo Revisions.**
+  - **The three-state control right, printed p. 59.**
+
+- **Crouch 2004 — *Post-Democracy* (Polity, 2004), THE COMPLETE TEXT.** **Printed
+  = PDF − 13.** **T3.** **Supersedes for citation the Fabian Society web PDF of
+  the *Coping with Post-Democracy* typescript, which the drafts cite as "Crouch
+  2000, PDF p. N".** USED FOR §V: **printed p. 16** — "Vitality of this kind is
+  evidence of a strong liberal society; but this is not the same as a strong
+  democracy. **Since we have become so accustomed to the joint idea of liberal
+  democracy we tend today not to see that there are two separate elements at
+  work.**" **The §V citation "Crouch 2000, PDF pp. 5–6" is re-pinned to printed
+  p. 16**; the defining sentence, where §V carries it, is at printed p. 6; and
+  "they had voted for it" is at printed p. 33.
+
+### Flags and pins this intake touches (marked here; NOT edited in draft.md)
+
+- **§III, "before 1500 no territorial state in Europe had a funded debt at all" —
+  MISMATCH, and it is the one substantive factual error the Stasavage re-pin
+  found.** See memo Revisions.
+- **§V's Crouch citations — re-pinnable from the pamphlet to the book throughout.**
+- **§V's Cortes portrait — all quotations VERIFIED**, with the Thompson carrier to
+  be named.
