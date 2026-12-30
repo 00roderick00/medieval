@@ -2301,3 +2301,83 @@ Two further assessments committed: **LaMarche-t4.md** and **Oman-II.md**. Twelve
 Items reaching a ruling or CLAUDE.md §1–2 in this run, all stopped: Henneman 1999 p. 118 (1440 collection) v. **Decision 12**; Ágoston p. 59 (walls as the scope condition) v. **CLAUDE.md §2**; Rollo-Koster pp. 154–159 (Avignon's fisc) v. **CLAUDE.md §2** third term and the Introduction's "no fisc". Bonney's periodisation reaches **§1 claim 2** as Parker's did (consecutive windows). None DEFEND-tier.
 
 STEP 2 next, in the instruction's order: ch10, ch11, ch06, ch02, ch04, ch01, ch07, intro, coda, appendix-a.
+
+### Rows CLOSED by intake D (the STEP 0 flips confirmed after reading)
+
+*Recorded here, as runs A–C recorded theirs; the dossier table above keeps its
+acquisition-route cells as the historical statement.* **Bonney (ed.)** (row 106 Bonney
+limb — OUP 1999, printed = PDF − 11; **the row's "comparative revenues c. 1450–1500" purpose
+answered in six currencies with Blockmans's silver equivalents the only common measure**;
+*Economic Systems* and Ormrod et al. stay OPEN); **Ágoston 2005** (row 162 Ágoston limb —
+CUP 2005, image-only, **OCR'd in full this run**, printed = PDF − 20 on the OCR'd copy;
+İnalcık's book and Murphey OPEN); **Curry & Hughes** (the NEW ROW of STEP 0 — Boydell 1994,
+page-per-file EPUB, 1994 pagination; **the Introduction's Curry concession is NOT in it**:
+Curry 2010: 187–88, verified in repo, is the pin); **Burne** (row 204 Burne limb — **the 2014
+Frontline edition's pagination, T3**, dates only; Nicolle and Barker-at-scholarly-level OPEN);
+**Febvre & Martin** (row 163 F&M limb — NLB 1976, trans. Gerard, **printed = PDF + 1**; the
+ch11 §V totals GAP CLOSABLE on this half; Eisenstein English edition OPEN); **Rollo-Koster**
+(row 54 — **Rowman & Littlefield 2015, not Brill**; printed = PDF − 16; ch02 item 3's question
+answered: polemic; **the row's unstated finding — Avignon had a fisc — reaches CLAUDE.md §2
+and is stopped at ch02 Objection 7**); **Lubkin** (row 76 — California 1994; **offset −25
+before the plates, −41 after**; T2 light; **accession 22 March 1450 against the draft's 25th,
+(b), RE-CHECK AT PRESS; Ianziti/Ilardi named as the sequence's T2, OPEN**); **Wickham** (row
+51 Wickham limb — Princeton 2015, printed = PDF − 12; **does NOT close the ch01 Interregnum
+GAP — scope ends c. 1150; Jones limb OPEN**); **Brady, Oberman & Tracy** (row 78 — **vol. 1
+only** (Brill 1994), printed = PDF − 26; **no Blickle chapter**; vol. 2 OPEN, not critical-
+path); **Guéhenno** (row 193 — Minnesota 1995, printed = PDF − 15; **T3; not engaged; one
+Appendix A sentence**); **Oman vol. II** (the run-A row — Methuen 1924, IA scan; **STEP 0's
+offset −26 WRONG; anchors p. 226 = PDF 268, p. 265 = 309, p. 384 = 432, p. 400 = 448, p. 432 =
+482**; **Bean's two pins and Howard's VERIFIED; the ch06/ch10 §VII RE-SOURCE OR CUT closes**;
+both volumes now in repo); **la Marche t. IV** (the run-B NEW ROW, la Marche limb — SHF 1888,
+arabic printed = PDF − 172, roman = PDF − 12; **T1; the *Estat de la maison*; DeVries's "300
+carts" is a misreading of iv. 90 — RE-SOURCE, not cut**; **tomes I–III OPEN** for Montlhéry,
+Conflans, Neuss and Nancy; Vaughan OPEN).
+
+### Still OPEN on the critical path after all four runs of 30 December
+
+*Run C's list re-stated with intake D's consequences. **Intake D is the first run of the day
+to move the top of the critical path: items 2 (Oman vol. II) and the la Marche half of item 4
+are CLOSED.** It closed eleven further rows or limbs and opened two wants of its own.*
+
+1. **Henneman, vol. ii** — OPEN, PROMOTED (run A); **its load is lightened**: Henneman 1999
+   (Bonney ch. 3) supplies the 1360s–1418 arc and the 1439–60 figures at T2 in the author's
+   own summary (pp. 112–120). Still wanted for the Charles V detail behind ch10 §III.
+2. **Oman, vol. II — CLOSED (D).** Both volumes in repo; the §VII flag closes.
+3. **Davis, *Paston Letters and Papers*, Parts I–II** — OPEN, sharpened (run A); unchanged.
+4. **Vaughan, *Philip the Good*** — OPEN; **la Marche t. IV CLOSED (D)**; **la Marche tt. I–III
+   OPEN** (the narrative: Montlhéry, Conflans, Neuss, Nancy; the Neuss "thicker than rain"
+   watchlist item). The *Estat de la maison* is in.
+5. **Chastellain, tome III** — OPEN; unchanged.
+6. **Watts, *Henry VI*, WHOLE** — OPEN and PROMOTED (run B); unchanged.
+7. **Griffiths; Wolffe** — OPEN; unchanged.
+8. **Hoyle; Grummitt 1999 at the page** — OPEN; unchanged.
+9. **Zmora 2011; Algazi** — OPEN; unchanged.
+10. **Tierney 1998 (foreword); a Constance narrative study** — OPEN, LOW; unchanged
+    (Rollo-Koster ch. 7 on the Schism was not read this intake and may serve).
+11. **Aksan 2002** — OPEN, LOW; unchanged.
+12. **Bratton 2026** — OPEN; unchanged.
+13. **McFarlane 1945** — OPEN; unchanged.
+14. **Mallett & Hale, TEXT** — OPEN, PARTIAL; unchanged (the Handbook's Mallett chapter is
+    synthesis, not the monograph).
+15. **Favier, *Louis XI*** — OPEN; unchanged.
+16. **The three RE-SOURCE OR CUT carriers of run C** (ch07 §IV figures; ch04 Castagnaro;
+    ch08 Johnson) — unchanged; **joined by run D's one: ch04 §III's "25 March 1450"**, which
+    has no carrier against Lubkin's 22 March — **Ianziti, *Humanistic Historiography under the
+    Sforzas*, or Ilardi's dispatches** named as the T2 to adjudicate (NEW WANT, LOW).
+17. **Jones, *The Italian City-State*** — OPEN; **Wickham does not substitute** (scope ends
+    c. 1150); the ch01 §II Interregnum GAP's sole carrier.
+18. **Eisenstein 1979, the English edition** — OPEN; the ch11 §V GAP's other half.
+19. **İnalcık's book; Murphey** — OPEN; Ágoston 2005 carries the Ottoman sequence alone.
+20. **Handbook vol. 2 (1995)** — OPEN, not critical-path (Blickle's "Communal Reformation"
+    chapter; the religious volume).
+21. **Samaran II; Blockmans 1998; Harvey 1991; Chambers & Pullan; Wolfe; Kantorowicz; Strayer
+    & Munro p. 115; the 1439 ordonnance text; the Public Weal witness; the Veritas 2020 Scott
+    repagination** — ALL OPEN AND UNCHANGED by intake D. **Blockmans 1999 (Bonney ch. 10) is
+    in** and carries the Burgundian revenue figures at pp. 295–296; Blockmans 1998 stays
+    wanted for the narrative.
+
+**Rulings awaited from intake D, none DEFEND-tier**: Decision 12's 1451 against Henneman
+1999's 1440 (ch10 Objection 15); CLAUDE.md §1 claim 2's window against the Bonney–Ormrod
+periodisation (ch10 Objection 15); CLAUDE.md §2's first term and its scope condition
+(Ágoston p. 59; ch11 Objection 7); CLAUDE.md §2's third term "at campaign tempo" (Rollo-
+Koster; ch02 Objection 7; row (uuuuuu)). Rows (pppppp)–(zzzzzz) on the rulings sheet.
