@@ -2818,3 +2818,100 @@ is promoted on the retrieval critical path.
 
 STATUS: PENDING HUMAN REVIEW (December intake, 2026-12-30); earlier entries as
 recorded above.
+
+---
+
+### (2026-12-30 — Parker, *The Military Revolution* (2nd edn, 1996); Vale, *War and Chivalry*; Allmand, *The Hundred Years War* (2001 revised edn); all read in full; intake B. PENDING HUMAN REVIEW.)
+
+Assessments in research/assessments-2026-12-30-b/; pins and editions in sources.md
+under "Intake B of 30 December 2026". Nothing in draft.md is touched. **Parker is the
+intake's main event for this chapter, and the finding is that the standing objection the
+Introduction defers to Chapters 6 and 10 is, on his own text, answerable.**
+
+**(a) CONFIRMS.**
+- **Spine §2's sentence, with a contemporary witness at T2.** Parker p. 164: "for a
+  century after 1430, whenever good siege artillery bombarded vertical walls, the outcome
+  was predictable", with Bernaldez — "Great towns, which once would have held out a year
+  against all foes but hunger, now fell within a month" — and Guicciardini (pp. 159–60),
+  "in a matter of days and hours rather than months". **The chief authority for the rival
+  chronology dates a century of artillery supremacy 1430–1530, which contains the book's
+  whole window, and narrates this chapter's campaign in three sentences (p. 8: "In the
+  1440s and 50s, the English-held towns in Normandy and Aquitaine were reduced by mobile
+  artillery").**
+- **§§V–VI's dated sequence, item by item** — Allmand p. 36 (eight MATCH); Vale p. 140
+  n. 58 and the table at p. 180 (Castillon 17 July, the town 20 July, Formigny 15 April).
+- **§VI's "the guns did not break the line"** — Vale p. 140: no field artillery in
+  1449–53, "no part for it to play in a war of attrition conducted almost entirely by
+  means of siege"; and the Castillon guns "placed in an earthwork camp" (p. 141).
+- **The organised-system thesis (spine §8(h)(aa)) from the textbook** — Allmand p. 58: the
+  battles "only finished off in dramatic fashion processes which were all but complete";
+  the places opened their gates "to the side which not only controlled more firepower but
+  claimed with greater vigour to represent legitimate and effective rule".
+- **Curry's "preparations not bombardment"** — Vale p. 140, Bergerac 1451, with the legal
+  reason (the guns that could not be carried out fell to the besieger).
+
+**(b) CORRECTS.**
+- **critiques.md Revisions 8's parenthesis — "(Parker: fortresses at 40 per cent of
+  Louis XIV's army, p. 353)" — is wrong three times.** The figure is Vauban's; it is
+  reported by John A. Lynn at Rogers (ed.) printed p. 185; Lynn's essay argues against
+  Parker; and Parker's book has no p. 353. **Marked RE-SOURCE OR CUT. Proposed
+  replacement: Parker's own p. 43, Vauban's "ten fewer fortresses meant 30,000 more men
+  for the king's field army", which makes the same point and is his.**
+- **§VI's "chivalry, which had been dying of other causes for a century".** Vale's book
+  exists to deny it: the battle "enabled noble leaders to apply the conventions of later
+  medieval war to the full" from Caravaggio (1448) to Pavia (1525) (p. 171); chivalry's
+  late flowering runs "from c. 1450 to c. 1530" and decays only "After 1534" (p. 174).
+  **Proposed: keep the point (valour alone no longer decided), drop the obituary clause,
+  cite Vale for the survival.** A register change; no ruling reached.
+- **One clarification owed, not an error.** Parker p. 156's "Over a century elapsed before
+  the European states had expanded their administrative apparatus sufficiently" describes
+  the capacity to sustain armies of 150,000 across four theatres; the book's claim is the
+  capacity to pay a siege train and twenty companies at campaign tempo by 1446–51. **The
+  chapter should say which capacity it means; spine §8(i) Decision 14's gloss —
+  "collecting capacity, not Weberian rationalisation" — reconciles them.**
+
+**(c) ADDS — proposals only, no draft text.**
+- **The standing objection answered, not deferred (for ch00-intro §IV, and for §VII
+  here).** Four pins: Parker disclaims the state-formation explanandum (p. 4); his facet
+  one IS fifteenth-century artillery, the trace italienne its "direct response" (pp. 24,
+  159); he concedes "many of the critical developments took place in the later Middle
+  Ages" and calls Rogers's model "elegant and convincing" (p. 158); he dates artillery
+  supremacy 1430–1530 (p. 164). **The two windows are consecutive, not rival.**
+- **Siena (Parker p. 12) beside Hall's p. 164 in §VII's reversal answer**: "the Republic
+  of Siena had lost its independence… largely because its leaders embarked upon a
+  programme of fortification that they could not afford… The military revolution had led
+  directly to extinction." The ratchet from the defensive face, with a casualty and a
+  date. **And Metz 1552 (p. 165) as the counter-case at its strongest — an artillery
+  fortress improvised out of earth and wool in four months — which §VII is better for
+  stating.**
+- **Lalaing (Allmand p. 66)**: Burgundy's "bon chevalier" killed by a gun at the siege of
+  Poeke in Talbot's month. **One sentence for §VI; it generalises Talbot across the
+  Channel and the Burgundian frontier at once.**
+- **The French-side pin for the Talbot paragraph (Vale p. 141)**: the entrenched artillery
+  park "had become normal practice by the 1440s" — Dax 1442, Mauléon and Guissen 1449.
+  **It makes the Introduction's conjecture a reasonable one without evidencing it, and
+  §8(e)(4)'s ruling stands exactly.**
+- **Giribault's horseless gun-carriage (Vale p. 140)** — technical improvement inside the
+  campaign §§II–III narrate; **de Bueil's codification of the camp (p. 142)** — the
+  method understood by a participant within a generation; **Camoys's "marvellous
+  artillery" (p. 140)** — an English witness at the moment.
+- **Orrery's foxes (Parker p. 16)** — "twenty sieges for one battell" — for the chapter's
+  time-value-of-fortification argument.
+- **Allmand's legitimacy pairing (p. 58)** — the chapter is about firepower and the fisc;
+  the standard textbook pairs the firepower with the stronger claim to "legitimate and
+  effective rule", which is spine §8(e)(6) from the winning side.
+
+**(d) CONTRADICTS.** Nothing that survives inspection. **Parker's objection — the
+decisive capital-intensification at 1500–1700, not 1440–1500 — is entered at
+critiques.md Objection 10 at full strength and answered from his own text. No spine
+ruling reached. Nil finding on rulings for all three works.**
+
+**(e) Procedural.** Parker, Vale, Allmand rows CLOSED; editions recorded. Five flags
+marked in sources.md: one RE-SOURCE OR CUT (the Lynn/Vauban misattribution), one
+REGISTER CORRECTION PROPOSED, one UNCHANGED by ruling, one STRENGTHENED, one
+clarification owed.
+
+---
+
+STATUS: PENDING HUMAN REVIEW (intake B, 2026-12-30); earlier entries as recorded
+above.

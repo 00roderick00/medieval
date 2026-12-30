@@ -1548,3 +1548,159 @@ the page above, and has not been hardened.
   visible.**
 - **RETRIEVAL: Oman vol. II is PROMOTED on the critical path** — three PENDING
   VERIFICATION items in two chapters depend on it.
+
+## Intake B of 30 December 2026 — new entries (see research/assessments-2026-12-30-b/)
+
+- **Parker 1996 — Geoffrey Parker, *The Military Revolution: Military Innovation and
+  the Rise of the West, 1500–1800*, SECOND EDITION with the Afterword (Cambridge,
+  1996).** `corpus/retrieved/Parker - The Military Revolution (1988).pdf` — **the
+  filename's year is the first edition's; the title page reads "SECOND EDITION",
+  copyright "1988, 1996", and the Afterword "In defence of *The military revolution*"
+  (pp. 155–76) is present.** Image-only; OCR'd 2026-12-30; **printed = PDFPAGE − 22.**
+  **T2.** Read: Introduction, ch. 1, ch. 2 (fiscal material), Afterword in full.
+  - **The window and its witness, printed p. 164 — THE PIN FOR SPINE §2**: "for a
+    century after 1430, whenever good siege artillery bombarded vertical walls, the
+    outcome was predictable. The verdict of Andreas Bernaldez on the conquest of
+    Granada in the 1480s — '**Great towns, which once would have held out a year against
+    all foes but hunger, now fell within a month**' — was echoed by Niccolo Machiavelli
+    concerning the French invasion of Italy in the 1490s: 'No wall exists, however
+    thick, that artillery cannot destroy in a few days.' By 1530, however, this ceased
+    to be true." With Guicciardini, pp. 159–60: "cities were reduced with great speed,
+    in a matter of days and hours rather than months."
+  - **The book's campaign in Parker's words, printed p. 8**: "In the 1440s and 50s, the
+    English-held towns in Normandy and Aquitaine were reduced by mobile artillery… It
+    seemed as if the age of 'vertical defence' was now over."
+  - **Facet one, printed p. 24**: "First, the improvements in artillery in the fifteenth
+    century, both qualitative and quantitative, eventually transformed fortress design";
+    and p. 159, the artillery fortress "in direct response to" gunpowder's arbitration of
+    sieges. **The trace italienne is the response to what this chapter explains; the two
+    windows are consecutive, not rival.**
+  - **The disclaimer, printed p. 4**: "this book is not, and is not intended to be, a
+    general history of the art of war… Those who seek a discussion here of… the
+    reciprocal relations between a state and the military system it supported, will be
+    disappointed." **Parker disclaims this book's explanandum.**
+  - **The concession, printed p. 158**: "Others believe that many of the critical
+    developments took place in the later Middle Ages"; Rogers's punctuated-equilibrium
+    model "elegant and convincing".
+  - **Siena, printed p. 12 — the ratchet from the defensive face**: "the Republic of
+    Siena had lost its independence forty years earlier largely because its leaders
+    embarked upon a programme of fortification that they could not afford… **The
+    military revolution had led directly to extinction.**" One Roman bastion, 44,000
+    ducats; Palmanova cut from twelve bastions to nine (p. 12).
+  - **Metz 1552, printed p. 165 — the counter-case at its strongest**: 5,800 men
+    working "day and night", walls backed "with ramparts constructed of earth and bales
+    of wool. Metz had become an artillery fortress by September", and held three months
+    against 55,000. **Sometimes the bastion was earth and wool and four months, not a
+    twenty-year capital project; §VII should carry this.**
+  - **"No short-cut to capture", printed p. 16**, with Orrery: "we make war more like
+    foxes, than like lyons; and you will have twenty sieges for one battell."
+  - **Vauban's trade-off, printed p. 43**: "ten fewer fortresses meant 30,000 more men for
+    the king's field army"; the *pré carré* and "the destruction or studied neglect of 600
+    or so other walled cities and fortresses in the interior of the kingdom — including
+    Paris". **This is Parker's own figure for the thought critiques.md Revisions 8
+    misattributes to him; see the flags below.**
+  - **Timing, printed p. 43**: "the timing of the transformation was far slower, and the
+    impact less total, than was once thought"; and p. 156, "Over a century elapsed before
+    the European states had expanded their administrative apparatus sufficiently" — **a
+    claim about sustaining 150,000 men in four theatres, not about paying a siege train
+    and twenty companies; the chapter must say which capacity it means (spine §8(i)
+    Decision 14's gloss does the reconciling).**
+
+- **Vale 1981 — Malcolm Vale, *War and Chivalry: Warfare and Aristocratic Culture in
+  England, France and Burgundy at the End of the Middle Ages* (Georgia, 1981).**
+  `corpus/retrieved/Vale - War and Chivalry (1981).pdf`; **printed = PDF − 14**; the
+  plate section's OCR is unusable — no caption may be quoted. **T2.** Read in full.
+  - **Castillon, printed p. 141 — THE FRENCH-SIDE PIN for §VI**: "the heavy and light
+    guns of the French demonstrated the murderous effects of enfilading on infantry
+    advancing in close order, no field guns were used. Siege guns and culverins were
+    placed in an earthwork camp dug by the French pioneers. Talbot's dismounted
+    men-at-arms and foot, who were attempting to storm the camp, were mown down by the
+    hail of gunfire. **There is no need, as some have done, to look for deep-seated
+    strategic principles behind this 'curiously defensive step'. It had become normal
+    practice by the 1440s** for besiegers to construct a field fortification or
+    entrenched park for their artillery out of the range of the defenders' guns… The
+    principle had been put to the test at Dax in 1442, at Mauléon and Guissen in 1449."
+    **On Talbot's intent Vale says nothing; the Introduction's conjecture (spine
+    §8(e)(4)) stays conjecture — the camp was a known form, which makes the charge a
+    charge at a known form.** p. 76: Talbot "cut down at Castillon in July 1453 armed
+    only in a brigandine", offered as a habit of comfort and mobility, not strategy.
+  - **The siege ledger, printed pp. 138, 140–41**: Dax "in three weeks", St Sever "in
+    less than a month"; "At Bourg, in June 1451, the town surrendered in under six days,
+    after the heavy artillery of the French had been brought up, without firing a shot";
+    Cherbourg's shore batteries "covered with greased skins at high tide", three bombards
+    and a cannon fractured, "the town surrendered by agreement". **And the reputational
+    tactic with its legal reason, p. 140**: "it was often in the best interests of the
+    besiegers to withhold their siege artillery and press for an agreement to surrender,
+    as the French did at Bergerac in June 1451… under the laws of war, the sum total of
+    all heavy artillery which could not be carried out… by the defeated garrison" fell to
+    them. **Curry's "preparations not bombardment" mechanism has a second authority.**
+  - **Dates confirmed**: Castillon 17 July 1453 (p. 141); the town "capitulated on 20
+    July" (p. 140 n. 58) — **§VI's "20 July" MATCHES**; table p. 180: Formigny 15 Apr.
+    1450, Cherbourg 12 Aug. 1450, Castillon 17 July, Bordeaux 20 Oct. 1453.
+  - **Camoys to the Three Estates of the Bordelais, July 1453**: Charles VII's
+    "marvellous artillery" (p. 140).
+  - **No field artillery 1449–53, p. 140**: "There was no part for it to play in a war of
+    attrition conducted almost entirely by means of siege" — **§VI's "the guns did not
+    break the line" is Vale's position.**
+  - **Giribault's horseless gun-carriage, August 1449–February 1450 (p. 140)**; **de
+    Bueil's doctrine of the entrenched camp (p. 142)**; "The gun, like the standing army,
+    had come to stay" (p. 142); the 1450–1530 window, "to some extent an aberration"
+    (p. 174), and "From Caravaggio (1448) and Castillon (1453) to Marignano (1515) and
+    Pavia (1525), the fight in the open field enabled noble leaders to… exploit their
+    cavalry forces on an unprecedented scale" (p. 171). **Vale's window is Parker's,
+    from the other side: the siege decided by guns and the battle flourishing in the
+    same century.**
+  - **REGISTER NOTE for §VI**: Vale's whole book disputes that chivalry was "dying" in
+    1453 (pp. 171, 174). The chapter's point — valour alone no longer decided — stands;
+    the obituary clause does not.
+
+- **Allmand 2001 — Christopher Allmand, *The Hundred Years War: England and France at
+  war c. 1300–c. 1450*, REVISED EDITION (Cambridge Medieval Textbooks, 2001).**
+  `corpus/retrieved/Allmand - The Hundred Years War (1988).pdf` — **the copyright page
+  lists reprints to 1999 and "Revised edition 2001"; the filename's year is the
+  copyright year. Cite as the 2001 revised edition.** **Printed = PDF − 16.** **T2/T3
+  boundary — a Cambridge Medieval Textbook; for chronology and the standard view, never
+  sole support for a contested claim.** Read in full.
+  - **§§V–VI's dated sequence verified, printed p. 36 — eight items, eight MATCH**: "a
+    campaign of less than a year"; Formigny "in early April" (loose — the drafts' 15
+    April stands, Vale's table confirming); "Only Calais remained to them"; Bordeaux's
+    pro-English party "regained for them control of the city"; "at Castillon, on 17 July…
+    John Talbot, earl of Shrewsbury… was killed by the murderous fire of French cannon.
+    Although men of the day may not have known it, the Hundred Years War was effectively
+    over."
+  - **The organised-system thesis from the textbook, printed p. 58**: on the campaign of
+    1449–50, "carefully and confidently organised by the king, and carried out by a
+    much-reformed army, **the majority of fortified places did not resist, preferring to
+    open their gates to the side which not only controlled more firepower but claimed
+    with greater vigour to represent legitimate and effective rule**… the battles of
+    Formigny (1450) and Castillon (1453) only finished off in dramatic fashion processes
+    which were all but complete when the opposing armies met." **The chapter's position;
+    and Allmand pairs firepower with legitimacy, which spine §8(e)(6) states from the
+    losing side.**
+  - **Artillery's progress conceded with its dead, printed p. 66**: Salisbury "slayne at
+    the sege of Orliaunce with a Gonne" (the Brut); Talbot; and **Jacques de Lalaing,
+    "le bon chevalier", killed "in the very same month at the siege of Poeke, near
+    Ghent"** — "It is undeniable that artillery was making progress." **A name §VI could
+    use beside Talbot and does not have; Vale is the authority for who Lalaing was.**
+  - **Use-note**: Allmand's "composition" (pp. 94, 96) means the make-up of a retinue, not
+    a negotiated surrender; he is not a carrier for §I's use of the term.
+
+### Flags this intake touches (marked here; NOT edited in draft.md)
+
+- **critiques.md Revisions 8, "(Parker: fortresses at 40 per cent of Louis XIV's army,
+  p. 353)" — MISATTRIBUTED THREE TIMES OVER; RE-SOURCE OR CUT.** The figure is Vauban's,
+  reported by **John A. Lynn, "The *trace italienne* and the Growth of Armies: The French
+  Case", in Rogers (ed.), printed p. 185** ("no less than 40 percent of the total army was
+  needed to occupy garrisons, according to Vauban"), in an essay that argues AGAINST
+  Parker (p. 183: the French army's growth "did not result from the intricacies of the
+  *trace italienne*"); and *The Military Revolution* has 288 pages, no p. 353. **Replace
+  with Parker's own p. 43 (Vauban's "ten fewer fortresses meant 30,000 more men"), or
+  cite Lynn at Rogers p. 185 with its direction of argument stated.**
+- **§VI, "chivalry, which had been dying of other causes for a century" — REGISTER
+  CORRECTION PROPOSED** (Vale pp. 171, 174); see memo Revisions.
+- **§VI, the Introduction's Talbot conjecture — UNCHANGED, as §8(e)(4) rules**; Vale
+  p. 141 is the French-side pin.
+- **§VII, the reversal-within-eighty-years limb — STRENGTHENED**: Siena (Parker p. 12)
+  joins Hall's p. 164; Metz (Parker p. 165) is the counter-case to state.
+- **RETRIEVAL: Parker, Vale, Allmand rows CLOSED**, with editions recorded (2nd edn
+  1996; Georgia 1981; 2001 revised).

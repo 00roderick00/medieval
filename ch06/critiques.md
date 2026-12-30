@@ -994,3 +994,84 @@ Priorities to stress-test on the draft:
       says that too.
     - **Reach.** None. The claim at issue is §VI's, not the spine's;
       spine §8(e)(5)'s Gascony ruling is untouched.
+
+## Objection 10 — Parker's objection: the decisive capital-intensification is the *trace italienne* and the standing army, 1500–1700, not the guns of 1440–1500 (**intake B, 30 December 2026**)
+
+- **Steelman (at full strength, in his words).** The fiscal-military-state literature
+  locates the step-change in the sixteenth and seventeenth centuries. Parker's closing
+  sentence: the Western nations created "the first global hegemony in History" thanks to
+  "their military superiority, **founded upon the military revolution of the sixteenth
+  and seventeenth centuries**" (Parker 1996: 154). The artillery supremacy of the
+  mid-fifteenth century was a transient phase closed within two generations by a
+  defensive counter-technology (p. 156: the trace italienne "around 1520"); what built
+  the fiscal-military state — tenfold army growth, the broadside warship, permanent
+  administration — belongs to 1520–1660, and "Over a century elapsed before the European
+  states had expanded their administrative apparatus sufficiently to cope with all the
+  logistical and financial consequences of the military revolution" (p. 156). **A book
+  that puts the hinge at 1440–1500 has mistaken the prologue for the event.**
+- **The chapter's answer (my grade: GOOD — and better than the Introduction's deferral,
+  which can now become an answer).** Four limbs, all from Parker's own text. (i) *He
+  disclaims the book's explanandum*: "Those who seek a discussion here of… the reciprocal
+  relations between a state and the military system it supported, will be disappointed"
+  (p. 4). His object is European power overseas; the book's is the fisc. (ii) *His facet
+  one IS the fifteenth-century change*: "First, the improvements in artillery in the
+  fifteenth century, both qualitative and quantitative, eventually transformed fortress
+  design" (p. 24); the artillery fortress came "in direct response to" gunpowder's
+  arbitration of sieges (p. 159). **The trace italienne is the response to the thing this
+  chapter explains; the windows are consecutive, not rival.** (iii) *He dates the book's
+  window and gives it a witness*: "for a century after 1430, whenever good siege artillery
+  bombarded vertical walls, the outcome was predictable" — Bernaldez's towns that "now fell
+  within a month" (p. 164). (iv) *He concedes the framework*: "Others believe that many of
+  the critical developments took place in the later Middle Ages"; Rogers's
+  punctuated-equilibrium model is "elegant and convincing" (p. 158) — and Rogers dates the
+  artillery revolution to the 1420s–30s. **What remains is real but narrow: Parker's
+  administrative claim (p. 156) is about sustaining 150,000 men in four theatres; the
+  book's is about paying a siege train and twenty companies at campaign tempo. The chapter
+  must name which capacity it means (spine §8(i) Decision 14's gloss), and then the
+  objection is answered rather than deferred.**
+- **And the ratchet survives his own example.** "The Republic of Siena had lost its
+  independence… largely because its leaders embarked upon a programme of fortification
+  that they could not afford… The military revolution had led directly to extinction"
+  (p. 12). The defensive counter-technology restored the defence only to those who could
+  pay for it — the fiscal threshold migrated to the defender (Hall's point, Revisions 7,
+  now with Parker's casualty). **Qualified honestly: Mantua, Montferrat, Lucca and Geneva
+  "could concentrate on a single 'impregnable' superfortress" (p. 166) — Arnold's limb,
+  Revisions 8, stands — and Metz became an artillery fortress "by September" 1552 out of
+  earth and bales of wool (p. 165), so the bastion was not always a capital project.**
+- **Reach.** None. Spine §8(a)'s ratchet is untouched; the register change is the
+  Introduction's, which may stop deferring. Cross-referenced to ch00-intro §IV and to
+  ch10/critiques.md Objection 7 (the global historians), where Parker's p. 159 on Tilly
+  — "too simplistic" — is also of use.
+
+## Revisions (2026-12-30 — intake B, PENDING HUMAN REVIEW)
+
+11. **Revisions 8's parenthesis — "(Parker: fortresses at 40 per cent of Louis XIV's
+    army, p. 353)" — is MISATTRIBUTED and is marked RE-SOURCE OR CUT.** With Parker in
+    repo the error is discoverable: the figure is Vauban's, reported by **John A. Lynn,
+    "The *trace italienne* and the Growth of Armies: The French Case", in Rogers (ed.),
+    printed p. 185** — "no less than 40 percent of the total army was needed to occupy
+    garrisons, according to Vauban" — in an essay that argues AGAINST Parker ("the
+    increasing wartime strength of the French army during the *grand siècle* did not
+    result from the intricacies of the *trace italienne*", p. 183); and *The Military
+    Revolution* has 288 pages. **The figure was deployed to support a Parker-ish point
+    when its author uses it to refute Parker.** Proposed replacement: Parker's own
+    p. 43 — Vauban's "ten fewer fortresses meant 30,000 more men for the king's field
+    army" — or Lynn at Rogers p. 185 with its direction stated. The answer's substance
+    (the fortress restored small states, not castle-holding magnates; costs and
+    garrisons rose) is unaffected and gains Siena (Parker p. 12).
+12. **Objection 2 ("they surrendered; the guns did not batter them down") — a second
+    authority for the chapter's mechanism.** Vale p. 140: besiegers withheld their
+    artillery "and press[ed] for an agreement to surrender, as the French did at
+    Bergerac in June 1451", because under the laws of war the heavy artillery that could
+    not be carried out fell to them; Bourg surrendered in under six days "without firing
+    a shot" (p. 138). The reputational mechanism, with its legal reason.
+13. **Objection 3 (Formigny) and the Talbot paragraph — the French-side pin.** Vale
+    p. 141: the entrenched artillery camp "had become normal practice by the 1440s"; "no
+    field guns were used"; "There is no need… to look for deep-seated strategic
+    principles behind this 'curiously defensive step'." The Introduction's conjecture
+    about Talbot's intent gains no evidence either way and stays conjecture (spine
+    §8(e)(4)).
+14. **Objection 7 (the global historians) — a register note.** Allmand p. 58 pairs the
+    French firepower with the stronger claim to "legitimate and effective rule"; the
+    chapter's answer to Andrade–Sharman should keep that pairing in view, since
+    legitimacy is the variable the global cases vary.
