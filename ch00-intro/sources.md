@@ -234,3 +234,39 @@ sources above (CLAUDE.md §4). URLs in the session research record.*
   text. Draft: §III, the prophecy specimen with the corrected attribution
   (Decision 27, rows (ffff), (uu)) — the failed fixed term is the
   astrologers' and the princes', not the chronicler's.
+
+## Added 2026-12-30 — Intake B (POINTER entries; masters at the named chapters; works in corpus; see research/assessments-2026-12-30-b/)
+
+- **Parker 1996 — *The Military Revolution*, 2nd edn with the Afterword** (master entry at
+  ch06/sources.md, intake B; printed = PDFPAGE − 22; **T2**). USED FOR **§IV, the first
+  objection — the military-revolution deferral**. The draft argues "from a measured price
+  shift, in the tradition of the military-revolution historians — Roberts's 'great
+  divide'… disciplined by fifty years of criticism into the calibrated versions Chapters 6
+  and 10 actually use", and the chief author of the rival chronology is now at the page:
+  - **His disclaimer, p. 4**: "this book is not, and is not intended to be, a general
+    history of the art of war… Those who seek a discussion here of… the reciprocal
+    relations between a state and the military system it supported, will be disappointed."
+  - **His facet one, p. 24**: "First, the improvements in artillery in the fifteenth
+    century, both qualitative and quantitative, eventually transformed fortress design."
+  - **His concession, p. 158**: "Others believe that many of the critical developments
+    took place in the later Middle Ages"; Rogers's model "elegant and convincing".
+  - **His dating of the book's window, p. 164**: "for a century after 1430, whenever good
+    siege artillery bombarded vertical walls, the outcome was predictable", with
+    Bernaldez's towns that "now fell within a month".
+  **The deferral can become an answer in one sentence: Parker's own text dates the
+  artillery window 1430–1530, disclaims the state-formation question, and concedes the
+  later-medieval dating — so the fiscal-military-state literature's 1500–1700 is the
+  response to the book's 1440–1500, not its rival. The answer proper lives at
+  ch06/critiques.md Objection 10 and ch10/critiques.md Revisions 26–27.**
+
+- **Vale 1981 — *War and Chivalry*** (master entry at ch06/sources.md, intake B; **T2**).
+  Consulted for §I's Castillon/Talbot opening: **no change** — Vale p. 141 makes the
+  French entrenched camp "normal practice by the 1440s" and says nothing of Talbot's
+  intent; the Introduction's conjecture stays conjecture under spine §8(e)(4).
+
+### Flags this intake touches (marked here; NOT edited in draft.md)
+
+- **§IV, the first objection's military-revolution clause — REGISTER CHANGE PROPOSED**:
+  the deferral to "Chapters 6 and 10" may become an answer from Parker's own text (pp. 4,
+  24, 158, 164). Direction unchanged.
+- **§I, the Talbot conjecture — UNCHANGED** (Vale p. 141; §8(e)(4)).

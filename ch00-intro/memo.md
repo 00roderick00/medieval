@@ -653,3 +653,33 @@ Bull); the layered tense's asymmetry; and the reading of the astrologers'
 term against the chronicler's comet as the discipline the book refuses.
 
 STATUS: PENDING HUMAN REVIEW.
+
+## Revisions (2026-12-30 — Parker, *The Military Revolution* (2nd edn 1996); Vale, *War and Chivalry*; read in full; intake B. PENDING HUMAN REVIEW.)
+
+Assessments in research/assessments-2026-12-30-b/; pointer entries in sources.md under
+"Added 2026-12-30 — Intake B". Nothing in draft.md is touched.
+
+**(a) CONFIRMS.** §IV's claim to argue "in the tradition of the military-revolution
+historians", with Roberts's "great divide" disciplined by criticism: the tradition's
+chief author concedes the later-medieval dating (Parker p. 158) and dates artillery's
+supremacy 1430–1530 (p. 164), which contains the book's window.
+
+**(b) CORRECTS.** Nothing. **A register change proposed, not a correction**: §IV
+*defers* the fiscal-military-state objection to Chapters 6 and 10. Parker's own text
+makes it *answerable* here in a sentence — he disclaims the state-formation explanandum
+(p. 4), his "first" facet is fifteenth-century artillery (p. 24), and the trace italienne
+is his "direct response" to it (p. 159) — so the deferral may become a one-sentence
+answer with the proof left where it is. **Direction: no change. Roderick's call whether
+the Introduction answers or defers.**
+
+**(c) ADDS — proposals only.** The one sentence above, if adopted. **Vale: nothing** — §I's
+Talbot conjecture is neither evidenced nor contradicted by Vale p. 141 (the camp a known
+form by the 1440s), and spine §8(e)(4) governs.
+
+**(d) CONTRADICTS.** Nothing. **Nil finding on rulings.** Parker's objection in full
+strength is entered at ch06/critiques.md Objection 10, where it belongs.
+
+**(e) Procedural.** Parker, Vale CLOSED at their master entries.
+
+STATUS: PENDING HUMAN REVIEW (this entry — intake B, 2026-12-30); earlier entries as
+recorded above.

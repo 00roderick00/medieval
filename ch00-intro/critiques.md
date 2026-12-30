@@ -204,3 +204,14 @@ as REVIFY-OR-CUT in the memo entry of this date. Also standing: the
 vivid-image ledger conflict of 2026-09-16, which is Roderick's, and the
 duplication of the Chastellain specimen between §III here and ch12 §VI,
 which Decision 27 does not resolve.
+
+## Intake B (2026-12-30 — Parker, *The Military Revolution*, 2nd edn). PENDING HUMAN REVIEW.
+
+5. **Objection 1 (the declinism cycle) and the §IV deferral — "the fiscal-military state
+   is a 1500–1700 story; your 1440–1500 is the prologue."** Steelman at full strength and
+   the chapter's answer are at ch06/critiques.md Objection 10 (answered from Parker's own
+   text: pp. 4, 24, 158, 159, 164; grade GOOD) and ch10/critiques.md Revisions 26–27.
+   **For the Introduction: the deferral is sound and may stay; or it may become one
+   sentence — the rival chronology's own author dates artillery's supremacy from 1430,
+   disclaims the state question, and concedes the later-medieval dating — with the proof
+   left in Part II.** Roderick's; no spine ruling reached; direction unchanged.
