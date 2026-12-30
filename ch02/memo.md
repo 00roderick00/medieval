@@ -908,3 +908,61 @@ added as a want; the §II GAP HALF-CLOSABLE AT RENOVATION.
 
 STATUS: PENDING HUMAN REVIEW (this entry — intake B, 2026-12-30); earlier entries
 PENDING as before; the memo body REVIEWED as before.
+
+## Revisions (2026-12-30 — Ullmann, *The Growth of Papal Government in the Middle Ages* (3rd edn 1970), read at chs. 9, 12 and the Conclusion; Wight, *Systems of States*, cross-referenced; intake C. PENDING HUMAN REVIEW.)
+
+Assessments in research/assessments-2026-12-30-c/; pins in sources.md under "Intake C of
+30 December 2026". Nothing in draft.md is touched.
+
+**(a) CONFIRMS (T2).** (i) **§II's "truce" is Ullmann's own noun**: the 1111 compromise
+formula "will eventually be utilized for the truce signed at Worms (1122)" (p. 408; "the
+compromise of Worms", p. 296). The chapter reaches its truce/settlement distinction through
+Morris and its own inference; the reading it cites as superseded supplies the word. (ii)
+**"Partitioning the symbols" and "splitting the regalia" have a documented root**: the
+February 1111 list — "Cities, duchies, markgravates, countships, mints, tolls and customs,
+markets, hundredcourts, manors, soldiery and fortifications" — "a dead letter" that
+nonetheless acknowledged "kingly rights" by "Royal ownership alone" (p. 408). (iii) **§III's
+Constance has a T2 states-system reading** in Wight pp. 131–133: the concordats "carried an
+assumption of diplomatic equality between the pope and the nations", and the Conciliar
+Movement's failure left "a strengthened papacy on a narrower foundation, and an
+international anarchy of strengthened secular powers". (iv) **The chapter's "two
+universalisms" has both of its halves in Wight p. 28**: "essentially a conflict between two
+officers of the same undivided society, but degenerated into a struggle between two great
+powers" — the Schmitt objection (ch01 critiques Objection 10) and the chapter's answer in one
+sentence.
+
+**(b) CORRECTS.** (i) **§II's "older reading" sentence misdescribes Ullmann and mis-pins
+Morris.** Ullmann's *Dictatus* is "a concise re-statement of the Roman primacy… hierocratic
+ideology in the garb of the law" (p. 288 n. 6), the chapter headings of a lost canonical
+collection (Borino, "now generally accepted"); the moment "pure doctrine without the jus"
+acquires its jus (p. 274) — a programme of government *through law*, not a declaration of
+sovereignty. "Monarchic" is a fair label for his frame (pp. vi, 2, 448–450), not for his
+*Dictatus* sentence. And Morris p. 653 is about *Medieval Papalism* (1949); *Growth* is at
+Morris pp. 585 and 568. **One sentence: re-word to his words and re-pin.** The chapter's
+argument rests on Morris and is unaffected; what it owed Ullmann was an accurate account of
+what it set aside. (ii) **Canossa**: Ullmann p. 302 ("Canossa concerned Henry's re-admission to
+Christian society, and had nothing to do with his exercise of governorship"; Gregory's own "I
+restored him to communion only") against Morris 116–17 ("Henry's coup"). Compatible on the
+facts, opposed on emphasis; (b) contested interpretation, sides named. No change.
+
+**(c) ADDS — proposals only.** (i) **What a universalism's claim consisted of, in the
+hierocrat's own analysis** (pp. 2, 273, 447–451): universally binding law; monopoly of
+functional qualification; coercion held through a controlled advocate; jurisdictional acts
+over rulers; and his two tests — what more could they have done, how far effective. Recorded
+for §VI without applying it to the 28 December review's objection, which is Roderick's. (ii)
+**§VI's 1536 in Ullmann's footnote** (p. 448 n.): the prohibition of canon-law studies "based
+on the monarchic view that… the King [is] the supreme head" — the historian of papal
+monarchy reading the principle changing hands; one clause, not load-bearing. (iii) **Wight's
+Ullmann quotation** (pp. 28–29 n. 12) as a second route to the papacy's international-law
+functions, and *Per Venerabilem* (1202) at Wight p. 27 for the French king's "no superior".
+
+**(d) CONTRADICTS.** Nothing in the chapter's argument; the disagreements are Morris's with
+Ullmann, and the chapter has chosen Morris. **Nil finding on rulings.**
+
+**(e) Procedural.** RETRIEVAL item 1 CLOSED (edition: 3rd edn text, Methuen 1970 /
+Routledge 2010). Flags marked in sources.md: one CLOSABLE AT RENOVATION (re-word and re-pin);
+one CONFIRMED with a carrier offered; one (b) contested recorded; Objection 5's [UNVERIFIED —
+RETRIEVAL] markers adjudicable.
+
+STATUS: PENDING HUMAN REVIEW (this entry — intake C, 2026-12-30); PENDING HUMAN REVIEW
+(intake B, 2026-12-30); earlier entries PENDING as before; the memo body REVIEWED as before.

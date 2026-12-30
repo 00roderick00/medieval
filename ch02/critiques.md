@@ -375,3 +375,39 @@ in the sidecars (sources.md block of this date).*
    renovation must not drift into it. His own p. 11 — constitutional problems "common to
    the Church and to other societies" — is the safe formulation and is, incidentally, the
    book's pattern stated inside the first universalism.
+
+## Objection 6 — The chapter misdescribes the reading it supersedes (**intake C, 30 December 2026**)
+
+**Steelman.** A chapter that sets Ullmann aside should say what Ullmann said. §II has him
+reading the *Dictatus Papae* as announcing "a monarchic papal sovereignty", and pins the
+characterisation to a Morris page that is about a different Ullmann book. Ullmann's own
+sentence is that the twenty-seven heads are "a concise re-statement of the Roman primacy…
+hierocratic ideology in the garb of the law" (1970: 288 n. 6) — a programme of government
+through law, which is nearer to what Morris denies (a "blueprint") than to a declaration of
+sovereignty; and Morris's engagement with *Growth* is at pp. 585 and 568, not 653. A reviewer
+who knows the book will read the sentence as a strawman and discount the Morris spine with it.
+
+**The chapter's answer (my grade: CONCEDED on register, UNAFFECTED on substance).** The
+argument rests on Morris 112, 129 and 1, not on a characterisation of Ullmann; the sentence
+is a footnote to the chapter's choice and can be re-worded in Ullmann's words and re-pinned
+in one move. The "monarchic" label is fair for his frame (pp. vi, 2, 448–450) and should be
+kept at that level. No spine ruling reached.
+
+## Revisions (2026-12-30 — intake C, PENDING HUMAN REVIEW)
+
+1. **Objection 5 (Ullmann is doing unseen work) — the work is seen, and it was not doing
+   the work.** *Growth* is in repo and read at the chapters the objection names. The
+   chapter's interpretive spine — *Dictatus* as emergency powers, Worms as truce, the Church
+   as institutional universalism — rests on Morris and on the chapter's own argument, as the
+   answer said; Ullmann supplies the word "truce" (p. 408) and the 1111 regalia list (p. 408)
+   in the chapter's favour, and disagrees with Morris only where the chapter has already
+   chosen Morris (Canossa, p. 302; the *Dictatus*, pp. 274, 288–289). **The [UNVERIFIED —
+   RETRIEVAL] markers can be adjudicated at renovation**; the one correction owed is
+   Objection 6's. Status: DISCHARGED on substance, with a register correction.
+2. **Objection 1 / the Schmitt line (ch01 Objection 10: the two universalisms were orders of
+   one *respublica*, not competitors) — a T2 carrier for the chapter's "both".** Wight 1977: 28:
+   "always essentially a conflict between two officers of the same undivided society, but
+   degenerated into a struggle between two great powers". The chapter's "competing
+   universalisms" describes the degenerate phase Wight names; Schmitt's objection describes
+   the constitutional theory both parties professed. The chapter already holds both; it can
+   now cite the sentence that does.

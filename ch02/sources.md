@@ -632,3 +632,89 @@ draft text changed.*
 - **RETRIEVAL**: item 2 (Tierney) CLOSED for the 1955 text; **Tierney 1998 (enlarged edn,
   foreword) OPEN at low priority**; a Constance narrative study ADDED as the want the GAP
   now names.
+
+## Intake C of 30 December 2026 — new entries (see research/assessments-2026-12-30-c/)
+
+- **Ullmann 1970 — Walter Ullmann, *The Growth of Papal Government in the Middle Ages: A
+  Study in the Ideological Relation of Clerical to Lay Power*, 3rd edn (Methuen, 1970;
+  Routledge Library Editions reprint, 2010); 1st edn 1955, 2nd 1962 (text unchanged, Appendix
+  B added), corrections 1965.** `corpus/retrieved/Ullmann-Growth-of-Papal-Government.pdf`;
+  **printed = PDF − 26**, verified at three points. **T2 — the hierocratic reading the chapter
+  cites as superseded; RETRIEVAL LIST item 1 / retrieval-master row 31 CLOSED.** Read at the
+  Preface, ch. 9 (Gregory VII, pp. 262–309), ch. 12 (pp. 400–410) and the Conclusion (pp.
+  446–451). USED FOR **§II and §VI**:
+  - **HIS *DICTATUS* SENTENCE, p. 288 n. 6 (running to p. 289)**: the sentences are "a concise
+    re-statement of the Roman primacy. What they contain is hierocratic ideology in the garb
+    of the law"; Borino's solution — "the chapter headings of a lost canonical collection" —
+    "now generally accepted". With **p. 274**: the moment "pure doctrine without the jus"
+    acquires its jus. **He does not say they "announce a monarchic papal sovereignty"**; the
+    monarchic FRAME is his (pp. vi, 2, 448–450: "the papal monarch", "universal monarchs"), the
+    *Dictatus* description is not. §II's "older reading" sentence re-words to his words.
+  - **THE MORRIS PIN IS TO THE WRONG BOOK**: Morris 1989: 653 characterises *Medieval Papalism*
+    (1949) — "treating the canonists as if they had essentially one opinion, and that wholly
+    in favour of papal absolutism"; *Growth* is noticed at **Morris p. 585** ("two pungently
+    argued works… His conclusions have been widely challenged"); the substantive engagement
+    with "historians such as Walter Ullmann [who] present the period as the fullest statement
+    of the hierocratic theory" is at **Morris p. 568** (on the thirteenth century). Re-pin to
+    585 and 568.
+  - **"TRUCE" IS HIS WORD, p. 408**: the bishop of Ferrara's 1111 distinction "has all the
+    makings of a compromise and as such will eventually be utilized for **the truce signed at
+    Worms (1122)**"; also "the compromise of Worms (1122)" (**p. 296**). **The 1111 regalia
+    list, p. 408**: "Cities, duchies, markgravates, countships, mints, tolls and customs,
+    markets, hundredcourts, manors, soldiery and fortifications" — "Even though all this
+    remained a dead letter", "Royal ownership alone was the criterion". §II's "partitioning
+    the symbols" and "splitting the regalia" have a primary list behind them.
+  - **Canossa, the other reading, p. 302**: "Canossa concerned Henry's re-admission to
+    Christian society, and had nothing to do with his exercise of governorship"; Gregory, 7
+    March 1080: "I restored him to communion only, but I did not re-instate him in his
+    kingship". Against Morris 116–17 (Henry's coup); (b) contested interpretation, sides named
+    (Fliche attacked at p. 302 n. 4).
+  - **What a universalism's claim consisted of, pp. 2, 273, 447–451** (recorded, not applied):
+    a universally binding law to which all other law is "subsidiary and auxiliary" (p. 447); a
+    monopoly of functional qualification in the ordained (pp. 2, 273); coercive means held
+    *through* a controlled secular advocate (p. 448); jurisdictional acts over rulers (p.
+    450); his own tests — what more could they have done, how far effective (pp. 450–451).
+  - **§VI's 1536 in his footnote, p. 448 n.**: "Henry VIII's prohibition of canon law studies
+    (1536) was based on the monarchic view that 'the whole realm, clergy as well as laity, hath
+    acknowledged the King to be the supreme head'", beside Luther's burning of the *Corpus
+    juris canonici* on 10 December 1520. A one-clause note; not load-bearing.
+- **Wight 1977 — *Systems of States*** (master entry at ch01/sources.md, intake C; printed =
+  PDF − 10; **T2**). Cross-references for **§§II–III**: **p. 28** — the Empire–papacy conflict
+  "always essentially a conflict between two officers of the same undivided society, but
+  degenerated into a struggle between two great powers… Both sides, in different ways,
+  pursued the struggle by soliciting the support of the 'third world' of the civitates et
+  regna"; Figgis's "the real state of the Middle Ages in the modern sense… is the Church" (pp.
+  28, 131) and the canonists' *plenitudo potestatis* as "everything that the modern means by
+  sovereignty" (p. 131, quoting Figgis); **pp. 28–29 n. 12** — Wight's long quotation from
+  Ullmann on the papacy's international-law functions (legates, safe conduct, treaties,
+  excommunication and deposition, just war), a second route to the same Ullmann passage;
+  **p. 27** — Innocent III's *Per Venerabilem* (1202) recognising the French king's claim to no
+  superior; **pp. 131–133** — Constance, the concordats as "diplomatic equality between the
+  pope and the nations", *Sacrosancta* and *Frequens*, the Conciliar Movement's end in 1449
+  leaving "a strengthened papacy on a narrower foundation, and an international anarchy of
+  strengthened secular powers" (p. 133). For §III's Schism and Constance.
+
+### Flags this intake touches (marked here; NOT edited in draft.md)
+
+- **§II, "The older reading, in which the sentences announce a monarchic papal sovereignty,
+  was Walter Ullmann's… (Ullmann, *The Growth of Papal Government*, as characterised in
+  Morris 1989: 653)" — CLOSABLE AT RENOVATION, RE-WORDED AND RE-PINNED.** Re-word to Ullmann's
+  own "hierocratic ideology in the garb of the law" (p. 288 n. 6) within his monarchic frame
+  (pp. 448–450); re-pin Morris to pp. 585 and 568 (653 is *Medieval Papalism*). An attribution
+  and register correction; the chapter's argument rests on Morris and is unaffected.
+- **§II, "Worms is what a *truce* between universalisms looks like" — CONFIRMED; Ullmann p. 408
+  offered as the carrier of the noun.** No draft change required; a sources/memo addition.
+- **§II, Canossa "was Henry's coup" (Morris 116–17) — (b) CONTESTED, sides named**: Ullmann p.
+  302 reads it as communion restored, kingship not. Record; no change.
+- **§VI, the absorption paragraph — one optional clause**: Ullmann p. 448 n. (1536) as the
+  historian of papal monarchy reading the monarchic principle changing hands. Not
+  load-bearing.
+- **critiques.md Objection 5's [UNVERIFIED — RETRIEVAL] markers** — the work is in hand; the
+  markers can be adjudicated at renovation (see critiques Revisions, intake C). The chapter's
+  framing never rested on Ullmann; what it owed him was an accurate account of what it set
+  aside, which the re-word supplies.
+- **§II, [GAP: Haec Sancta and conciliar theory await Tierney or Ullmann] — UNCHANGED from
+  intake B** (the "or Ullmann" was the wrong Ullmann; *Growth* has nothing on Constance beyond
+  p. 446's "Little new ideological substance was added afterwards"). Wight pp. 131–133 is a
+  T2 cross-reference for Constance.
+- **RETRIEVAL**: item 1 CLOSED (edition recorded: 3rd edn text, 1970).
