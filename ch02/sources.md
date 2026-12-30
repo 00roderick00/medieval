@@ -725,7 +725,7 @@ draft text changed.*
   Institutions, and Society* (Rowman & Littlefield, 2015).** `corpus/retrieved/` (sidecar
   `text-2026-12-30-d/rollo-koster-avignon.txt`); **printed = PDF − 16**, verified at the running
   heads. **T2 — the current standard synthesis of the Avignon papacy.** **RETRIEVAL LIST item 3
-  CLOSED; retrieval-master row 204 CLOSED.** Read: Introduction; ch. 1 (pp. 15–50); ch. 3 (pp.
+  CLOSED; retrieval-master row 54 CLOSED.** Read: Introduction; ch. 1 (pp. 15–50); ch. 3 (pp.
   85–90); ch. 5 (pp. 143–165). USED FOR **§§II–III**:
   - **ITEM 3's QUESTION ANSWERED — the capture was polemic, and the memo's [CONTESTED] was
     right**: Petrarch's "acid-tongued propaganda" (p. 2); the "so-called Babylonian Captivity"

@@ -2965,7 +2965,7 @@ ch10/critiques.md Objection 15 with Parker (Objection 10 here) and Henneman, and
 §1 claim 2's window there — stopped there.
 
 **(e) Procedural.** Oman vol. II CLOSED (the critical-path PROMOTION discharged); Curry & Hughes
-CLOSED (new ledger row); Burne (row 54) CLOSED. Flags in sources.md: one RE-SOURCE OR CUT closes
+CLOSED (new ledger row); Burne (row 204) CLOSED. Flags in sources.md: one RE-SOURCE OR CUT closes
 (CLOSABLE AT RENOVATION — the Oman sentence and figure); one REGISTER CORRECTION PROPOSED ("fiscal
 state"); one RE-CHECK AT PRESS (Bordeaux 1453); three STANDS (1465 carriages; 17 July; the axe);
 one STRENGTHENED (§V census via Curry 1994: 60).

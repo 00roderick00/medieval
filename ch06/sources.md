@@ -1805,7 +1805,7 @@ the page above, and has not been hardened.
 - **Burne 1956/2014 — Alfred H. Burne, *The Agincourt War* (1956; Frontline, 2014).**
   `corpus/retrieved/` (sidecar `text-2026-12-30-d/burne-agincourt-war.txt`; `[p. N]` = 2014
   pagination). **T3 — a soldier's narrative on the printed chronicles; dates and sequences
-  only, never interpretation.** **retrieval-master row 54 CLOSED.** Read: chs 17–19 (pp.
+  only, never interpretation.** **retrieval-master row 204 (Burne limb) CLOSED.** Read: chs 17–19 (pp.
   305–342). USED FOR the **§§V–VI date-check** — nothing corrected:
   - **MATCHES**: Rouen's capitulation 16/19 October 1449 (p. 313); Kyriell 2,500 landed at
     Cherbourg 15 March 1450, reinforced by 1,800 (p. 314); Formigny 15 April (pp. 315–323); Caen
@@ -1855,4 +1855,4 @@ the page above, and has not been hardened.
 - **Objection 5 — a technology authority is now in the file**: Smith 1994 pp. 153–159 for the
   chapter's hedges on trunnions, corned powder and carriages.
 - **RETRIEVAL: Oman vol. II CLOSED (the critical-path PROMOTION discharged); Curry & Hughes
-  CLOSED (new row); Burne (row 54) CLOSED.** Nicolle and the Stevenson re-pins unchanged.
+  CLOSED (new row); Burne (row 204) CLOSED.** Nicolle and the Stevenson re-pins unchanged.

@@ -1298,7 +1298,7 @@ earlier Revisions entries PENDING as before; the memo body REVIEWED
       the time" — recorded at ch10 as the Italian limb of the "first royal army" sentence. (iii)
       Hocquet p. 386 (Venetian revenue >1m ducats, 1432) for Objection 4's Venice.
     - **CONTRADICTS.** Nothing. **Nil finding on rulings.**
-    - **Procedural.** RETRIEVAL item 4 CLOSED (with the (b)); row 163 Lubkin limb CLOSED;
+    - **Procedural.** RETRIEVAL item 4 CLOSED (with the (b)); row 76 CLOSED;
       Ianziti/Ilardi OPEN for the sequence. Flags: one (b) RE-CHECK AT PRESS (the date); one
       CONFIRMED; one STRENGTHENED; the Mallett & Hale [GAP] UNCHANGED.
 

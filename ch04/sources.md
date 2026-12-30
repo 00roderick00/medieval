@@ -909,7 +909,7 @@ leone (all sidecars searched).
   court.txt`); **printed = PDF − 25 before the plates (PDF < 236) and − 41 after**, verified at
   the running heads. **T2 (light — a court study; its ch. 1 summarises Francesco's accession
   from Ianziti and Ilardi, who remain the authorities to pin).** **RETRIEVAL LIST item 4 CLOSED
-  with a (b); retrieval-master row 163 (Lubkin limb) CLOSED.** Read: ch. 1 (pp. 15–30); ch. 4 at
+  with a (b); retrieval-master row 76 CLOSED.** Read: ch. 1 (pp. 15–30); ch. 4 at
   p. 74; ch. 9 at p. 178; ch. 10 at p. 187. USED FOR **§III**:
   - **THE ACCESSION DATE — ITEM 4's QUESTION, ANSWERED WITH A (b)**: the starving city opened in
     March 1450 (p. 17); Francesco received "formal recognition as duke … from the people of

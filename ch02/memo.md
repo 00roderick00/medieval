@@ -1002,7 +1002,7 @@ not governed by an emperor") at T3 for §V, if the Appendix A entry is accepted.
 answered GOOD (collection at the tempo of vacancies and jubilees, not of sieges; p. 88 the proof).
 Nothing else. **One item reaches CLAUDE.md §2; stopped.**
 
-**(e) Procedural.** RETRIEVAL item 3 CLOSED (row 204). Flags marked in sources.md: one CONFIRMED
+**(e) Procedural.** RETRIEVAL item 3 CLOSED (row 54). Flags marked in sources.md: one CONFIRMED
 (the polemic reading, with a name to enter); one REGISTER CORRECTION PROPOSED ("a fisc without a
 sword"), reaching §2 and stopped; one ADD (Partner's series); the Haec Sancta [GAP] UNCHANGED.
 
