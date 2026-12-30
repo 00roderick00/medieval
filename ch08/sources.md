@@ -881,3 +881,99 @@ uses and where.*
 - **ORTHOGRAPHY: nothing verified and nothing verifiable from this edition.**
   Every original-spelling Paston quotation in §§I–II remains Gairdner's and
   remains to be checked.
+
+## Intake B of 30 December 2026 — new entries (see research/assessments-2026-12-30-b/)
+
+- **Hicks 1995 — *Bastard Feudalism*** (master entry at ch03/sources.md, intake B;
+  printed = PDF − 13; **T2**). USED FOR **§§I–II**:
+  - **Maintenance defined as the means, printed p. 119**: "'Every medieval man of
+    property wanted to obtain preferential, if not openly partial, treatment at law'.
+    **Maintenance was the means.** It could involve violence, the threat of violence,
+    blackmail, influence or bribery; it could be applied to judges, jurors, or legal
+    officials." **§I's "mayntenaunces, champerties, embraceries" clause gains its
+    definition.**
+  - **The evidential caution the chapter already stands on when it adopts Payling,
+    printed p. 120**: "the evidence leaves much to be desired. We have to rely on
+    allegations and anecdotes, the preambles to statutes, the denunciations of
+    preachers, satirists and poets, much of it literary, conventional, even fictional and
+    traditional, full of bias and special pleading, and far from literal"; and "It
+    assumes the existence of modern standards, in which maintenance is illegal, at times
+    when it was not." **Cite it for the method.**
+  - **Localism against royal justice, printed p. 119**: "in 1414 the North Midlands
+    jurors declined to convict those indicted before Henry V's impressive judicial
+    commissions and Devonshire jurors similarly protected Devonshire pirates… It was the
+    royal judges and royal officials that the Peasants Revolt struck at first."
+  - **The statutes' real target, printed p. 120**: legislation "need not mean that the
+    problem of maintenance was increasing… but that it was coming to be seen as a
+    prob[lem]".
+
+- **McKelvie 2020 — *The Statutes of Livery*** (master entry at ch03/sources.md, intake
+  B; printed = PDF − 13; **T2**). USED FOR **§II, one footnote — the livery statutes
+  themselves as a factional resource**: printed p. 9, private prosecutions for illegal
+  livery "such as in Nottinghamshire in 1451 when Sir John Talbot (later earl of
+  Shrewsbury) brought a suit against Sir John Stanhope in connection to an election
+  dispute". **§II argues that royal justice was "enlisted, a factional resource like any
+  other"; here the statute is the resource and Talbot's heir the litigant.** And printed
+  p. 48, the 1429 act's *qui tam* provision — half the fine "for his labour", penalties
+  "not to 'in any way be pardoned'" — **the statute anticipating the pardon defect
+  Payling identifies and the chapter adopts.**
+
+- **Ross 1974 — *Edward IV*** (master entry at ch05/sources.md, intake B; segment
+  offsets at the sidecar head; **T2**). USED FOR **§II — Payling's mechanism named and
+  worked in Yorkist England, beside Davis's Ledham (intake A)**: printed p. 389, "only
+  between 10 and 30 per cent of persons tried before the justices of gaol delivery were
+  actually convicted", and "Forcing a messenger to eat the parchment writ of summons he
+  carried was a not uncommon practice"; p. 398, the 1469 commission against Hungerford
+  and Courtenay "contained two dukes, three earls, four barons, ten justices and
+  serjeants-at-law… It was often only by the appointment of such high-powered tribunals
+  that results could be obtained"; **pp. 410–11, the "licensed malefactors"** — Sir
+  Gilbert Debenham "protected from reprisal by his position as steward of the duke of
+  Norfolk", dying "peacefully in 1481, a wealthy and successful man"; Sir Henry Bodrugan,
+  denounced 1459, attainted, reversed, "in 1476 was knighted by the king… twice outlawed
+  and pardoned, and yet contrived to continue for the rest of the reign as the most
+  powerful man in Cornwall, heading nearly all the local commissions of array, peace,
+  subsidy assessment, and against piracy. **There were many Debenhams and Bodrugans
+  abroad in Yorkist England.**"
+
+- **Zmora 1997 — *State and nobility in early modern Germany*** (master entry at
+  ch03/sources.md, intake B; printed = PDF − 14, number in the page foot; **T2**). USED
+  FOR **§III — the [GAP: Brunner, Algazi and both Zmora monographs…] HALF-CLOSED (this
+  Zmora in; Brunner, Algazi and *The Feud in Early Modern Germany* still out)**:
+  - **The draft's Zmora sentence verified in substance at printed p. 88**: the feud "as
+    the point of intersection of two processes: princely state-building on the one hand
+    and social stratification among the nobility on the other"; and p. 119,
+    "State-building thus exerted massive social pressure on the nobility… It touched off
+    a violent contention over lordship." **The quoted clause "not against strangers but
+    with neighbours, relatives and their feudal lords" is NOT in this monograph as
+    worded; it belongs to the other Zmora (*The Feud in Early Modern Germany*, 2011) or
+    to the open statement the draft says it carries — RE-SOURCE OR MARK AS PARAPHRASE.**
+  - **Brunner at first hand, printed pp. 6–7**, and qualified at **p. 8**: "Brunner's
+    view that the feud was legal was not uniformly shared by contemporaries. Precisely
+    this, however, is what Brunner's indiscriminate definition of the feud serves to
+    insinuate." **§III's "codified — private war as a *legal institution*" should carry
+    the hedge (the Golden Bull regulates the feud's notice period, which is codification
+    of procedure, not an agreed legality).**
+  - **The feud's object from the feuders, printed p. 23**: "What the feud was all about
+    was made clear by the antagonists themselves: property rights" — Eukarius: "it is
+    proper for me to defend myself when one unjustly takes away my property". **§III's
+    enmity as a property matter managed by law gains a German witness.**
+  - **"Private war" dated as a coinage, printed p. 122**: Schwendi, 1570s, "probably for
+    the first time the feud is branded (and de-legitimised) as 'private war' — a
+    distinctly modern perspective". **§III's heading-term is a sixteenth-century
+    de-legitimising coinage; a note should say so.**
+  - **The sequencing argument's dates (p. 8, Preface p. ix)**: outlawed "unconditionally
+    and indefinitely" in 1495; "Feuds continued unabated until the second half of the
+    sixteenth century"; Grumbach executed 1567.
+
+### Flags this intake touches (marked here; NOT edited in draft.md)
+
+- **§III, [GAP: Brunner, Algazi and both Zmora monographs are on the acquisition list…]
+  — HALF-CLOSED.** *State and nobility* is in and pins the reframing (pp. 88, 119); the
+  quoted clause is not in it and is marked **RE-SOURCE OR MARK AS PARAPHRASE** pending
+  *The Feud in Early Modern Germany* (2011); Brunner and Algazi stay OPEN.
+- **§III, "private war as a *legal institution*" — HEDGE PROPOSED** per Zmora p. 8; and
+  the term "private war" to carry a note on its 1570s origin (p. 122).
+- **§§I–II, the Paston pins — UNCHANGED** (Davis Parts I–II still wanted; the two
+  NOT FOUND stay RE-SOURCE OR CUT).
+- **RETRIEVAL**: Zmora 1997 CLOSED; Zmora 2011, Brunner, Algazi OPEN; Davis I–II
+  unchanged.

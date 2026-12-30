@@ -1424,3 +1424,55 @@ research/phase6-renovation-report-2026-09-29.md under "Part D".
 STATUS: Revisions 16 PENDING HUMAN REVIEW (December intake, 2026-12-30);
 Revisions 15 PENDING HUMAN REVIEW (Phase 6 renovation, 2026-09-29); earlier
 entries as recorded above.
+
+17. **(2026-12-30 — Hicks, *Bastard Feudalism*; McKelvie, *The Statutes of Livery*;
+    Ross, *Edward IV*; Zmora, *State and nobility in early modern Germany*; intake B.
+    PENDING HUMAN REVIEW.)** Assessments in research/assessments-2026-12-30-b/; pins in
+    sources.md under "Intake B of 30 December 2026". Nothing in draft.md is touched.
+    - **CONFIRMS (T2).** (i) **§II's Payling position — the indictments worked and the
+      pardon undid them — has a Yorkist worked case** beside Davis's Ledham: Debenham
+      and Bodrugan, "licensed malefactors", Bodrugan "twice outlawed and pardoned, and
+      yet… the most powerful man in Cornwall, heading nearly all the local commissions"
+      (Ross 1974: 410–11), with conviction rates of 10 to 30 per cent (p. 389) and
+      results obtainable "often only by the appointment of such high-powered tribunals"
+      (p. 398). (ii) **§I's statute-vocabulary clause has its definition**: "Maintenance
+      was the means" (Hicks 1995: 119). (iii) **The methodological ground the chapter
+      stands on when it adopts Payling is Hicks's too** — the evidence "allegations and
+      anecdotes… far from literal", and the anachronism of modern standards (p. 120).
+      (iv) **§III's Zmora reframing is pinned at the page** — the feud as "the point of
+      intersection of two processes: princely state-building… and social stratification
+      among the nobility" (Zmora 1997: 88), state-building having "touched off a violent
+      contention over lordship" (p. 119); and the sequencing dates — 1495 outlawry,
+      feuds "unabated" to the 1560s, Grumbach 1567 (p. 8, p. ix).
+    - **CORRECTS.** (i) **§III's quoted clause — feuds conducted "not against strangers
+      but with neighbours, relatives and their feudal lords" — is not in *State and
+      nobility* as worded.** It is either the 2011 monograph's or a paraphrase of the
+      open statement the GAP names; **marked RE-SOURCE OR MARK AS PARAPHRASE**, and the
+      GAP is HALF-CLOSED rather than closed. (ii) **§III's "codified — private war as a
+      *legal institution*" is stronger than Zmora allows**: "Brunner's view that the feud
+      was legal was not uniformly shared by contemporaries" (p. 8). The Golden Bull
+      codifies the feud's *procedure*; the hedge is one adjective. (iii) **"Private war"
+      is Schwendi's de-legitimising coinage of the 1570s** (p. 122); the chapter's
+      heading-term wants a note.
+    - **ADDS — proposals only.** (i) **The livery statutes as a factional resource in
+      their own right** — Talbot v. Stanhope, Nottinghamshire 1451, an election dispute
+      litigated as illegal livery (McKelvie 2020: 9): §II's "enlisted" justice with the
+      statute itself as the instrument and ch06's Talbot's heir as the litigant. (ii)
+      **The 1429 act anticipated Payling's defect** — half the fine to the informer,
+      penalties not "in any way [to] be pardoned" (McKelvie p. 48): the statute knew the
+      pardon would undo it. (iii) **Localism as the obstacle** (Hicks p. 119): the 1414
+      North Midlands jurors, the Devon pirates, the Peasants' Revolt striking first at
+      royal judges — for §II's "plural legal environment" and ch07. (iv) **A German witness
+      for enmity as property** (Zmora p. 23). (v) **The statutes as evidence of changing
+      standards, not worsening conduct** (Hicks p. 120).
+    - **CONTRADICTS.** Nothing in this chapter. **Hicks p. 212 is entered at ch03 and
+      ch11; it does not touch §§I–III's claims, which are about jurisdiction and not
+      about military manpower. Nil finding on rulings.**
+    - **Procedural.** Zmora 1997 CLOSED; the §III GAP HALF-CLOSED with one clause
+      RE-SOURCE OR MARK AS PARAPHRASE; Brunner, Algazi, Zmora 2011 and Davis I–II OPEN.
+
+---
+
+STATUS: Revisions 17 PENDING HUMAN REVIEW (intake B, 2026-12-30); Revisions 16 PENDING
+HUMAN REVIEW (December intake, 2026-12-30); Revisions 15 PENDING HUMAN REVIEW (Phase 6
+renovation, 2026-09-29); earlier entries as recorded above.

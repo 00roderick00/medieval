@@ -492,3 +492,24 @@ answers, what it leaves standing, and the one objection it opens.*
 
 STATUS: Revisions 7–11 PENDING HUMAN REVIEW; Revisions 3–6 PENDING
 HUMAN REVIEW; Revisions 1–2 as before.
+
+## Revisions (2026-12-30 — intake B, PENDING HUMAN REVIEW)
+
+12. **Objection 5 (partisan sources, English weighting) — the German limb gains a
+    monograph and loses a quotation.** Zmora 1997 pins §III's reframing (pp. 88, 119)
+    and the sequencing dates (p. 8, p. ix), so the Empire section no longer stages its
+    debate "from open statements" alone; **but the clause the draft quotes — "not
+    against strangers but with neighbours, relatives and their feudal lords" — is not in
+    this monograph as worded and is marked RE-SOURCE OR MARK AS PARAPHRASE.** The
+    objection's "English weighting" limb is otherwise unchanged: the English evidence is
+    now thicker still (Ross pp. 389, 398, 410–11; Hicks pp. 119–20; McKelvie pp. 9, 48).
+13. **Objection 1/Payling — the mechanism has a second worked case and a statutory
+    anticipation.** Ross's Debenham and Bodrugan (pp. 410–11) beside Davis's Ledham; and
+    the 1429 act's own attempt to bar the pardon (McKelvie p. 48). Steelman of the
+    "self-regulating county" school is unaffected; the chapter's side is better
+    evidenced. No spine ruling reached.
+14. **Item 11 (the Empire re-read as the mechanism at princely scale) — Zmora p. 142
+    is its pin**: the feud ended when the territorial state was "endowed with a central
+    administration and the power of taxation", the nobles' lordships having "lost their
+    former value as elements of state-building". With the hedge at p. 8 on Brunner's
+    legality claim, which §III's "legal institution" must carry.
