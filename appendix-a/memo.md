@@ -323,3 +323,42 @@ CLAUDE.md §2 at ch08 critiques Objection 6, which is a mechanism dispute, not a
 claim.
 
 **(d) Nil.** Nothing in intake C adds to §§II–VII.
+
+### (2026-12-30 — lineage entries from intake D. PENDING HUMAN REVIEW.)
+
+Assessments in research/assessments-2026-12-30-d/. The appendix text (appendix.md, ASSEMBLED —
+REVIEWED) is not edited; proposals only.
+
+**(a) Guéhenno, *The End of the Nation-State* (Minnesota, 1995; *La fin de la démocratie*, 1993) —
+one sentence, proposed for §V ("Popular and strategic synthesis") beside Kaplan, per the
+instruction's limit.** Read at the Introduction and ch. 4 (printed = PDF − 15). The entry:
+
+> **Jean-Marie Guéhenno, *The End of the Nation-State* (1995; French original *La fin de la
+> démocratie*, 1993).** *[T3 — in repo]* The French diplomat's essay that Rengger took as his
+> foil: a "new empire" without an emperor, networked and capital-less (p. 47), for which "the
+> High Middle Ages, with its proliferation of princes, dukes, and bishoprics, was perhaps closer
+> to this model" (p. 55) — the medieval gesture is a single sentence and the book never cites
+> Bull; its real thesis is the French title's, that the nation-state's dissolution ends democracy
+> as a form of politics, which makes it a lineage item for the Introduction's ornamental-
+> democracy distinction (spine §8(g)) as much as for the neomedieval one. Engaged: nowhere in
+> the chapters; Appendix A only.
+
+The §8(g) bearing is **noted, not proposed**: the instruction confines Guéhenno to this sentence,
+and whether his thesis should be named in the Introduction's statement of the second claim is
+Roderick's. Ledger row 193 CLOSED.
+
+**(b) The "Pending integration" list — unchanged.** Strayer and Elton remain; Anderson's refusal
+(December) governs.
+
+**(c) Refusals, recorded.** **Bonney, Ágoston, Curry & Hughes, Burne, Febvre & Martin, Rollo-Koster,
+Lubkin, Wickham, the Brady–Oberman Handbook, Oman and la Marche do NOT belong in this appendix.**
+They are the book's Part II historiography, graded at their chapters (ch10, ch11, ch06, ch02,
+ch04, ch01, ch07); none is a member of the neomedievalism literature or quoted by it as a source.
+Wickham is the nearest case — a medievalist on the unintended emergence of a plural order — and
+the refusal is deliberate: his Mafia image (pp. 204–205) is [ANALOGY-ONLY] and his argument
+touches the lineage nowhere.
+
+**(d) Nil.** Nothing in intake D adds to §§I–IV, VI–VII. §VI's Rengger entry stays as written
+(GATED; the fragment only) — Guéhenno is the foil, not the chapter.
+
+STATUS: this entry PENDING HUMAN REVIEW (intake D, 2026-12-30); earlier entries as recorded.
