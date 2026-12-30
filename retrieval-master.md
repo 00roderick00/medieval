@@ -2031,3 +2031,32 @@ recorded; Johnson chapter 8 and the Conclusion's opening pages captured.
 
 **Session 2 next: Najemy, Caferro, Jansen, Mallett & Hale (index), Kendall. Session 3: Castor,
 Wight.**
+
+### Intake C — STEP 1, session 2 complete (Najemy, Caferro, Jansen, Mallett & Hale, Kendall)
+
+Assessments in `research/assessments-2026-12-30-c/` (commits 5c9283b, 39c9aab, b968c79,
+a5edfc8, e752370). Findings STEP 2 must carry: **Najemy** — Ciompi chronology confirmed (22
+July, 31 Aug, 1 Sept 1378; 21 Jan 1382, pp. 164–167, 173); the legacy thesis is Najemy's own
+(pp. 156, 181–182, 303); **the "absorbed by the signorie" [GAP] framing is NOT his** —
+absorption is of the non-elite major guildsmen into the 1382–1434 consensus regime (pp.
+182–186), which is the chapter's own form; the ch07 "fourteen thousand / two hundred" figures
+have no carrier — **RE-SOURCE OR CUT**. **Caferro** — monument 20 Aug 1393, death 17 March and
+funeral 20 March 1394, Uccello May–Aug 1436 confirmed (pp. 313–314, 318); **no lifetime condotta
+of 1380** — 1375 life pension of 1,200 fl. (p. 17; Mallett pp. 55–56 says 2,000 — variance
+recorded) and a 1380 captaincy at 200 lances (p. 220); Villani's 3,500/2,000 rejected (p. 46);
+"tanner's son" qualified (p. 33); longbow clause overstated (p. 20); **Castagnaro dated 11 May
+1387 by Caferro (p. 262) against the draft's 11 March — RE-SOURCE OR CUT the date**. **Jansen**
+— 526 pax pinned p. 105 n. 59 as her sample from ninety notaries (494 archival + 32
+published), not "the registers preserve"; pax statutory and infra-judicial (pp. 4, 15–16,
+90); vendetta under the 1325 statutes (pp. 132–133); pax "perdured" through the Otto di Guardia
+(pp. 217–218), qualifying the draft's tense sentence; signorie–vendetta not carried, stays
+OPEN on Dean/Muir. **Mallett & Hale** — index only; page map recorded (army administration
+101–51; collaterals 103–11; mostre 117–23; lanze spezzate 65–9; Carmagnola 32–9, 181–2; Colleoni
+55, 182–3, 187–99); verifies nothing; **PARTIAL, text OPEN**. **Kendall** — T3; dates confirmed
+(Montlhéry 16 July 1465; Conflans 5 Oct; Saint-Maur 29 Oct 1465; Normandy Jan 1466; Nancy Jan
+1477); Angevin inheritance pp. 351–352: Anjou and Bar July 1480 by agreement, Maine and
+Provence 1481 under a will "already made" — **the draft's "day before he died" clause is not
+Kendall's, RE-SOURCE OR CUT**; spider is Molinet's (p. 270 n.); "good luck and management"
+(p. 351) is the dynastic-accident reading. **No spine ruling touched in session 2.**
+
+**Session 3 next: Castor, Wight.**
