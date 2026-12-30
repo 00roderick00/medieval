@@ -697,3 +697,83 @@ running sequence.*
 STATUS: Revisions 14 PENDING HUMAN REVIEW; Revisions 13 PENDING HUMAN
 REVIEW; Revisions 7–12 PENDING HUMAN
 REVIEW; Revisions 1–6 as before.
+
+---
+
+### (2026-12-30 — Vaughan, *Charles the Bold*; Mallett, *Mercenaries and Their Masters*; Dollinger, *The German Hansa*. Read; intake. PENDING HUMAN REVIEW.)
+
+Assessments in research/assessments-2026-12-30/; pins and editions in sources.md
+under "Intake of 30 December 2026". Nothing in draft.md is touched.
+
+**(a) CONFIRMS.** §II's account of what Philip the Good built — chancellor, court,
+*grand conseil*, the Golden Fleece, a single coinage, the States General, an embryo
+ducal church — is Vaughan's own summary at printed p. 3, and the Order's foundation
+by Philip is now pinned to a T2 authority rather than asserted. Mallett p. 82
+confirms, from the Italian side, that the chapter's framing device is the right
+one: the condotta's two-part term marked "an important distinction from the English
+indenture".
+
+**(b) CORRECTS.** **§II's "the Order of the Golden Fleece… a chivalric
+confraternity whose membership was, functionally, a retainer list at the highest
+social altitude" is not wrong but is weaker than the evidence.** Vaughan printed
+p. 231 denies the tenurial reading outright — the satellites "did not form any kind
+of system", and "None, so far as may be ascertained, became *fief-rentiers* of the
+duke. That is to say, they did not do homage in return for their pensions" — with
+p. 94 recording that no systematic distribution of protection-pensions occurred in
+the German borderlands either. **Three things follow.** (i) §II's claim is
+*functional*, not tenurial, so p. 231 contradicts only a reading the chapter does
+not make. (ii) **The same page supplies a better formulation, and it is sourced:
+"The duke's favourite forum for exposing and condemning his courtiers for dubious
+relations with France was the chapter of the Golden Fleece" (p. 231), with two named
+arraignments at p. 232. An order of chivalry functioning as a loyalty tribunal is a
+stronger version of the claim than a retainer list.** (iii) The absence of homage is
+inside the chapter's thesis rather than against it, since bastard feudalism as §I
+defines it is precisely the substitution of money and indenture for tenure.
+**Proposed: reword from "a retainer list" to the forum in which loyalty was tried,
+citing Vaughan p. 231, with the absence of *fief-rentiers* stated as the Burgundian
+form of the same phenomenon rather than suppressed. No spine ruling reached; this is
+a chapter-level register change.**
+
+**(c) ADDS — proposals only, no draft text.**
+- **Court size, as an order of magnitude only**: "some 1,200 persons" clothed in
+  black at Philip the Good's obsequies, Charles's and Philip's households together
+  (Vaughan p. 1), with the chaplains' cloth at 50 shillings an ell. **Not a court
+  establishment, and must not be presented as one.**
+- **Philip's estate**: "the wealthiest prince of his time, leaving a treasure of
+  400,000 gold crowns" (la Marche, reported at Vaughan p. 3).
+- **Four pension instances as a range** — Cleves 6,000 francs, Metz £1,200,
+  Oldenburg 2,000 Rhenish florins, Landeck 200 florins (Vaughan pp. 94, 105, 112,
+  115). **To be used as a range; they must not be totalled into a "pension flow",
+  which is precisely what the gap wants and what Vaughan declines to supply.**
+- **The militarisation of the court, Vaughan p. 193** — "Thereafter almost the
+  entire court functioned as a select and personal section of the duke's army",
+  from the household ordinance of 1 January 1469 and the ducal ordinance of 13
+  February 1474, with the grand council's hours fixed and the weekly list of those
+  struck off the roll going to the duke each Saturday (p. 195). **A second
+  apparatus beside the army, and the chapter's clearest instance of clientage
+  becoming office.**
+- **The pension as a bond, Mallett pp. 90–91** — "the effect of physically tying
+  the soldier to the state as he would have little hope of continuing to receive the
+  pension if he deserted". **The Italian analogue of the English indenture, with the
+  mechanism stated.**
+- **A corporate jurisdiction over persons, beside the *Fehde* material** —
+  Dollinger pp. 183–84 on the Bergen Kontor and its games, and **the jurisdictional
+  moral: the practice ended not by reform but by the extinction of the body that
+  held it, a Danish edict of 1671 working two years after the last Hansetag "because
+  the Hansa had no administrative apparatus of its own" (p. 92) and by then no
+  existence either.**
+
+**(d) CONTRADICTS.** Nothing in the spine. The clientage finding at (b) is the only
+item and it is answered by rewording rather than by argument. **Recorded as a nil
+finding on spine rulings.**
+
+**(e) Procedural.** **The [GAP: Vaughan, *Philip the Good*] is NOT closed and
+cannot be closed from this volume**, Vaughan having expressly declined to excerpt
+la Marche's *L'estat de la maison* or the *escroes* (p. 193). **A new and better
+retrieval target is identified for the Charles-era figures: la Marche's *Estat*
+itself.**
+
+---
+
+STATUS: PENDING HUMAN REVIEW (December intake, 2026-12-30); earlier entries as
+recorded above.

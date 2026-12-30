@@ -528,3 +528,113 @@ at the foot of memo.md Revisions 13.*
   expense, loyalty — because it states in T2 terms what the chapter
   currently asserts as its own synthesis. Not load-bearing for any
   medieval fact in this chapter.
+
+---
+
+## Intake of 30 December 2026 — new entries (see research/assessments-2026-12-30/)
+
+- **Vaughan 1973 — Richard Vaughan, *Charles the Bold: The Last Valois Duke of
+  Burgundy* (Longman, 1973).** `corpus/retrieved/Vaughan - Charles the Bold
+  (1973).pdf`; **printed = PDF − 16**, verified at printed 100 and 400. **T2.**
+  **THE BURGUNDIAN GAP IS NOT CLOSED BY THIS ARRIVAL. Vaughan expressly declines
+  to supply what §II wants**, printed p. 193: "It would be superfluous here to
+  excerpt or summarize that most detailed and justly famous description of the
+  Burgundian court under Charles the Bold written by Olivier de la Marche in
+  November 1474, which goes under the title of *L'estat de la maison du duc
+  Charles de Bourgogne*; nor does space permit analysis of the surviving
+  *escroes*, the daily household rolls, many hundreds of which have survived for
+  Duke Charles's reign." **[GAP: Vaughan, *Philip the Good*] stays open.** What
+  this volume does give:
+  - **A court-size figure spanning both households, printed p. 1** — at Philip the
+    Good's obsequies, "All his courtiers and household retainers, as well as those
+    of his father, numbering some **1,200 persons**, were issued with eight ells of
+    black cloth each, the quality reflecting the status of the recipient: the
+    chaplains' cost 50 shillings an ell". **An order of magnitude, for Philip's and
+    Charles's households together.**
+  - **Philip the Good's centralising legacy summarised, printed p. 3** — "He
+    inherited from his predecessors the framework of a centralized government: a
+    single all-powerful chancellor, a well-organized court, a *grand conseil* or
+    central council. **He created the Order of the Golden Fleece**, during his reign
+    a single coinage for the Burgundian Low Countries was established, and **the
+    States General were inaugurated**: all these promoted unity of a kind… An embryo
+    Burgundian church came into being through ducal manipulation of episcopal
+    appointments… Thus were foundations laid on which Duke Charles could hope to
+    build." With Olivier de la Marche's figure for the estate: Philip "died the
+    wealthiest prince of his time, leaving a treasure of **400,000 gold crowns**,
+    not to mention tapestries, plate, jewels and a magnificent library". **This
+    lets §II say what Philip built without asserting the court numbers, and pins
+    the Golden Fleece's foundation to a T2 authority.**
+  - **THE CLIENTAGE FINDING, printed p. 231, which cuts at §II's claim** — "It must
+    be said at once that these Burgundian satellites **did not form any kind of
+    system**; nor was their loyalty retained in any particular manner other than by
+    straightforward financial remuneration, though some of them, especially members
+    of the duke's family, seem to have received no payments of any kind. Others, the
+    governors or lieutenants of the duke, were paid substantial salaries, or pensions
+    as the accounting officers called them. **None, so far as may be ascertained,
+    became *fief-rentiers* of the duke. That is to say, they did not do homage in
+    return for their pensions.**" With printed p. 94 on the German borderlands: "An
+    equally effective means of extending Burgundian power would have been a
+    thoroughgoing distribution of annual grants or pensions in return for the
+    acceptance of Burgundian protection. **But nothing of the sort occurred.**"
+  - **THE REPLACEMENT the same page offers, printed p. 231** — "**The duke's
+    favourite forum for exposing and condemning his courtiers for dubious relations
+    with France was the chapter of the Golden Fleece**", with the lord of Bresse and
+    Anthony the bastard of Burgundy both arraigned there (p. 232). **An order of
+    chivalry functioning as a loyalty tribunal is a stronger version of §II's claim
+    than "a retainer list", and it is sourced.**
+  - **Pension instances, to be used as a range and never totalled into a "flow"** —
+    John duke of Cleves, 6,000 francs per annum, 20 July 1469 (p. 115); Bishop Georg
+    von Baden of Metz, £1,200 per annum and a "domestic" councillorship (p. 105);
+    Count Gerd of Oldenburg, 2,000 Rhenish florins per annum, 29 November 1474
+    (p. 112); Ludwig von Landeck, 200 florins, 13 June 1471, for the use of two
+    castles (p. 94).
+  - **The court's militarisation, printed p. 193** — Charles "promoted still
+    further its institutionalization: the evolution of the different groups of court
+    personnel almost into separate institutions, even offices of state… **This new
+    development can perhaps be described as militarization.** It is first apparent in
+    the remarkable household or court ordinance of 1 January 1469… It was
+    subsequently further developed in the ducal ordinance of 13 February 1474.
+    **Thereafter almost the entire court functioned as a select and personal section
+    of the duke's army.**" With the grand council's hours fixed and its membership
+    closed to eight named chamberlains, and a weekly list of those struck off the
+    roll delivered to the duke every Saturday evening (p. 195).
+
+- **Mallett 2009 — *Mercenaries and Their Masters*** (Pen & Sword, 2009; first
+  published 1974); printed-page anchors verified. **T2.** USED FOR §II, one
+  footnote: **printed pp. 90–91** — "The gifts often took the form of pensions for
+  life given not only on retirement but often during active military service. **The
+  pension given as a specific reward again had the effect of physically tying the
+  soldier to the state as he would have little hope of continuing to receive the
+  pension if he deserted.**" **Mallett himself draws the comparison this chapter
+  needs, at printed p. 82: the condotta's two-part term marked "an important
+  distinction from the English indenture which applied to most condotte after the
+  middle of the fourteenth century".**
+
+- **Dollinger 1970 — *The German Hansa*** (Macmillan, 1970); OCR'd 2026-12-30;
+  **printed = PDF − 20**; **ü reads as "ii" in the sidecar.** **T2.** USED FOR §II
+  or §IV, one footnote beside the *Fehde* material: **printed pp. 183–84**, the
+  Kontor as a corporate jurisdiction over persons — gates sealed at night, guard
+  dogs, masters and apprentices in separate societies, "any excessive indulgence…
+  kept strictly in check by the threat of fines or imprisonment", and the Bergen
+  "games", three ordeals of smoke, water and whipping, which survived a century of
+  condemnation by the Church, the Danish government "and even from the Hansa
+  itself" because the Bergenfahrer "had no desire to take into their community
+  members of wealthy families who might seize control of it", and which ended only
+  when "**It took the disappearance of the Hansa itself to put a stop to them.**
+  During the seventeenth century the number of Hanseatic merchants in Bergen
+  declined. In 1671 — two years after the last Hansetag — a Danish edict forbade the
+  games under severe penalties. **This time it was obeyed.**"
+
+### Flags this intake touches (marked here; NOT edited in draft.md)
+
+- **§II, [GAP: Vaughan, *Philip the Good*] — STAYS OPEN.** *Charles the Bold*
+  cannot stand in for it on court size or pension flows; Vaughan refers the reader
+  to la Marche and declines to excerpt him.
+- **NEW RETRIEVAL ROW, and a better target than the gap currently names for the
+  Charles-era figures: Olivier de la Marche, *L'estat de la maison du duc Charles
+  de Bourgogne* (November 1474)**, printed in his *Mémoires* (ed. Beaune and
+  d'Arbaumont, vol. iv) — the document that carries the court establishment Vaughan
+  would not excerpt. **Vaughan, *Philip the Good*, remains wanted for Philip's own
+  court and for the fief-rente material that p. 231 shows is absent under Charles.**
+- **§II, the Golden Fleece clause — CORRECTION PROPOSED, not a gap.** See memo
+  Revisions.
