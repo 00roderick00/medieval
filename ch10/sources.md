@@ -2736,3 +2736,199 @@ figure is withdrawn from the draft for want of any source.*
   on the 1494 train (Contamine 1964: 221); Heimpel (already
   paraphrased, [GAP] standing); the SIA/BCG sub-10nm sentence and the
   National Defense Industrial Strategy sentence (§VIII).
+
+---
+
+## Intake of 30 December 2026 — new entries (see research/assessments-2026-12-30/)
+
+*Per research/claude-code-instruction-source-intake-2026-12-30.md, STEP 2.
+Entries at tier with pins and use-notes; every pin was opened at the page.
+Nothing in draft.md is touched by this run.*
+
+- **Henneman 1971 — John Bell Henneman, *Royal Taxation in Fourteenth-Century
+  France: The Development of War Financing, 1322–1356* (Princeton, 1971),
+  VOLUME I.** `corpus/retrieved/Henneman - Royal Taxation in Fourteenth-Century
+  France, i (1971).pdf`; sidecar `…/text-2026-12-30/`; **printed = PDF − 19**,
+  verified at printed 100 and 300. **T2** — the standard account of its subject.
+  USED FOR: §III and §VII. The periodisation, Preface p. vii ("Prior to 1356,
+  taxes were temporary expedients for financing war, and there existed no special
+  institutional machinery for administering them") and p. 303 ("the age of the war
+  subsidy"); the shallowness of the pre-artillery fisc, **p. 309** (war subsidy
+  receipts never equalling ordinary revenues, nor even the net profits of the
+  bailiwicks and seneschalsies, c. 83,000 marks) with p. 308 (sales taxes never
+  above 2½ per cent before late 1347); truce-fragility, p. 310; *cessante causa*
+  observed by the crown itself, pp. 304–05 and 323; **the Estates as bodies of
+  counsel and not consent, pp. 324–27** (the crown "did not call central
+  assemblies of Estates for the purpose of obtaining consent", p. 326); the
+  rehearsed components of 1439–51 — annual national army finance proposed 1345–48
+  (p. 306), the decoupling from the *arrière-ban* (p. 306), bailiwick assemblies
+  granting taxes during truces (pp. 252, 307), the **élus** originating in the
+  1340s as taxpayers' own locally chosen collectors (pp. 185, 292, 307); Normandy
+  as the repeated model (pp. 286, 307); and **for §VII's critiques, pp. 303, 307,
+  328–29** (fiscal regularity achieved by catastrophe and ransom). **SCOPE
+  CAUTION, load-bearing: this volume ends at 19 September 1356. §III's Charles V
+  sentence, "Henneman's account, carried here through Hoffman (Hoffman 2015:
+  135)", CANNOT be re-pinned from it — that passage is volume ii. The
+  second-hand carrier stands, correctly labelled.**
+
+- **Anderson 1974 — Perry Anderson, *Lineages of the Absolutist State* (NLB,
+  1974).** `corpus/retrieved/Anderson - Lineages of the Absolutist State
+  (1974).pdf`; **printed = PDF, offset ZERO**, verified at printed 37, 100, 400.
+  **T2.** USED FOR: §VII and critiques.md as the intake's principal RIVAL, and
+  for two confirmations. The steelman, pp. 18–19 (absolutism as "a redeployed and
+  recharged apparatus of feudal domination… the new political carapace of a
+  threatened nobility", which "was never dislodged from its command of political
+  power"; the mechanism, "Diluted at village level, it became concentrated at
+  'national' level"). **p. 87 — the whole chain in one sentence of 1974**: the ban
+  system abandoned, a regular paid army created, "whose artillery proved the
+  decisive weapon for victory", and "the first important country-wide tax to be
+  collected by the monarchy … granted by the French aristocracy". **CITATION
+  CAUTION: the same sentence continues "the taille royale of 1439, which became
+  the regular taille des gens d'armes in the 1440's" — the permanent-taille
+  tradition Major destroyed and spine §8(i) Decision 12 retired. Anderson is a
+  carrier of a superseded chronology and may never be cited for the 1439 date
+  without that correction.** Also p. 123 (the new royal military apparatus "far
+  larger and more costly than anything known in the mediaeval period") and p. 159
+  (field artillery and pike rendering small city-states' defences "increasingly
+  outmoded").
+
+- **Stasavage 2011 — David Stasavage, *States of Credit* (Princeton, 2011), THE
+  PAGINATED COPY.** `corpus/retrieved/Stasavage - States of Credit (Princeton,
+  2011).pdf`; **printed = PDF − 15**, verified at printed 1–3. **T2.** **This is
+  the copy of record for every Stasavage pin from this date and supersedes the
+  unpaginated EPUB, which is why §III has paraphrased him and quoted him
+  nowhere.** USED FOR §III: the funded-debt dates at **Table 2.1, printed p. 31**
+  (autonomous cities from Arras 1241; territorial states from Castile 1489,
+  France 1522–1793), with pp. 10 and 30 in the text; and **printed p. 59** for
+  the control right — "the only states in the sample to which this applied were
+  Holland, Great Britain after 1688, and Württemberg", his variable being
+  assemblies that **directly administered debt**. Also p. 52 (geographic scale as
+  the obstacle to an assembly that could monitor) for §III's consent material.
+  **The [NOTE] in §III that nothing is quoted from him and the pins await the
+  printed page is DISCHARGED.** For §VII's critiques see his pp. 36, 157–58.
+
+- **Mueller 1997 — Reinhold C. Mueller, *The Venetian Money Market: Banks,
+  Panics, and the Public Debt, 1200–1500* (Johns Hopkins, 1997)** = *Money and
+  Banking in Medieval and Renaissance Venice*, vol. II.
+  `corpus/retrieved/Mueller - The Venetian Money Market (1997).pdf`. **T2.**
+  **PAGINATION RULE: there is NO single offset** — it drifts from PDF − 23 to
+  PDF − 13 across the volume in at least nine steps, so **the printed page number
+  is read off the last line of each page block in the sidecar and never
+  computed.** USED FOR §VI's Venetian counter-case: **printed p. 466 — Venice
+  made the tax turn in 1463 (the *decima*, "based on a new and more precise
+  assessment of patrimonies in the form of real estate") and its creditors partly
+  reversed it in 1482 with the Monte Nuovo, "the old expedient, tantamount to
+  promising to pay interest on taxes, … considered by the affluent preferable to
+  paying direct taxes"** — a documented reversal of a tax settlement, which is the
+  sharpest available contrast with the French one. With pp. 468–69 for the
+  arrears record behind it.
+
+- **Vaughan 1973 — Richard Vaughan, *Charles the Bold: The Last Valois Duke of
+  Burgundy* (Longman, 1973).** `corpus/retrieved/Vaughan - Charles the Bold
+  (1973).pdf`; **printed = PDF − 16**, verified at printed 100 and 400. **T2.**
+  USED FOR §VI. **The ordinance sequence corrected at pp. 205–12** (see memo
+  Revisions 49(b)); **Rochefort's lecture to the captains, p. 205** — "military
+  skill (*l'arte militare*) and the virtue of loyal and obedient soldiers were
+  necessary for the strength and stability of states" — **as the replacement for
+  the paraphrased Heimpel verdict**; the companies never at full strength in
+  spring 1472, p. 212; **Liège 1468, p. 24** (citizens forbidden arms, "her
+  artillery was confiscated", walls and gates demolished, alliances abrogated,
+  justice to fourteen *échevins* appointed annually by the bishop, the *perron*
+  removed to Bruges); **the Franco-Swiss subsidy, p. 292** (20,000 francs a year
+  at Lyons for Louis XI's life, 80,000 more if he could not give military help,
+  6,000 Bernese men contracted against it; terms drawn 26 October 1474,
+  definitive 2 January 1475), with his own restraint — "It is a gross
+  misrepresentation to claim that Louis XI persuaded the Swiss into a war against
+  Charles the Bold" — travelling with it. **NEGATIVE FINDINGS: no *recette de
+  l'artillerie* anywhere in the volume, so §VI's 1458 *recette* rests on Depreter
+  alone; and the book has NO concluding chapter (the narrative ends at p. 432 and
+  the bibliography begins at p. 433), so "Burgundy built the apparatus and lost
+  the continuous political centre" is the BOOK'S formulation and not Vaughan's.**
+
+- **Mallett 2009 — Michael Mallett, *Mercenaries and Their Masters: Warfare in
+  Renaissance Italy*, foreword by William Caferro (Pen & Sword Military, 2009;
+  first published 1974).** `corpus/retrieved/Mallett - Mercenaries and Their
+  Masters (1974).epub`. **T2.** **EDITION NOTE: the corpus file is named "1974"
+  and is the 2009 reissue; all pins are the reissue's printed pagination, which
+  the EPUB carries as page anchors (verified against the book's own index and
+  against his "the letter I quote on p. 101").** USED FOR §VI, two footnotes
+  only: **"*modo francese*", printed p. 135** (by the sixteenth century the
+  lump-sum payment to a captain "was described as '*modo francese*' and had
+  clearly become rather exceptional in Italian armies"); and **printed p. 101**,
+  the Italian diagnosis in the standard authority's words — "the Italian states of
+  the fifteenth century lacked at first both the administrative machinery and the
+  fiscal resources to pay properly the large armies they felt bound to employ".
+
+- **Muir 1993 — Edward Muir, *Mad Blood Stirring: Vendetta and Factions in
+  Friuli during the Renaissance* (Johns Hopkins, 1993).** **T2**; printed =
+  PDF − 28. USED FOR §VI or §VIII, one sentence: **printed pp. 7–8**, the Venetian
+  *luogotenente* to Antonio Savorgnan — "Messer Antonio, one must have plenty of
+  guts to take the artillery of the Council of Ten; this was an intolerable
+  presumption. I order you under penalty of the displeasure of the Signoria and of
+  the gallows … that you have all the artillery and munitions immediately returned
+  from where you took them" — and the reply, "I don't know anything about it,
+  you're mistaken". **CAUTION: the passage is Gregorio Amaseo's narration, a
+  hostile partisan, and Muir presents him as such (p. 53).**
+
+- **Chastellain t4 — Georges Chastellain, *Œuvres*, ed. Kervyn de Lettenhove,
+  tome 4 (Chronique 1461–64).** Image-only; OCR'd 2026-12-30 `-l fra`; **printed
+  = PDF − 8**, established on a consecutive twelve-page run, **but the running-head
+  numerals misread "1" as "4" and every pin must be confirmed against its
+  neighbours.** **T1.** USED FOR §V: **chapter XIX, printed ~p. 335, "De
+  l'imposition que le roy mit à Paris pour le rachat des terres sur Somme"**, with
+  the king who "pratiqua à tous lez argent, et bien estrangement … Dont plusieurs
+  se dolurent de la manière, car passoit règle"; the Burgundian lords wishing the
+  redemption deferred "cent ans encore plus avant" for "gast du povre peuple et
+  servitude de leurs personnes" (~p. 395); and the lord of Croy bought with the
+  county of Guines "perpétuellement, à luy et ses hoirs", published at Paris "à
+  son de trompe" (~p. 344). All [TRANS. CLAUDE] in the memo.
+
+- **Chastellain t5 — tome 5 (Chronique 1464–70).** Same OCR run; **printed =
+  PDF − 11**; **SCAN DEFECT: a duplicated leaf at PDF 451/453.** **T1.** USED FOR
+  §V: Péronne's muster of "environ vingt mille" over ten or twelve days (~p. 429),
+  **to be cited as a chronicler's round number**. **NEGATIVE FINDING, recorded for
+  §V: the War of the Public Weal is NOT in this chronicle. Kervyn's own note at
+  ~p. 212 records "une lacune considérable … du mois de novembre 1464 au mois de
+  septembre 1466" comprising "toute la guerre du Bien public". §V still needs
+  another witness for 1465.**
+
+- **Dollinger 1970 — Philippe Dollinger, *The German Hansa* (Macmillan, 1970).**
+  Image-only; OCR'd 2026-12-30; **printed = PDF − 20**, verified at six pages and
+  against the book's own index; **ü reads as "ii" and no German proper name is
+  quotable from the sidecar uncorrected.** **T2.** USED FOR §VI or §VIII, one
+  reference: **printed p. 92**, "the Hansetag … was the controlling organ of the
+  Hansa … **since the Hansa had no administrative apparatus of its own**" — the
+  chapter's own mechanism stated negatively about the most formidable non-state
+  power in northern Europe.
+
+### Flags this intake touches (marked here; NOT edited in draft.md)
+
+- **§VI, [GAP: Heimpel at source, or cut at assembly] — CLOSABLE AT RENOVATION.**
+  Replace the Heimpel paraphrase with Rochefort's lecture, Vaughan p. 205, which
+  says the same thing contemporaneously and is in corpus.
+- **§VI, the ordinance labelling — RESOLVED in the memo**, four corrections, per
+  Revisions 49(b).
+- **§III, the [NOTE] on unpaginated Stasavage — DISCHARGED**; pins at pp. 31, 59.
+- **§VII / ch06 §VII, "a sentence and a figure taken from Oman" — STAYS PENDING,
+  and is marked RE-SOURCE OR CUT if Oman vol. II has not arrived by the
+  renovation.** The December Oman is **volume I (378–1278)** and cannot verify
+  Oman II p. 226; the attribution remains a reconstruction from Bean's footnote
+  sequence. Since the claim is a public judgement on a named scholar's evidence,
+  its provisionality should be visible.
+- **P43-h WATCHLIST — one item removed, one added.** Heimpel leaves (see above).
+  **Added: the *recette de l'artillerie* of 1458, which Vaughan does not
+  corroborate** — not a contradiction (his volume opens in 1467), but no
+  independent narrative witness exists in corpus and the claim rests on Depreter.
+
+### RETRIEVAL LIST consequences
+
+- **Henneman, vol. ii** (*The Captivity and Ransom of John II, 1356–1370*,
+  Princeton, 1976) — **PROMOTED to the top of this chapter's critical path.** It is
+  the volume §III actually needs, and the Hoffman carrier cannot be replaced
+  without it.
+- **Oman, vol. II** — **PROMOTED.** Three PENDING VERIFICATION items in two
+  chapters depend on it (Bean's Normandy figure at II p. 226; Bean's compagnies
+  payroll at II p. 432; Howard's note at ii. 384).
+- **Vaughan, *Philip the Good*** — stays OPEN (ch03's gap; see that chapter).
+- **A witness for the War of the Public Weal, 1465** — NEW ROW, §V. Chastellain
+  cannot supply it.

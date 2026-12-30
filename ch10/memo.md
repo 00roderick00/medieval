@@ -3875,9 +3875,235 @@ STATUS: REVIEWED (Roderick, 2026-07-23) — cleared for drafting
     despatch phrases leave the list: they are Perroy's French and the
     draft now says so.
 
+49. **(2026-12-30 — the December intake: Henneman vol. i, Anderson,
+    Stasavage (paginated), Mueller, Vaughan, Mallett, Muir, Chastellain
+    t4–t5, Dollinger, Oman vol. I. PENDING HUMAN REVIEW.)** Assessments in
+    research/assessments-2026-12-30/. Pins and editions in sources.md
+    under "Intake of 30 December 2026". Nothing in draft.md is touched.
+
+    **(a) CONFIRMS.**
+    - **§III's shallow pre-artillery fisc, now with figures.** Henneman
+      p. 309: "total war subsidy receipts in a given year did not equal
+      the king's ordinary revenues, or even the net profits of the
+      bailiwicks and seneschalsies, which averaged nearly 83,000 marks
+      the first four years of Philip VI's reign"; p. 308, sales taxes
+      never above 2½ per cent before late 1347; Preface p. vii, "there
+      existed no special institutional machinery for administering
+      them". The chapter's threshold claim is about scale and tempo, and
+      the standard authority has now supplied the numbers showing the
+      earlier fisc had neither.
+    - **§III's consent material, and this is the heaviest confirmation of
+      the intake.** Henneman pp. 326–27: the crown "did not call central
+      assemblies of Estates for the purpose of obtaining consent. In all
+      probability, the king's subjects did not view them as consenting
+      bodies either"; they were vehicles "for counsel rather than
+      consent". With p. 325, "the principle of consent was not, in
+      practice, taken very seriously by the French taxpayer". **This is
+      the strongest external support now in corpus for spine §8(i)
+      Decision 12's revision of §8(a): the settlement of 1439–51 took away
+      no right of consent that had ever worked.** Note it also removes a
+      villain the chapter does not need.
+    - **§III's tax-not-credit settlement**, Stasavage Table 2.1 at printed
+      p. 31 and p. 59's three-state control right, now quotable.
+    - **§VI's Burgundian ordinances** as to labelling, place and sequence —
+      Vaughan pp. 205–12 — subject to (b).
+    - **§VI's Liège**: Vaughan p. 24 is the chain's last link performed in
+      full, and performed as *subordination* and not suppression exactly
+      per the 29 September gloss — the guns confiscated and the
+      jurisdiction absorbed, while the city and its échevins continued,
+      now on the bishop's annual appointment.
+
+    **(b) CORRECTS.**
+    - **§VI, the Abbeville establishment. Draft says 1,200 nine-man lances;
+      Vaughan p. 206 says 1,250.** "It was exclusively concerned with the
+      organization of 1,250 lances", corroborated at p. 212 (the Brabant
+      instructions of May 1471 specify 1,250 of each arm). The draft's
+      1,200 is a real figure attached to the wrong instrument: it is the
+      men-at-arms line of the **1472** Bohain establishment (p. 207) and
+      also Hugonet's 1473 statement of need to the States General
+      (p. 213). "Nine-man" is right, and Vaughan explains why the
+      documents say six.
+    - **§VI, "regulated training" at 1471.** Drill was new in 1473 — "The
+      most remarkable section of the 1473 ordinance was that dealing with
+      exercises and drill, which seems to have been wholly new" (p. 209).
+      Move it.
+    - **§VI, the 1473 attributes.** The **roll-call is 1472's** innovation
+      (p. 208, "New in this ordinance was the roll call") and the
+      **uniform is 1471's** (p. 206, the blue-and-white *paletot* with the
+      red St Andrew's cross). 1473's own novelties are the four squadrons
+      replacing the *diseniers*, the lettered cornets and numbered
+      bannerols, the drill, and the tightened punishments.
+    - **§VI, "Lausanne in 1476".** Undated; "probably published at
+      Lausanne early in May" (p. 210), after Grandson and before Murten,
+      and different in kind — it "applied to the entire ducal army in the
+      field and not just to the companies of ordinance".
+    - **§VI, Bohain gains a date and a direction: 13 November 1472**, and
+      it **reduced** the establishment to 8,400 (p. 207) rather than
+      merely refining it. A reduction is a fact this chapter can use.
+    - **§VI, the Nancy corpse.** Vaughan p. 432 has "partly eaten by dogs
+      or wolves", not wolves alone; **"split by a halberd" is NOT in
+      Vaughan** and must be carried from elsewhere or cut. The date, 5
+      January 1477, matches at p. 158 — which also gives his age as
+      forty-three, against p. 432's "forty-four year old duke", so
+      **neither page may be cited for his age**.
+    - **§VI, the Grandson artillery clause.** "did not give the
+      Burgundians time to make much use of their artillery" is **not
+      Vaughan's**; it is not in the volume. Its existing carrier stands.
+    - **§V, Péronne's muster**: Chastellain t5 ~p. 429 gives "environ
+      vingt mille" and ten or twelve days — a chronicler's round number,
+      to be cited as such.
+
+    **(c) ADDS — proposals only, no draft text.**
+    - **§III: every component of the 1439–51 architecture had a
+      fourteenth-century ancestor that failed, and the chapter can say so
+      at T2.** Henneman p. 306 — Philip VI "made every effort to put into
+      effect a plan which would finance annually a national army of
+      specified size", pursued three years, "probably the most important
+      fiscal initiative of Philip VI's reign"; and the condition of
+      permanence stated in advance: "Until war subsidies were freed from
+      dependence on the *arrière-ban*, there could be no possibility of
+      expanding the sense of common profit to include times of peace."
+      With p. 307 on bailiwick assemblies granting taxes "even when a
+      truce was in effect". **What the settlement added was not invention
+      but irreversibility, which is §VII's thesis stated from the far
+      side and a stronger position than novelty.**
+    - **§III: the élus began in the 1340s as the taxpayers' own
+      nominees.** Henneman p. 185, "the system of locally designated tax
+      collectors may be seen as the beginning of the élus", offered "as
+      relief from unpopular royal fiscal agents"; p. 292, "Neither the
+      élus themselves nor the types of taxes enacted can be regarded as
+      innovations"; p. 307, they "formed the basis for the special
+      administration for extraordinary taxes which finally developed after
+      1356". **Spine §8(a)'s RESEARCH ORDER names the élus; this is what
+      they were. TWO CAUTIONS: the élus are FISCAL intermediaries, and
+      CLAUDE.md §2 as glossed on 29 September confines the chain's last
+      link to the ARMED ones, so this is an adjacent illustration and must
+      be presented as one; and whether it may be told in §III at all
+      touches Decision 14's vocabulary ruling. FLAGGED, NOT RESOLVED.**
+    - **§V: the Somme towns as a fiscal act.** Chastellain t4, chapter
+      XIX, ~p. 335, is headed "De l'imposition que le roy mit à Paris pour
+      le rachat des terres sur Somme", and the king "pratiqua à tous lez
+      argent, et bien estrangement, pour le rachat des terres sur Somme.
+      Dont plusieurs se dolurent de la manière, car passoit règle"
+      [TRANS. CLAUDE: "worked money out of every quarter, and very
+      strangely, for the redemption of the lands on the Somme. Whereat
+      many complained of the manner, for it passed all rule"]. With the
+      subjects' verdict at ~p. 395 — the lords wishing it deferred "cent
+      ans encore plus avant", feeling in it nothing but "dommage, traveil
+      de leurs subjects, gast du povre peuple et servitude de leurs
+      personnes" [TRANS. CLAUDE: "harm, the toil of their subjects, the
+      wasting of the poor people and the servitude of their own persons"].
+      **§V has the recovery as an event; this makes it an extraction.**
+    - **§V: subordination by purchase.** Chastellain t4 ~p. 344 — "depuis
+      qu'on parla du rachat des terres de Somme, le roy luy donna le comté
+      de Guines perpétuellement, à luy et ses hoirs, et en fit publier le
+      don à Paris et ailleurs à son de trompe" [TRANS. CLAUDE: "since the
+      redemption of the Somme lands was spoken of, the king gave him the
+      county of Guines in perpetuity, to him and his heirs, and had the
+      gift published at Paris and elsewhere by trumpet"], the beneficiary
+      being the duke of Burgundy's own grand master of the household of
+      France. **A French king buying the duke's leading servant, in
+      public, by trumpet, while negotiating to buy the duke's towns: the
+      mechanism working by purchase rather than by force, which §V's
+      stress-test reading of Louis XI wants.**
+    - **§VI: the paper army was never the real army.** Vaughan p. 212 —
+      twelve companies raised under the 1471 ordinance, "none was at full
+      strength", with a table against the 700 laid down: la Marche 614,
+      Harchies 592, Viefville 576, the shortfalls concentrated in the
+      culverineers and foot archers (100 laid down against 48, 34 and 36).
+      **Spine §8(h)(aa) is "money collected, not money planned"; the same
+      discipline applied to Burgundy's establishment gives §VI a figure it
+      does not have.**
+    - **§VI or §VIII: the Swiss were under retainer to the artillery
+      state.** Vaughan p. 292, terms drawn 26 October 1474: Louis XI to
+      pay "20,000 francs per annum at Lyons for the rest of his life",
+      plus "an additional 80,000 francs per annum" if unable to give
+      military help, against Bern's guarantee of "6,000 men at least". **The
+      counter-case survives — the Swiss built no state of their own — but
+      the reason sharpens: they did not need to, because a fiscal state
+      was paying. Vaughan's own restraint travels with it: "It is a gross
+      misrepresentation to claim that Louis XI persuaded the Swiss into a
+      war against Charles the Bold… But French cash had helped to bring the
+      less aggressive Eidgenossen into line with Bern."**
+    - **§VI: the Venetian reversal, which is better than the present
+      "ran the mechanism two steps and stopped".** Mueller printed p. 466
+      — the last Monte Vecchio levy February 1454; in 1463, under the
+      Turkish war, "Venice instituted a system of direct taxation, called
+      the *decima*, based on a new and more precise assessment of
+      patrimonies in the form of real estate"; and in 1482 "a partial
+      return to the old system … the old expedient, tantamount to
+      promising to pay interest on taxes, was considered by the affluent
+      preferable to paying direct taxes". **Venice completed the tax turn
+      and had it partly undone by the class that held the debt.
+      Irreversibility is this chapter's explanandum, so a documented
+      reversal is the sharpest comparator available, and it belongs beside
+      Burgundy.**
+    - **§VI or §VIII, one sentence each:** Dollinger p. 92, "the Hansa had
+      no administrative apparatus of its own"; Muir pp. 7–8, an armed
+      intermediary holding the Council of Ten's own artillery and telling
+      the governor "I don't know anything about it, you're mistaken"
+      (Amaseo's hostile narration, so marked); Mallett p. 135, the Italians'
+      name for the lump-sum method — "*modo francese*"; Mallett p. 101,
+      "the Italian states of the fifteenth century lacked at first both the
+      administrative machinery and the fiscal resources to pay properly the
+      large armies they felt bound to employ".
+
+    **(d) CONTRADICTS — two, both reaching spine rulings, both stopped
+    there, and both written up at full strength in critiques.md this
+    date.**
+    - **Henneman: fiscal permanence had a sufficient alternative cause,
+      and it is catastrophe.** p. 307: "**Thus the capture of John II
+      ultimately served the cause of royal absolutism.** Although it was
+      not apparent at the time, the age of the war subsidy was over, and
+      the history of French taxation entered a new period on 19 September
+      1356"; p. 303, the ransom aids "would gradually form the basis for
+      regular taxation"; and the general law at p. 328, "**An extended
+      period of manifest emergency would only serve the cause of royal
+      taxing power at the expense of the Estates**", with p. 329, "only
+      after the king was a captive would it be truly 'evident'". **This is
+      Curry's reversed arrow with a century added and a different,
+      sufficient cause dated to 1356. REACHES spine §8(a) and §8(i)
+      Decision 12. STOPPED HERE — Roderick's.**
+    - **Anderson: the centralisation is granted and the subordination
+      denied.** pp. 18–19, absolutism as "a redeployed and recharged
+      apparatus of feudal domination… the new political carapace of a
+      threatened nobility", which "was never dislodged from its command of
+      political power"; and p. 87's taille "granted by the French
+      aristocracy". **REACHES CLAUDE.md §2 and its 29 September gloss,
+      spine §8(i) Decisions 14 and 15, and spine §8(g)(3) on absorption by
+      alliance. STOPPED HERE — Roderick's.**
+    - **A third, recorded as a disagreement between authorities rather
+      than an objection, per CLAUDE.md §5.** Stasavage p. 158 holds that
+      city-states survived the rise in military costs because they "could
+      support the political institutions necessary to raise abundant credit
+      at low cost… It was arguably this access to credit that was one of
+      the keys to their survival", and declares himself indifferent between
+      the technological and competitive readings of the military revolution
+      (p. 36); Anderson p. 159 holds that field artillery and pike rendered
+      "the modest defense capabilities of small city-states increasingly
+      outmoded". **Two T2 authorities, the same city-states, opposite
+      verdicts. The debate is the material and §VII should record it.**
+      **Negative findings worth keeping: "artillery", "cannon" and
+      "gunpowder" return ZERO hits in Stasavage and ZERO in Henneman.
+      Neither is a witness against the artillery mechanism; Stasavage is a
+      witness against a scale mechanism, which is the form Decision 10 now
+      gives the ratchet.**
+
+    **(e) Procedural, and it is a loss.** §III's Charles V sentence is
+    carried "through Hoffman (Hoffman 2015: 135)" and the ledger flagged
+    that carrier for replacement by Henneman at page level. **It cannot be
+    replaced: this is volume i and ends in 1356; Charles V's levies are
+    volume ii, which is not in repo.** The carrier stands, correctly
+    labelled, and **Henneman vol. ii is now the most urgent row on this
+    chapter's critical path.** Likewise **Oman is volume I (378–1278) and
+    closes nothing**; §VII's "a sentence and a figure taken from Oman"
+    stays a reconstruction from Bean's footnote sequence and is marked
+    RE-SOURCE OR CUT if vol. II has not arrived by the renovation.
+
+
 ---
 
-STATUS: Revisions 48 PENDING HUMAN REVIEW; Revisions 47 PENDING
+STATUS: Revisions 49 PENDING HUMAN REVIEW; Revisions 48 PENDING HUMAN REVIEW; Revisions 47 PENDING
 HUMAN REVIEW; Revisions 46 PENDING HUMAN
 REVIEW; Revisions 45 PENDING HUMAN
 REVIEW; Revisions 42–44 PENDING

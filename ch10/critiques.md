@@ -1763,7 +1763,204 @@ where a reviewer will see the book knows the objection.**
       §VIII. The Milanese despatch phrases are resolved rather than
       flagged: they are Perroy's French, and §IV now says so.
 
-STATUS: Revisions 23 PENDING HUMAN REVIEW; Revisions 22 PENDING
+---
+
+## Objection 13 — Henneman's objection: fiscal permanence was made by catastrophe, not by capability (**intake of 30 December 2026**)
+
+**Steelman, at full strength, in his words.** The standard account of
+fourteenth-century French war finance locates the decisive turn in a military
+disaster and a ransom, and nowhere near a weapon. John Bell Henneman, *Royal
+Taxation in Fourteenth-Century France*, vol. i (Princeton, 1971), periodises
+without hedging in his Preface, printed p. vii: "Prior to 1356, taxes were
+temporary expedients for financing war, and there existed no special
+institutional machinery for administering them. **Following the capture of the
+king at Poitiers in 1356, a new fiscal era began, as taxes were collected much
+more regularly, even in time of nominal peace, and a distinct administration for
+these revenues developed rapidly.**" The instrument is named at printed p. 303:
+"the 'aids for the deliverance' of the king would gradually form the basis for
+regular taxation". The political mechanism is at printed p. 307: "With John's
+capture, however, the reform movement was ruined… Assemblies became discredited,
+the kingdom rallied to the monarchy as the only hope for restoring order, and the
+king's ransom necessitated taxes which were not subject to negotiation. **Thus
+the capture of John II ultimately served the cause of royal absolutism.**" And
+the general law, printed p. 328: "**An extended period of manifest emergency
+would only serve the cause of royal taxing power at the expense of the
+Estates**", with the closing sentence of his conclusions, p. 329: "The main issue
+throughout France remained 'necessity,' and only after the king was a captive
+would it be truly 'evident.'"
+
+**Why this is harder than Curry's version of the same objection.** Curry (pp.
+187–88) notes that the fisc preceded the gun and concedes the threshold in her
+own next sentence. Henneman does not merely reverse the arrow; **he identifies a
+different and sufficient cause of the thing the chapter most needs explained —
+the escape from the necessity test, without which no tax could be regular — and
+dates it to 19 September 1356, ninety-five years before the hinge.** On his
+account the decisive variable is the *evidentness of the emergency*, and France
+had a hundred years of manifest emergency. The artillery train of the 1440s then
+arrives into a fiscal order whose constitutive question was settled against the
+taxpayer four generations earlier. **A further datum of his makes the point
+sharper rather than softer: "artillery", "cannon" and "gunpowder" return zero
+hits in the whole volume.** He is not arguing against artillery; he simply does
+not need it.
+
+**The chapter's answer — four limbs, and the fourth is where the honest trouble
+is.**
+
+*(i) Lead with the periodisation, because it cuts for the chapter before it cuts
+against it.* Henneman's own evidence is that the fourteenth-century fisc was
+shallow — "total war subsidy receipts in a given year did not equal the king's
+ordinary revenues, or even the net profits of the bailiwicks and seneschalsies"
+(p. 309) — light, with sales taxes never above 2½ per cent before late 1347
+(p. 308), truce-fragile (p. 310), and administratively nude (Preface, p. vii).
+Whatever 1356 began, it did not produce the apparatus of 1445–51. The chapter's
+claim is about money collected at campaign tempo and at scale, and the standard
+authority has handed it the figures showing the earlier fisc had neither.
+
+*(ii) Catastrophe is an input, not a ratchet, and the difference is the whole
+chapter.* Poitiers made taxation regular; it did not make it irreversible, and
+the proof is in the chapter already — Charles V's permanence was abolished on his
+deathbed in 1380 and the crown fought the rest of the war on grants. **An
+emergency expires; a capability does not.** The thing artillery supplied was
+wall-breaking proof no assembly could argue with and no magnate could replicate,
+which is a standing fact about the world and not a memory of a bad year. That is
+a difference in kind between the two mechanisms and it is this answer's
+load-bearing limb.
+
+*(iii) The chronology of this chapter's own concession survives.* §III already
+states the settlement as the *second* making of permanence, "and the first,
+reversed, is the strongest evidence the book has that the thing to be explained
+is not permanence but irreversibility". **Henneman vol. i is the proof that there
+was no permanence before Charles V to be the first.** What it cannot supply is
+the account of Charles V's own, which is volume ii and is not in repo — so the
+answer survives half-sourced and the chapter should not pretend otherwise.
+
+*(iv) The residue, stated plainly.* **Objection 2 in this file is built on
+Curry, and Henneman's is the stronger version of the same objection. It should be
+rebuilt in his form**, because the chapter's answer is better against him: Curry
+has to be met by quoting her next sentence, whereas Henneman has to be met on the
+distinction between regularity and irreversibility, which is the distinction the
+chapter exists to draw. Until that is done, §VII engages the weaker opponent.
+
+**SPINE RULINGS REACHED, AND STOPPED THERE.** **spine §8(a)** (the hinge and the
+ratchet, as refined by the ruling of 2 September) and **spine §8(i), Decision
+12** (the hinge moved from 1439 to 1451; the settlement stated as a tax
+settlement). The question is whether the book names a 1356 alternative and
+answers it. **Roderick's. Not resolved here.**
+
+**A confirmation that must travel with the objection**, because it is the same
+author and it goes the other way: Henneman pp. 324–27 establish that the French
+Estates General were never consenting bodies — the crown "did not call central
+assemblies of Estates for the purpose of obtaining consent. In all probability,
+the king's subjects did not view them as consenting bodies either" (p. 326), they
+were vehicles "for counsel rather than consent" (p. 327), and "the principle of
+consent was not, in practice, taken very seriously by the French taxpayer"
+(p. 325). **That is the strongest support in corpus for Decision 12's revision of
+§8(a), and it means the settlement of 1439–51 abolished no working right of
+consent. The chapter loses a villain and gains a mechanism.**
+
+---
+
+## Objection 14 — Anderson's objection: the centralisation happened and the subordination did not (**intake of 30 December 2026**)
+
+**Steelman, at full strength, in his words.** Perry Anderson, *Lineages of the
+Absolutist State* (NLB, 1974), printed p. 18: "Throughout the early modern epoch,
+the dominant class — economically and politically — was thus the same as in the
+mediaeval epoch itself: the feudal aristocracy. This nobility underwent profound
+metamorphoses in the centuries after the close of the Middle Ages: **but from the
+beginning to the end of the history of Absolutism, it was never dislodged from
+its command of political power**… **Absolutism was essentially just this: a
+redeployed and recharged apparatus of feudal domination**, designed to clamp the
+peasant masses back into their traditional social position — despite and against
+the gains they had won by the widespread commutation of dues. In other words, the
+Absolutist State was never an arbiter between the aristocracy and the
+bourgeoisie, still less an instrument of the nascent bourgeoisie against the
+aristocracy: **it was the new political carapace of a threatened nobility.**" And
+the mechanism, printed p. 19: "With the generalized commutation of dues into money
+rents, the cellular unity of political and economic oppression of the peasantry
+was gravely weakened… The class power of the feudal lords was thus directly at
+stake with the gradual disappearance of serfdom. **The result was a displacement
+of politico-legal coercion upwards towards a centralized, militarized summit — the
+Absolutist State. Diluted at village level, it became concentrated at 'national'
+level.**" And, lethally for this chapter in particular, printed p. 87 on the
+French settlement: "the first important country-wide tax to be collected by the
+monarchy was **granted by the French aristocracy**".
+
+**Why this is the hardest objection in the December intake, and arguably in the
+file.** It is not a quarrel about chronology, like Curry's and Henneman's, nor
+about the explanandum, like Bean's. **It accepts the centralisation and denies
+the subordination.** On Anderson's account the process the chain ends in — armed
+intermediaries losing autonomous fiscal-military capacity to the centre — was
+performed *by* those intermediaries, in their own class interest. The taille was
+their grant. The artillery train was built by a monarchy that was their
+"carapace". The castles came down, the orders were absorbed, and the nobility
+"was never dislodged from its command of political power". **If that is right,
+CLAUDE.md §2's fourth link is mis-described: what happened was not the
+subordination of the armed intermediaries but the relocation of their coercive
+capacity to a summit they continued to staff.** And the predictive consequence is
+direct: spine §8(g)(3) treats absorption-by-alliance as the *present* indicator
+of the ornamental route, one branch among others; **Anderson's objection is that
+absorption by alliance is what happened the first time too, which would make the
+ornamental outcome the norm and not a branch.**
+
+**The chapter's answer — four limbs, the first three good.**
+
+*(i) The claim is about capacity, not personnel, and his evidence does not reach
+it.* CLAUDE.md §2 as glossed on 29 September: "'subordination', not
+'suppression': the intermediaries' autonomous fiscal-military capacity is ended;
+the intermediaries are not." Anderson shows the class persisting in office; the
+chapter claims the capability was withdrawn from private hands. On the French
+evidence both are true — the Bureau brothers served the crown, and no magnate
+kept a siege train. **A nobility commanding the state's coercion is not a
+nobility commanding its own, and that distinction is the chapter's, not a
+hedge.**
+
+*(ii) He concedes the mechanism's form while contesting its beneficiary, and the
+chapter should say so in those words.* "Diluted at village level, it became
+concentrated at 'national' level" (p. 19) is the concentration claim. "a new type
+of royal military apparatus — far larger and more costly than anything known in
+the mediaeval period" (p. 123) is capital-intensity. "the modest defense
+capabilities of small city-states increasingly outmoded" (p. 159) is the ratchet
+as Decision 10 now states it. **The disagreement is about *cui bono*, not about
+what happened.**
+
+*(iii) The causal priority is testable and runs against him on dates.* His engine
+is the commutation of dues and the consequent crisis of seigneurial extraction, a
+long social process whose outcome is a sixteenth-century state. The chapter's is
+dated tighter and earlier: the guns of 1449–53 and the settlement of 1439–51. The
+artillery monopoly and the tax at campaign tempo precede his absolutism by a
+century.
+
+*(iv) The residue, and it is real.* **The chapter has no account of who staffed
+the artillery state.** Anderson's challenge is not met by pointing at capability,
+because what he presses is whether the men who lost the castles are the men who
+gained the généralités — and §III has already half-conceded the answer by calling
+the revenue administration "proprietary from the beginning", with Ertman's clans
+and dynasties of officials, while ch05 entered the venal stratum at Phase 6. **On
+the French evidence the answer may be substantially yes, and §VII does not engage
+it.**
+
+**SPINE RULINGS REACHED, AND STOPPED THERE.** **CLAUDE.md §2** and its 29
+September gloss; **spine §8(i) Decision 14** (the vocabulary ruling) and
+**Decision 15** (Castile subordinated the armed intermediaries, not the fiscal
+ones — the very distinction Anderson denies); **spine §8(g)(3)** (absorption by
+alliance). **Roderick's. Not resolved here.**
+
+**And a housekeeping consequence for Objection 6 ("How is this not Bean?").**
+Anderson p. 87 puts the whole chain — the ban system abandoned as "disastrously
+ineffective against the English archers", a regular paid army created "whose
+artillery proved the decisive weapon for victory", and the first country-wide tax
+raised to pay for it — in **one sentence of 1974**, in a book that has been on
+every graduate reading list for fifty years. **Objection 6 names Finer and Bean
+as the predecessors; it must now name Anderson.** The answer is the one already
+given there: what the book adds is the archival demonstration and the reframing
+of the explanandum, not the hypothesis. **With one correction attached in
+perpetuity: the same sentence reads "the taille royale of 1439, which became the
+regular taille des gens d'armes in the 1440's" — the permanent-taille tradition
+Major destroyed and Decision 12 retired. Anderson carries a superseded chronology
+and may never be cited for the 1439 date without it.**
+
+
+STATUS: Revisions 24 (Objections 13–14, the December intake) PENDING HUMAN REVIEW; Revisions 23 PENDING HUMAN REVIEW; Revisions 22 PENDING
 HUMAN REVIEW; Revisions 21 PENDING HUMAN
 REVIEW; Revisions 20 PENDING HUMAN
 REVIEW; Revisions 18–19 PENDING
