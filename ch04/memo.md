@@ -1275,9 +1275,37 @@ earlier Revisions entries PENDING as before; the memo body REVIEWED
       1380 GAP reworded on the pension; tanner; Villani's figure; longbow; 1377; four decades);
       the Mallett & Hale half of the [GAP] unchanged.
 
+20. **(2026-12-30 — Lubkin, *A Renaissance Court: Milan under Galeazzo Maria Sforza* (1994), read
+    at ch. 1 and at pp. 74, 178, 187; with Mallett (Handbook vol. 1) and Hocquet (Bonney 1999) at
+    their ch04 pins; intake D. PENDING HUMAN REVIEW.)** Assessment in
+    research/assessments-2026-12-30-d/Lubkin.md; pins in sources.md under "Intake D of 30
+    December 2026". **T2, light.** Nothing in draft.md is touched.
+    - **CONFIRMS.** §III's reading of the Sforza title: the empire never invested Francesco
+      (Frederick III's refusal, the forged donation, p. 23); Galeazzo's 200,000-ducat bids of
+      1473–74 refused — Frederick "would sooner have invested the Turk" (p. 187); the duchy
+      "claimed … by two roots", marriage and election, and the ambassador's "investiture more
+      solid than if it had been written on a table of adamantine" (p. 74) — **"Legitimacy followed
+      force, and never quite caught up" in the diplomat's own words.** §0.1's "never obtained
+      imperial investiture" stands.
+    - **CORRECTS — one date, and it is this memo's.** The accession: Lubkin p. 19 has Francesco's
+      "formal recognition as duke … from the people of that city on March 22, 1450"; this memo
+      (above, twice) and the draft have 25 March. **The 25th is not Lubkin's and has no carrier
+      in the chapter's file; recorded here as (b) — two authorities or two events (assembly v.
+      entry) — and RE-CHECK AT PRESS against Ianziti or Ilardi.** Not silently revised; the draft
+      sentence is flagged in sources.md.
+    - **ADDS — proposals only.** (i) The adamantine sentence (p. 74) as §III's quotation, with
+      inline attribution. (ii) Lubkin p. 19 n. 41 — "the most credible standing army in Europe at
+      the time" — recorded at ch10 as the Italian limb of the "first royal army" sentence. (iii)
+      Hocquet p. 386 (Venetian revenue >1m ducats, 1432) for Objection 4's Venice.
+    - **CONTRADICTS.** Nothing. **Nil finding on rulings.**
+    - **Procedural.** RETRIEVAL item 4 CLOSED (with the (b)); row 163 Lubkin limb CLOSED;
+      Ianziti/Ilardi OPEN for the sequence. Flags: one (b) RE-CHECK AT PRESS (the date); one
+      CONFIRMED; one STRENGTHENED; the Mallett & Hale [GAP] UNCHANGED.
+
 ---
 
-STATUS: Revisions 19 PENDING HUMAN REVIEW (intake C, 2026-12-30); Revisions 18 PENDING HUMAN
+STATUS: Revisions 20 PENDING HUMAN REVIEW (intake D, 2026-12-30); Revisions 19 PENDING HUMAN
+REVIEW (intake C, 2026-12-30); Revisions 18 PENDING HUMAN
 REVIEW (December intake, 2026-12-30); Revisions 17 PENDING HUMAN REVIEW (Phase 6 renovation,
 2026-09-29); earlier Revisions entries PENDING as before; the memo body REVIEWED (Roderick,
 2026-07-22).

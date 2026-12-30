@@ -402,3 +402,22 @@ this chapter (memo Revisions 11–14).*
    *mostre* 117–123, *lanze spezzate* 65–69, Carmagnola 36–39 and 181–182, Colleoni 182–183 and
    193–194) and verifies nothing. Caferro p. 15 offers a Florentine control device at T2 in the
    meantime. Status unchanged: the Venetian sentences stand on Lane 1973 until the text is in.
+
+## Revisions (2026-12-30 — intake D, PENDING HUMAN REVIEW)
+
+1. **§III's Sforza paragraph — confirmed at T2, with one date now contested.** Lubkin 1994
+   carries the non-investiture (pp. 23, 187) and gives "Legitimacy followed force" its best
+   carrier — the ambassador's "investiture more solid than if it had been written on a table of
+   adamantine" (p. 74). But Lubkin dates the people's formal recognition to 22 March 1450 (p.
+   19), not the draft's 25 March; (b) recorded, RE-CHECK AT PRESS against Ianziti/Ilardi. No
+   objection reached.
+2. **Objection 4 (Venice breaks the arrow) — a fisc figure to set beside the credit one.**
+   Hocquet (Bonney 1999: 386): Venetian revenue over 1 million ducats in 1432, c. 1.15 million
+   later in the century. Venice had the first-rank fisc *and* the funded debt; the chapter's
+   answer (a maritime republic domesticating contractors by audit, not by a train) is
+   unchanged, and the figure sharpens the question of why the fisc bought no artillery state.
+   Record, do not resolve.
+3. **Objection 1–2 (the condottieri market) — Mallett's one-paragraph summary at T2 synthesis.**
+   Handbook pp. 539–541: "permanent military institutions", 50,000 under arms 1424–54; p. 536's
+   question "What is a standing army?" is the chapter's. Nothing changes; the monograph (in
+   repo since run A) remains the carrier.

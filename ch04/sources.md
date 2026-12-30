@@ -901,3 +901,54 @@ leone (all sidecars searched).
 - **§II, [GAP: Mallett; Mallett & Hale] — UNCHANGED from run A**: Mallett half CLOSABLE (pp.
   82–86); Mallett & Hale half OPEN, now with a page map (above) for the text when it arrives.
 - **RETRIEVAL**: item 3 CLOSED; item 2 PARTIAL (index only), OPEN for the text.
+
+## Intake D of 30 December 2026 — new entries (see research/assessments-2026-12-30-d/)
+
+- **Lubkin 1994 — Gregory Lubkin, *A Renaissance Court: Milan under Galeazzo Maria Sforza*
+  (California, 1994).** `corpus/retrieved/` (sidecar `text-2026-12-30-d/lubkin-renaissance-
+  court.txt`); **printed = PDF − 25 before the plates (PDF < 236) and − 41 after**, verified at
+  the running heads. **T2 (light — a court study; its ch. 1 summarises Francesco's accession
+  from Ianziti and Ilardi, who remain the authorities to pin).** **RETRIEVAL LIST item 4 CLOSED
+  with a (b); retrieval-master row 163 (Lubkin limb) CLOSED.** Read: ch. 1 (pp. 15–30); ch. 4 at
+  p. 74; ch. 9 at p. 178; ch. 10 at p. 187. USED FOR **§III**:
+  - **THE ACCESSION DATE — ITEM 4's QUESTION, ANSWERED WITH A (b)**: the starving city opened in
+    March 1450 (p. 17); Francesco received "formal recognition as duke … from the people of
+    that city on **March 22, 1450**" (p. 19). **The draft's and memo's "25 March 1450" is not
+    Lubkin's date.** Whether 25 March is the ceremonial entry/acclamation and 22 March the
+    assembly's act, or a variance between authorities, is for Ianziti or Ilardi (OPEN) —
+    **RE-CHECK AT PRESS; write "late March 1450" or name both events at renovation.**
+  - **The title's two roots, p. 74**: Sforza "claimed the duchy by two roots" — the Visconti
+    marriage and the people's election — and the Milanese ambassador's defence of the election:
+    an investiture "more solid than if it had been written on a table of adamantine" (p. 74) —
+    **§III's "Legitimacy followed force, and never quite caught up" in the diplomat's own
+    boast.** Frederick III's refusal and the forged donation (p. 23); the knighting at accession
+    (p. 178); **the imperial investiture bought and refused, p. 187**: Galeazzo's offers of
+    200,000 ducats in 1473–74, Frederick "would sooner have invested the Turk" — §III's "nearly
+    half a century" at T2.
+  - **P. 19, n. 41: Sforza Milan "had the most credible standing army in Europe at the time"** —
+    the Italian limb of ch10 §II's "first permanent, regularly paid *royal* army" (recorded at
+    ch10/critiques.md Revisions 32).
+- **Brady, Oberman & Tracy 1994 — Mallett, "The Art of War", pp. 536–546.** Full entry at
+  ch10/sources.md intake D. For §§I–II: "What is a standing army? Is continuous employment and
+  organisation of troops in peace and war a sufficient criterion?" (p. 536); the Italian states'
+  "permanent military institutions", "some 50,000 men were kept under arms" 1424–54 (pp.
+  539–541); Charles VIII's 40–50 guns in 1494 (p. 546) — the contractor's market and its
+  domestication in the authority's one-paragraph summary, T2 synthesis.
+- **Bonney 1999 — Hocquet, "Venice", p. 386**: Venetian revenue "exceeded 1 million ducats" in
+  1432 and c. 1.15 million in the second half of the century — Objection 4's Venice with a fisc
+  of the first rank (beside Stasavage's credit). Full entry at ch10/sources.md intake D.
+
+### Flags this intake touches (marked here; NOT edited in draft.md)
+
+- **§III, "on 25 March 1450 the assembly acclaimed him duke" — (b) RECORDED; RE-CHECK AT PRESS**:
+  Lubkin p. 19 gives 22 March for the formal recognition by the people; the draft's 25 March has
+  no carrier in the chapter's file beyond the memo's open-web dating. "Late March 1450", or both
+  events named, at renovation; Ianziti/Ilardi OPEN for the sequence.
+- **§III, "Frederick III regarded the house as usurpers; the first Sforza to receive formal
+  imperial investiture … in the mid-1490s" — CONFIRMED at T2** (Lubkin pp. 23, 187).
+- **§III, "Legitimacy followed force, and never quite caught up" — STRENGTHENED**: the "two roots"
+  and the adamantine investiture (p. 74) are the T2 carriers; propose the ambassador's phrase as
+  the paragraph's quotation at renovation (inline attribution required).
+- **§II, [GAP: Mallett; Mallett & Hale] — UNCHANGED**: the Handbook's Mallett chapter is a
+  synthesis, not the monograph; Mallett & Hale half still OPEN.
+- **RETRIEVAL**: item 4 CLOSED (with the (b)); Ianziti and Ilardi added as the sequence's T2.
