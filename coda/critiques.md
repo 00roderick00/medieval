@@ -348,3 +348,28 @@ it — the multi-path concession remains an unruled proposal. Cheung's
 concealment warning on the measurements sentence is likewise not carried
 (the last item of the Perplexity checklist above), and no ruling of 29
 September reaches it.
+
+## Intake D (2026-12-30 — Bonney, the Handbook, Ágoston, Rollo-Koster, Oman II, la Marche t. IV, at the Coda's pins). PENDING HUMAN REVIEW.
+
+1. **Ruggie's "there are none of it" (§I's concession) — the one link the book claims now has
+   the specialist's sentence.** Chevalier (Handbook p. 382): "the double monopoly of armed force
+   and taxation … without checks", consent given "once and for all". The concession stands; the
+   link is better carried.
+2. **Objection 9 (McNeill: the stack held the state to ransom) and the tax/credit distinction —
+   the fiscal historians confirm the Coda's register.** Henneman 1999: 120 and Bonney 1999: 150:
+   France abandoned borrowing when taxes sufficed and funded a debt only after 1520; in the
+   Bonney–Ormrod typology the artillery state is a *tax state* and the Coda's "tax chain" is the
+   right term. The intake A MISMATCH on "no territorial state … had a funded debt" is unchanged.
+3. **The enabling conditions (§I) — a precondition recorded, not added.** Ágoston 2005: 59 (no
+   artillery needed "in a country that lacked fortified towns") states what the first condition
+   presupposes: decisive capability held behind walls. Steelman and answer at ch11/critiques.md
+   Objection 7; reaches CLAUDE.md §2 and is stopped there. Whether §I's conditions should name
+   the walls is Roderick's.
+4. **The second claim (§V, §8(g)) — a legitimating condition from the first run.** Chevalier pp.
+   382–383: the taille's uses beyond the army "were considered evidence of tyranny". The first
+   settlement attached a purpose to the tax; the ornamental-democracy question is what becomes
+   of consent when the purpose stops being inspectable. Proposed for §V at renovation; no
+   ruling reached (it serves §8(g), not against it).
+5. **Scott (Objection 6) and the Castilian portrait (§V) — corroborated at T2.** Ladero (Bonney
+   1999: 190) and Tracy (Handbook p. 565) on the nobles' retained alcabalas; Decision 15's
+   Castile from the fiscal historians. Nothing changes.

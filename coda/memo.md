@@ -1340,7 +1340,49 @@ is entered at ch04 rather than here, because that is where both are quoted:
 Stasavage on Venice borrowing cheaply into the eighteenth century against Mueller's
 three centuries of arrears on the same fund.
 
+### (2026-12-30 — intake D: Bonney (ed.), *The Rise of the Fiscal State*; Brady, Oberman & Tracy (eds), *Handbook* vol. 1; Ágoston, *Guns for the Sultan*; Rollo-Koster; Oman vol. II; la Marche t. IV — at their Coda pins only. PENDING HUMAN REVIEW.)
+
+Assessments in research/assessments-2026-12-30-d/; pointer entries in sources.md under "Intake D
+of 30 December 2026". Nothing in draft.md is touched.
+
+**(a) CONFIRMS.** §I's "the chain is a tax chain … a tax settlement and not a credit one" from the
+fiscal historians themselves: Henneman 1999: 120 ("Borrowing also was abandoned when regular taxes
+met royal needs"); Bonney 1999: 150 (rentes and venality after 1520); Tracy (Handbook pp. 566–567).
+**And the register is right**: in the Bonney–Ormrod typology (pp. 14–15) the artillery state is a
+*tax state*, and the Coda's own words — "tax chain", "a permanent fisc" — never claim the credit
+stage. §I's Empire counter-case (Isenmann p. 266; Press p. 447: the Common Penny "too antithetical
+to the Empire's territorial structure"); §I's Burgundy, now at T1 (la Marche iv. 87–91); §I's Swiss
+at T3 baseline (Oman pp. 265–267, the whole train lost at Granson); §I's "exogenous pressure" in
+Ágoston p. 195 (Habsburg "military-fiscal modernization" under Ottoman pressure); §V's Castile
+(Ladero p. 190; Tracy p. 565 — Decision 15).
+
+**(b) CORRECTS.** Nothing in the Coda's text. The intake A MISMATCH on "no territorial state … had a
+funded debt" is unchanged (Tracy's examples are sixteenth-century). **Two doctrine touches are
+recorded and stopped at their chapters**: the scope condition on §I's first enabling condition
+(walls — Ágoston p. 59; ch11/critiques.md Objection 7; CLAUDE.md §2) and the universalism's fisc
+(Rollo-Koster; ch02/critiques.md Objection 7; CLAUDE.md §2's "at campaign tempo"). The Coda's "a
+permanent fisc" is the right term and needs no change; whether §I's enabling conditions should
+state the walls is Roderick's.
+
+**(c) ADDS — proposals only.** (i) **For §V's second claim (§8(g))**: Chevalier pp. 382–383 — the
+taille "explicitly tied to the maintenance of a highly disciplined professional army … All other
+uses … were considered evidence of tyranny" — is the first settlement's *legitimating condition*
+stated by the specialist: the tax was consented to "once and for all" (p. 382) for one purpose,
+and the ornamental question is what happens to legitimacy when the purpose is no longer
+inspectable. (ii) Loades p. 410's two figures (Henry VII's parliaments; Francis I's thirty-three
+years) for the two constitutional forms §V scores apart. (iii) Ágoston p. 203 (Russia's army on a
+fifth of France's revenue) as a caution for Appendix C against revenue as the measure of capacity.
+(iv) Chevalier p. 382's "double monopoly … without checks" as §I's one link in one sentence.
+
+**(d) CONTRADICTS.** Nothing in the Coda. **Nil finding on rulings at this chapter.** The two §2
+touches are stopped at ch11 and ch02; Bonney–Ormrod's periodisation reaches §1 claim 2 at ch10
+Objection 15 and is stopped there.
+
+**(e) Procedural.** All six works CLOSED at their master entries. Flags in sources.md: §I's tax
+settlement CONFIRMED (carriers to add); §I's Empire and Burgundy STRENGTHENED; §V's §8(g) ADD
+proposed; Castile CORROBORATED; the intake A MISMATCH UNCHANGED.
+
 ---
 
-STATUS: PENDING HUMAN REVIEW (December intake, 2026-12-30); earlier entries as
-recorded above.
+STATUS: PENDING HUMAN REVIEW (intake D, 2026-12-30); PENDING HUMAN REVIEW (December intake,
+2026-12-30); earlier entries as recorded above.

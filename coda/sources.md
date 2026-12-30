@@ -325,3 +325,68 @@ corpus/retrieved/source-library/text-2026-09-14/ unless stated.*
 - **§V's Crouch citations — re-pinnable from the pamphlet to the book throughout.**
 - **§V's Cortes portrait — all quotations VERIFIED**, with the Thompson carrier to
   be named.
+
+## Intake D of 30 December 2026 — pointer entries (see research/assessments-2026-12-30-d/)
+
+- **Bonney (ed.) 1999 — Henneman pp. 118–120; Bonney pp. 14–15, 133, 150; Isenmann pp. 265–266;
+  Ladero p. 190.** Full entry at ch10/sources.md intake D. For **§I's "the chain is a tax chain
+  … a tax settlement and not a credit one"**: CONFIRMED at T2 from the fiscal historians —
+  "Borrowing also was abandoned when regular taxes met royal needs. Rather than establishing
+  permanent institutions of credit, kings usually ended up confiscating the assets of their
+  principal creditors" (Henneman p. 120); the rentes and venality "after 1520" (Bonney p. 150);
+  and the typology's register: in Bonney–Ormrod's terms the artillery state is a **tax state**,
+  and the "fiscal state" (credit-defined) is Britain's, c. 1815 (pp. 14–15) — **§I's own
+  vocabulary ("tax chain") is already right.** For **§I's Empire** ("asserted the monopoly of
+  justice without the fiscal substrate and enforced it a century late"): Isenmann p. 266 — the
+  Common Penny of 1495 "principally linked to war … to support the military forces used against
+  those who broke the public peace" — and its failure (Press below). For **§V's Castile**: Ladero
+  p. 190 (the nobles' alcabalas left in place) and Tracy p. 565 — the Cortes portrait's
+  background at T2.
+- **Brady, Oberman & Tracy 1994 — Press p. 447; Chevalier pp. 382–383; Tracy pp. 564, 566–567;
+  Loades pp. 409–410.** Full entry at ch10/sources.md intake D. **Press p. 447**: the Common
+  Penny "soon proved too antithetical to the Empire's territorial structure", the
+  Matrikularsteuer in 1521 — §I's Empire counter-case from the Reich historian. **Chevalier p.
+  382**: "the double monopoly of armed force and taxation … without checks" — §I's "one link" in
+  the specialist's sentence; **pp. 382–383**: the taille's moral limit ("evidence of tyranny" if
+  spent on anything but the army) — **for §V's second claim (§8(g)): the legitimating condition
+  attached to the first settlement's tax, stated by the authority.** **Tracy pp. 566–567**: the
+  Papacy's Monte (1526), Castile's juros, the Paris rentes (1522) — §I's "no long-term debt until
+  1522" corroborated. **Loades pp. 409–410**: the most centralised machinery in Europe and no
+  taxation mero motu; Henry VII's parliaments against Francis I's thirty-three years without an
+  Estates-General — the two constitutional forms §V scores apart, in two figures.
+- **Ágoston 2005 — pp. 23, 59, 195, 202–203.** Full entry at ch11/sources.md intake D. **P. 59** (the
+  Safavid scope condition) reaches CLAUDE.md §2 at ch11/critiques.md Objection 7 and is stopped
+  there; for **§I's enabling conditions** it is the sentence that states the first condition's
+  presupposition — decisive capability held behind walls. **P. 195**: "Ottoman pressure played an
+  important role in Habsburg military-fiscal modernization" — §I's "exogenous pressure sufficient
+  to force the mobilisation" from the Ottomanist. **P. 203**: Russia's 450,000 men "on about one
+  fifth of the revenue of France" — a caution against revenue as the measure, for Appendix C.
+- **Rollo-Koster 2015, pp. 150–159, 88** — the Avignon fisc without a sword (ch02/critiques.md
+  Objection 7); reaches CLAUDE.md §2's "at campaign tempo" and is stopped there. For §I's
+  statement of the one link the book claims: the collecting capacity must be *at campaign
+  tempo* — the Coda's §I already says "a permanent fisc", which is the right term.
+- **Oman 1924, vol. II, pp. 265–267** — Granson: the whole Burgundian train lost; the Swiss
+  "practically none" of the field artillery — §I's "the Swiss won the battles and built no state,
+  because pike squares compelled no institutions" at T3 period baseline (Objection 1 at ch06).
+- **La Marche, *Mémoires*, t. IV, pp. 87–91** — the *Estat de la maison* (1474): the Burgundian
+  artillery at more than 60,000 livres a year, 2,000 carts, 300 pieces, winter war — **§I's
+  "Burgundy built the apparatus and lost the continuous political centre" at T1.** Full entry at
+  ch10/sources.md intake D.
+
+### Flags and pins this intake touches (marked here; NOT edited in draft.md)
+
+- **§I, "a tax settlement and not a credit one" — CONFIRMED at T2** (Henneman 1999: 120; Bonney
+  1999: 150; Tracy pp. 566–567); carriers to add beside Stasavage at renovation. The intake A
+  MISMATCH on "before 1500 no territorial state in Europe had a funded debt at all" is
+  UNCHANGED by this (Tracy p. 566 lists Castile's juros and the Papacy's 1526 Monte, both
+  sixteenth-century; the Italian city-states remain the pre-1500 exception Stasavage names).
+- **§I, "the Empire asserted the monopoly of justice without the fiscal substrate and enforced
+  it a century late" — STRENGTHENED** (Isenmann p. 266; Press p. 447).
+- **§I, "Burgundy built the apparatus" — STRENGTHENED to T1** (la Marche iv. 87–91).
+- **§I, the enabling conditions — the first condition's presupposition (walls) RECORDED, not
+  edited**; reaches CLAUDE.md §2 via Ágoston p. 59 and is stopped at ch11.
+- **§V, the second claim (§8(g)) — ADD at renovation**: Chevalier pp. 382–383 (the taille's moral
+  limit) as the first settlement's legitimating condition; Loades p. 410's two figures for the two
+  forms. **Decision 15 / §V's Castile — CORROBORATED** (Ladero p. 190; Tracy p. 565).
+- **Register — "tax chain" STANDS and is the right term**; nowhere in the Coda does "fiscal state"
+  appear of 1440–1500.
