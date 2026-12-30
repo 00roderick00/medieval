@@ -2762,3 +2762,59 @@ REVIEW; Revisions 35 PENDING HUMAN
 REVIEW; Revisions 34 PENDING HUMAN
 REVIEW; Revisions 29–33 PENDING HUMAN REVIEW; Revisions 1–28 as
 before.
+
+---
+
+### (2026-12-30 — Oman, *A History of the Art of War in the Middle Ages* (vol. I); Henneman, *Royal Taxation*, vol. i; Mallett, *Mercenaries and Their Masters*. Read; intake. PENDING HUMAN REVIEW.)
+
+Assessments in research/assessments-2026-12-30/; pins in sources.md under "Intake
+of 30 December 2026". Nothing in draft.md is touched.
+
+**(a) CONFIRMS.** Mallett printed p. 50 supports the chapter's dating of the turn
+from the Italian side: to 1380 "artillery made a very hesitant and relatively
+insignificant appearance".
+
+**(b) CORRECTS.** Nothing. **Nil finding.**
+
+**(c) ADDS — proposals only, no draft text.**
+- **§§II–III: the pre-gunpowder baseline, at T3 and as baseline only.** Spine §2
+  states the change as "sieges that had lasted a year were over in weeks"; the
+  numerator of that comparison is now available. Oman printed p. 279 — at Antioch
+  "**The military machines of the Franks proved wholly unable to deal with the
+  splendid walls of the city**"; printed p. 107 — "the **eleven months'
+  beleaguering**" of Paris in 885–86; printed p. 334 — Acre 1189, "The siege began
+  as a blockade and nothing more". **And Oman's own account of why, printed
+  pp. 136–37: the *mangón* "is difficult to aim, as everything depends on the exact
+  amount of torsion applied. A wet or dry day, for example, considerably affects the
+  ropes." The contrast with a cast-bronze gun laid on a wall is the chapter's whole
+  point, and Oman states the limitation himself. The tier must be stated at every
+  use and the 1898/1924 date given.**
+- **§§I–II: Normandy was the place where French war finance was repeatedly
+  invented, not only the theatre where it was spent.** Henneman printed p. 307 — "In
+  1339, 1347, and 1355, the Norman Estates granted sizeable taxes and established
+  models which the rest of the kingdom followed. The Estates General of 1347 and 1355
+  both followed the Norman lead", with p. 286 on the 1347–48 "commissioners general"
+  and "treasurers general" also following "a Norman precedent". **One sentence; it
+  connects the chapter's duchy to ch10's fisc by a route neither chapter currently
+  uses.**
+
+**(d) CONTRADICTS.** Nothing. **Nil finding on all of CONFIRMS, CORRECTS and
+CONTRADICTS except as above — recorded rather than manufactured.**
+
+**(e) Procedural, and it is a loss.** **The December Oman is volume I (378–1278)
+and closes no flag.** By his own Preface (printed p. v) the cannon, the Condottieri,
+the Swiss and the narrative to 1485 are the six sections he added in 1923 and placed
+in volume II. **Consequently: §VII's thrice-repeated characterisation of Bean's
+evidence as "a sentence and a figure taken from Oman" — which also stands in
+critiques.md against Objection 6 — still rests on the footnote-sequence
+reconstruction of 16 September and remains PENDING VERIFICATION. It is marked
+RE-SOURCE OR CUT if volume II has not arrived by the renovation. Of all the
+unverified attributions in the manuscript this is the one that is also a
+discourtesy, being a published judgement on a named scholar's evidence base, and it
+should carry its provisionality visibly until the page has been seen.** Oman vol. II
+is promoted on the retrieval critical path.
+
+---
+
+STATUS: PENDING HUMAN REVIEW (December intake, 2026-12-30); earlier entries as
+recorded above.

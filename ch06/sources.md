@@ -1474,3 +1474,77 @@ opened at the page. The one unpinned quotation found anywhere in the
 chapter's record — "Leseur grossit volontiers les chiffres", in this
 file's 2026-09-16 Leseur block — was never in the draft, is corrected at
 the page above, and has not been hardened.
+
+---
+
+## Intake of 30 December 2026 — new entries (see research/assessments-2026-12-30/)
+
+- **Oman (Routledge Revivals) — Charles Oman, *A History of the Art of War in the
+  Middle Ages*, 2nd edn (Methuen, 1924; this text from the Methuen 1978 revised
+  edition, reprinted Routledge Revivals, 2018) — VOLUME I ONLY, A.D. 378–1278.**
+  `corpus/retrieved/Oman - A History of the Art of War in the Middle Ages
+  (Routledge Revivals, 1978).epub`. Printed-page anchors present and citable
+  (538 of them, to printed p. 524). **T3**, and the tier is doing real work: this
+  is 1898 scholarship revised in 1923, and two authorities already in corpus say so
+  — Mallett "consciously eschewed the earlier scholarly tradition of Charles Oman"
+  (Caferro's foreword, printed p. xi), and DeVries calls his mid-fifteenth-century
+  dating of artillery's triumph an "unfortunate underestimation". **Nothing
+  structural may rest on him.**
+  **THE GOVERNING FACT: this is volume I, and everything the project wants from
+  Oman is in volume II.** His Preface, printed p. v, dated 5 November 1923: the six
+  new sections he added "not only continue the tale of Western warfare down to the
+  year 1485, but deal with certain topics which I had avoided in the first edition,
+  viz. **the origin of cannon and gunpowder**, the Wars of the Mongols and Ottoman
+  Turks in Europe, and the military history of the Italian Condottieri and **the
+  Swiss**", and "this second edition has swelled to two volumes".
+  **CONSEQUENCE, and it is wholly negative: this file CANNOT verify Bean 1973's
+  Normandy figure at Oman II p. 226, Bean's compagnies payroll at II p. 432, or
+  Howard's ch. 1 n. 6 citing Oman ii. 384. §VII's "a sentence and a figure taken
+  from Oman" remains a reconstruction from Bean's footnote sequence.**
+  USED FOR §§II–III, at T3 and as period baseline only:
+  - **Pre-gunpowder engines could not breach good walls, printed p. 279** — "With
+    the long siege — or rather blockade — of Antioch we have not much to do. **The
+    military machines of the Franks proved wholly unable to deal with the splendid
+    walls of the city — a legacy from Justinian.** For many months the Crusaders lay
+    encamped…"
+  - **Durations**, printed p. 107 — the Danes at Paris "began the **eleven months'
+    beleaguering** of the place"; and printed p. 334, Acre 1189 — "**The siege began
+    as a blockade and nothing more**, for the Turks were able to pass in and out of
+    the place at will."
+  - **The engines and their limits, printed pp. 136–37** — torsion, tension, and
+    "the third and later device… the employment of the counterpoise"; the *mangón*
+    "played the part of heavy siege-artillery"; and "**The machine is difficult to
+    aim, as everything depends on the exact amount of torsion applied. A wet or dry
+    day, for example, considerably affects the ropes.**"
+  - **One methodological sentence worth knowing he wrote, printed p. vii** — "I
+    have been induced to abandon all confidence in the huge figures given by most
+    mediaeval chroniclers for the strength of mediaeval armies and the casualties in
+    mediaeval battles", crediting Ramsay and Delbrück. **It slightly softens §VII's
+    dismissal.**
+
+- **Henneman 1971 — *Royal Taxation in Fourteenth-Century France*, vol. i**
+  (Princeton, 1971); **printed = PDF − 19**. **T2.** USED FOR §§I–II, one footnote:
+  **printed p. 307, with p. 286** — "It is hard to overestimate the importance of
+  this duchy, which had played a pivotal role in the history of royal finances since
+  its acquisition by the crown. **In 1339, 1347, and 1355, the Norman Estates
+  granted sizeable taxes and established models which the rest of the kingdom
+  followed. The Estates General of 1347 and 1355 both followed the Norman lead.**"
+  **This chapter treats Normandy as the theatre of the artillery campaign; that
+  Normandy was also the place where French war finance was repeatedly invented is a
+  connection the chapter does not make and could make in one sentence.**
+
+- **Mallett 2009 — *Mercenaries and Their Masters*** (Pen & Sword, 2009; first
+  published 1974). **T2.** USED FOR §II, one footnote supporting the chapter's
+  dating of the turn: **printed p. 50** — of Italian warfare to 1380, "**artillery
+  made a very hesitant and relatively insignificant appearance**".
+
+### Flags this intake touches (marked here; NOT edited in draft.md)
+
+- **§VII and critiques.md, "a sentence and a figure from Oman" — STAYS PENDING and
+  is marked RE-SOURCE OR CUT if Oman vol. II has not arrived by the renovation.**
+  The December arrival is volume I; the attribution to Oman II p. 226 remains a
+  reconstruction from Bean's footnote sequence, and **since the claim is a public
+  judgement on a named scholar's evidence base, its provisionality should be
+  visible.**
+- **RETRIEVAL: Oman vol. II is PROMOTED on the critical path** — three PENDING
+  VERIFICATION items in two chapters depend on it.
