@@ -544,3 +544,91 @@ draft text changed.*
   Avignon, the Schism, the Chinese fusion, the EU's instruments as canon, or
   any medieval source; its Middle Ages is undifferentiated "feudalism" with no
   medievalist cited. Nothing in §§IV–VI takes anything from it.
+
+## Intake B of 30 December 2026 — new entries (see research/assessments-2026-12-30-b/)
+
+- **Tierney 1955 — Brian Tierney, *Foundations of the Conciliar Theory: The
+  Contribution of the Medieval Canonists from Gratian to the Great Schism* (Cambridge
+  Studies in Medieval Life and Thought, n.s. 4; Cambridge, 1955; the 1968 reprint).**
+  `corpus/retrieved/Tierney - Foundations of the Conciliar Theory (1998).pdf` — **the
+  filename's year is wrong: the file is the 1955 text (1968 reprint), NOT the enlarged
+  1998 Brill edition with its new foreword; the RETRIEVAL row for 1998 stays OPEN.**
+  **Printed = PDF − 12.** **T2.** Read: Introduction, Part I ch. 1, Conclusion.
+  - **The decree, its name and its text, printed p. 6 — THE GAP'S THEORY HALF**: the
+    conciliar principle "was nowhere more clearly expressed than in the decree
+    *Sacrosancta* of the Council of Constance, which Dr Figgis referred to as 'the most
+    revolutionary document in the history of the world'": *Concilium generale faciens et
+    ecclesiam catholicam repraesentans, potestatem a Christo immediate habet, cui quilibet
+    cuiuscunque status vel dignitatis, etiamsi papalis existat, obedire tenetur in his quae
+    pertinent ad fidem*. "The whole Christian community was superior to any prelate,
+    however exalted… Evidently the conciliar thinkers were not content to give the Church
+    a new head; they were determined to give it a new constitution as well." **Tierney
+    uses the older name *Sacrosancta*; the draft's *Haec Sancta* is the incipit and the
+    modern usage. Both are the decree of 6 April 1415; give both once.**
+  - **The Schism's structure, pp. 2–3**: in 1378 "the nations of Europe attached
+    themselves to the obediences of the rival pontiffs" (p. 2); "a General Council,
+    convoked at first by an anti-pope, and claiming to legislate in virtue of its own
+    inherent authority, that restored unity to the Church after forty years of embittered
+    schism" (p. 3); the dispute "broadened into a constitutional crisis in which the most
+    important problem… was no longer which of the rival claimants should be Pope but
+    whether the Papacy itself should continue to govern the Church in the old way" (p. 3).
+    **"Constitutional" is his word (pp. 3, 6); §II's "great constitutional experiment" is
+    carried.**
+  - **The deposition principle, pp. 4–6**: the Pope "could be corrected and even deposed
+    by a General Council… in case of abuse" (pp. 4–5).
+  - **CONSTANCE AS A WORMS, p. 247 — FOR critiques.md OBJECTION 1**: "The collapse of all
+    that the Conciliarists had stood for was followed within a century by the catastrophe
+    that the Fathers of Constance had most feared, a new and more disastrous schism,
+    cleaving irrevocably the fabric of ecclesiastical unity that they had laboured to
+    restore."
+  - **The three-body problem in its medieval form, p. 240 — FOR §IV**: "They were
+    determined to unite the Church by giving it a single head, but precisely in order to
+    bring about that result they had to assume that the Church could act as an effectively
+    united organism even when it lacked such a head… It seemed that Christendom could only
+    be given a single Pope by a procedure which implicitly denied the unique competence of
+    the Papacy."
+  - **THE GUARD, pp. 11–13, 245**: conciliarism did NOT derive from secular representative
+    institutions — Figgis's thesis, which the book refutes; "Both parties alike drew their
+    weapons from the canonists' armoury" (p. 13). The safe formulation is his own concession
+    (**p. 11**): "there were certain constitutional problems that were common to the Church
+    and to other societies. Administrative centralization tended to stimulate local
+    protests. Representative assemblies, at first summoned to enhance the authority of the
+    ruler, could learn to give a corporate expression to such protests and might eventually
+    take advantage of a disputed succession…" **The book's pattern stated inside the first
+    universalism by a canonist historian with no stake in it.**
+  - **The cardinals as precipitants, p. 245**: "the growing ambition of the cardinals
+    precipitated the final crisis of the Schism" — **§II's "divided along the lines of the
+    territorial powers' interests" should concede in a clause that the alignment followed a
+    split inside the universal authority's own college (pp. 2, 245); it did not cause it.**
+  - **Gratian as Common Law, p. 14**: "Christendom knew for the first time not only codes
+    of law, but a Common Law" — for §III's canon as the universalism's operating system.
+  - **Ullmann**: Tierney cites Ullmann's *Origins of the Great Schism* (1948) for 1378
+    (p. 2 n. 1), not *The Growth of Papal Government*; the GAP's "or Ullmann" points at the
+    wrong Ullmann.
+
+- **Bratton 2015 — *The Stack*** (master entry at ch12/sources.md, intake B; printed
+  pagination; **T2**). OPTIONAL, one sentence for §IV: the Sino-Google conflict as "a
+  cognitive capitalist proto-polis predicated on universal information rationalization"
+  against "a geographically circumscribed central command that sees the Cloud as an
+  extension of the body and charge of the national state" (**p. 115**); the platforms
+  taking on "public cartography, legal identity, currency" (**p. 109**). **The platform-
+  as-universalism diagnosis in the rival theorist's vocabulary — an ally at T2. Do not
+  borrow "polis"; the book's "church" avoids the civic connotation deliberately.** ch02
+  carried no Bratton pin and verifies nothing against him.
+
+### Flags this intake touches (marked here; NOT edited in draft.md)
+
+- **§II, [GAP: Haec Sancta and conciliar theory await Tierney or Ullmann] — HALF-CLOSABLE
+  AT RENOVATION.** The theory, the decree's text and both names: Tierney p. 6 (with pp. 3,
+  4–5, 11, 240, 247). **The events of 1415–17 — the depositions of John XXIII and
+  Benedict XIII, Gregory XII's resignation, the election of 11 November 1417 — are NOT in
+  this book; the draft's "deposed and outlasted the claimants" stays unsourced pending a
+  Constance study (Tierney 1998's foreword, Stump, or Oakley). Omission over invention.**
+- **§II, "along the lines of the territorial powers' interests" — CLAUSE PROPOSED** (the
+  curial split first, p. 245).
+- **§II, "great constitutional experiment" — GUARDED, not changed**: carried by Tierney's
+  own word; the renovation must not drift into the Figgis derivation he refutes.
+- **critiques.md Objection 1 — ANSWER STRENGTHENED** (p. 247).
+- **RETRIEVAL**: item 2 (Tierney) CLOSED for the 1955 text; **Tierney 1998 (enlarged edn,
+  foreword) OPEN at low priority**; a Constance narrative study ADDED as the want the GAP
+  now names.

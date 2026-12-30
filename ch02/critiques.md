@@ -351,3 +351,27 @@ in the sidecars (sources.md block of this date).*
    *threat of prosecution*, not by fiscal capacity, so it belongs to the
    cheap half of the layered tense and must not be cited as an instance
    of the mechanism. The draft says so.
+
+## Revisions (2026-12-30 — intake B, PENDING HUMAN REVIEW)
+
+1. **Objection 1 (the Schism was resolved; the analogy predicts a single settlement) —
+   the historical half of the answer now has its authority.** Tierney 1955: 247 — "The
+   collapse of all that the Conciliarists had stood for was followed within a century by
+   the catastrophe that the Fathers of Constance had most feared, a new and more
+   disastrous schism." **Constance restored a single head and left the constitutional
+   question open; the question resurfaced as the Reformation. It was a Worms, not a
+   settlement, and the chapter's own reading of Worms ("Note what Worms did not do…")
+   applies to it word for word.** The chapter's answer already said Constance is "the
+   counter-model the book rejects"; it can now say the counter-model failed on its own
+   terms, which is stronger and sourced. **Steelman unchanged; answer upgraded from
+   argued to evidenced. No spine ruling reached.**
+2. **Objection 5 (Ullmann is doing unseen work) — narrowed.** The §II GAP's "or Ullmann"
+   is the wrong Ullmann: Tierney's citation is to *Origins of the Great Schism* (1948) for
+   the events of 1378 (p. 2 n. 1), not to *The Growth of Papal Government*. The chapter's
+   remaining Ullmann exposure is the one already recorded; the GAP's should be dropped.
+3. **A guard, not an objection.** Tierney's whole argument is against the Figgis
+   derivation of conciliarism from secular constitutionalism (pp. 11–13, 245). The
+   chapter's "great constitutional experiment" does not assert the derivation; a
+   renovation must not drift into it. His own p. 11 — constitutional problems "common to
+   the Church and to other societies" — is the safe formulation and is, incidentally, the
+   book's pattern stated inside the first universalism.

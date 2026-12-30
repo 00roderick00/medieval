@@ -858,3 +858,53 @@ Decisions 7, 16 and 18. Every pin below was re-opened in the
 STATUS: PENDING HUMAN REVIEW (this entry — the Phase 6 renovation of
 2026-09-29); earlier entries PENDING as before; the memo body REVIEWED
 as before.
+
+## Revisions (2026-12-30 — Tierney, *Foundations of the Conciliar Theory* (1955 text); Bratton (print-paginated) consulted for one sentence; intake B. PENDING HUMAN REVIEW.)
+
+Assessments in research/assessments-2026-12-30-b/; pins and the edition record in
+sources.md under "Intake B of 30 December 2026". Nothing in draft.md is touched.
+
+**(a) CONFIRMS.** §II's sentence at the level it is pitched: the Schism divided
+Christendom into "obediences" attached to the nations (Tierney p. 2); it became "a
+constitutional crisis" about "whether the Papacy itself should continue to govern the
+Church in the old way" (p. 3); the council claimed "to legislate in virtue of its own
+inherent authority" (p. 3) and asserted the Pope's deposability (pp. 4–5); and the
+conciliarists "were determined to give it a new constitution as well" (p. 6). **"Great
+constitutional experiment" is carried by his word.** §III's "canon" as the universalism's
+operating system: Gratian gave Christendom "a Common Law" (p. 14).
+
+**(b) CORRECTS.** (i) **The GAP closes by half only.** Tierney supplies the theory, the
+decree's text and its name — *Sacrosancta*, the older usage; the draft's *Haec Sancta*
+is the incipit; both once — but not the narrative of 1415–17. "Deposed and outlasted the
+claimants" is consistent with the standard account and unsourced by this book; **it stays
+a GAP for the events, re-worded to name a Constance study.** (ii) **The "or Ullmann" in
+the GAP points at the wrong Ullmann** (*Origins of the Great Schism*, 1948, for 1378 —
+p. 2 n. 1 — not *The Growth of Papal Government*, already set aside at critiques
+Objection 5). (iii) **The edition**: the file is the 1955 text in its 1968 reprint, not
+the 1998 Brill edition the filename claims; the 1998 row stays OPEN.
+
+**(c) ADDS — proposals only, no draft text.** (i) **p. 247 for Objection 1's answer**:
+the conciliar constitution did not hold — "a new and more disastrous schism" within a
+century. **Constance was a Worms, not a settlement; the chapter's reading of Worms applies
+to it word for word.** (ii) **p. 240 for §IV's three-body paragraph**: Christendom "could
+only be given a single Pope by a procedure which implicitly denied the unique competence
+of the Papacy" — the no-closed-form-solution in its medieval form, from the canonists'
+side. (iii) **p. 11 as one sentence in §II and the cross-reference from ch09**: a canonist
+historian stating the book's own pattern — centralisation provoking corporate protest,
+assemblies summoned to strengthen the ruler learning to constrain him, a disputed
+succession as the opening — inside the first universalism. (iv) **A clause at "divided
+along the lines of the territorial powers' interests"**: the cardinals' split came first
+(pp. 2, 245); the territorial alignment followed. (v) **Bratton p. 115, optional**: the
+platform-as-universalism diagnosis in the rival theorist's words, one sentence, at T2,
+without "polis".
+
+**(d) CONTRADICTS.** Nothing in the draft. **One guard recorded**: Tierney's thesis is that
+conciliarism did not derive from secular representative institutions (pp. 11–13, 245); the
+draft does not say it did, and the renovation must not make it say so. **No spine ruling or
+CLAUDE.md §1–2 point reached; nil finding.**
+
+**(e) Procedural.** Tierney 1955 CLOSED; 1998 OPEN (low); a Constance narrative study
+added as a want; the §II GAP HALF-CLOSABLE AT RENOVATION.
+
+STATUS: PENDING HUMAN REVIEW (this entry — intake B, 2026-12-30); earlier entries
+PENDING as before; the memo body REVIEWED as before.
